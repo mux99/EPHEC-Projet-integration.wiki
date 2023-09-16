@@ -1,6 +1,7 @@
 ## Objectif du Jeu
 
 ## Contrôle des Robots
+Chaque joueur contrôle un robot à distance via leur téléphone ou PC.
 
 ## Système de Combat
 
