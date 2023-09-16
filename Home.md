@@ -19,8 +19,10 @@
 Notre client est
 
 ## Projet
-### C'est quoi le projet ?
-Le client souhaite mettre en place 
+### Problématique
+Le client constate que certaines personnes, y compris des élèves, éprouvent parfois des difficultés à occuper leur temps en attendant un événement quelconque. Par exemple, il peut arriver que des élèves attendent leur professeur sans savoir comment occuper cette période d'attente. Pour remédier à cette situation, il serait judicieux de proposer des activités ou des ressources qui leur permettent de tirer profit de ces moments d'attente de manière productive et surtout divertissante.
+### Solution
+La solution consiste en un jeu de combat de robots télécommandés à distance par téléphone ou PC, offrant une expérience compétitive. Après chaque victoire, l'utilisateur aura la possibilité d'ajouter un point sur un site web, de consulter ses statistiques personnelles ainsi que celles des autres joueurs, le tout accompagné d'un classement pour mesurer sa performance par rapport à la communauté de joueurs.
 
 # Technologies choisies
 ### liste des technologies
