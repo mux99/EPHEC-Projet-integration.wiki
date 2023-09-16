@@ -28,6 +28,6 @@ The client wants a tool to manage events timelines for creative works. The appli
 * Frontend: `Angular`
 * Database: `PostgreSQL`
 
-# link to tools
+# Lien vers les outils
 [Trello](https://trello.com/b/1DLdRmif/us-client)  
 [Clockify](https://app.clockify.me/projects/63e0f196e057bd20326b5047/edit)
