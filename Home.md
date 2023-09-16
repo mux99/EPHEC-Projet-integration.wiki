@@ -16,7 +16,7 @@
 
 # Déscription du projet
 ## Client
-Our client is a hobbyist who does world-buiding and rôleplaying he recently finished his studies and want to spend more time on his writing projects and optimize his aproach. He currently use Word, Exel and plain old paper to compile infomation about his world. given the fact that it is not practical for events and dates, he wants an application that can help manage his events in timelines grouped by projects.
+Notre client est
 
 ## Projet
 ### C'est quoi le projet ?
