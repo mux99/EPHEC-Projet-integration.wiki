@@ -2,17 +2,16 @@
 
 
 ## Group Members
-
 |Name|Github Username|
-|---|:---:|:---:|---|
+|---|---|
 |Moers Simon|thePFLy|
 |Gendebien Jonas|jgendebien|
 |Dourov Maxime|mux99|
 |Libon Noé|LibonNoe|
 |Maes Simon|MachiganMC|
-|Grotard Amaury|Karitchi|
-|Biermez Nicolas|mux99|
-|Meire Julien|mux99|
+|Grotard Amaury|Amauryeen|
+|Biermez Nicolas|Karitchi|
+|Meire Julien|julienmeire|
 
 
 # Project Description
