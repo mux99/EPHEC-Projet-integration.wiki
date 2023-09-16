@@ -29,5 +29,5 @@ Le client souhaite mettre en place
 * Page web: ``
 
 # Lien vers les outils
-[User storiesT](https://github.com/users/mux99/projects/1)  
+[User stories](https://github.com/users/mux99/projects/1)  
 [Clockify](https://app.clockify.me/projects/650483a81ef33962adae3563)
