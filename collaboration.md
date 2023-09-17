@@ -1,3 +1,18 @@
-### tâches
+## tâches
 
-### code
+- backlog
+
+## code
+
+- git
+- github
+
+## communication
+
+### équipe
+
+- discord
+
+### client
+
+- discord?

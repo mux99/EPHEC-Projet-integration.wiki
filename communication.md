@@ -1,3 +1,0 @@
-### équipe
-
-### client

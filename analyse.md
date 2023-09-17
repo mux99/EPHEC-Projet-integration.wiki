@@ -1,22 +1,6 @@
-### technologies
+## technologies
 
-#### hardware
-
-##### robot
-
-##### navigateur
-
-##### serveur
-
-#### software
-
-##### robot
-
-##### navigateur
-
-##### serveur
-
-### architecture
+### hardware
 
 #### robot
 
@@ -24,10 +8,26 @@
 
 #### serveur
 
-### sécurité
+### software
 
-##### robot
+#### robot
 
-##### navigateur
+#### navigateur
 
-##### serveur
+#### serveur
+
+## architecture
+
+### robot
+
+### navigateur
+
+### serveur
+
+## sécurité
+
+#### robot
+
+#### navigateur
+
+#### serveur
