@@ -1,4 +1,4 @@
-1. [Présentation](https://github.com/mux99/PoketBot/wiki/présentation)
+1. [Présentation](https://github.com/mux99/PoketBot/wiki/)
 1. [Collaboration](https://github.com/mux99/PoketBot/wiki/collaboration)
 1. [Gestionnaire de temps](https://github.com/mux99/PoketBot/wiki/gestionnaire-de-temps)
 1. [Analyse](https://github.com/mux99/PoketBot/wiki/analyse)
