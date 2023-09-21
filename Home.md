@@ -25,9 +25,6 @@ La solution consiste en un jeu de combat de robots télécommandés à distance 
 
 ## Objectif du Jeu
 
-
-## règles du Jeu
-
 ## système de Combat
 
 ## statistiques et Classement
