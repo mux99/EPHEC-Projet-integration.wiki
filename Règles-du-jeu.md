@@ -9,6 +9,8 @@ Les deux robots en combat possèdent 3 cylindres à l'arrière, il y'a deux mani
 - Faire tomber les 3 cylindres à l'arrière du robot advèrse d'une manière ou d'une 
 - Renverser le robot adverse.
 
+Si après 5 minutes aucun des 2 robots n'est tombé ou n'a pas perdu ses trois cylindres, le match est déclaré nul et les deux joueurs ne gagnent pas de points 
+
 ## Nombres de joueurs
 2 joueurs
 
