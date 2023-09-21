@@ -32,7 +32,6 @@ Les deux robots en combat possèdent 3 cylindres à l'arrière, il y'a deux mani
 
 ## statistiques et Classement
 
-
 ## personnalisation
 
 Les joueurs peuvent, avant le combat, personnaliser leurs robots avec des armes/accessoires dépendant de l'adversaire qu'ils vont affronter.
