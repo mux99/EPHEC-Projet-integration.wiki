@@ -23,17 +23,13 @@ Le client constate que certaines personnes, y compris des élèves, éprouvent p
 
 La solution consiste en un jeu de combat de robots télécommandés à distance par téléphone ou PC, offrant une expérience compétitive. Après chaque victoire, l'utilisateur aura la possibilité d'ajouter un point sur un site web, de consulter ses statistiques personnelles ainsi que celles des autres joueurs, le tout accompagné d'un classement pour mesurer sa performance par rapport à la communauté de joueurs.
 
-## Objectif du projet
-
-
 ## système de Combat
 
 ## statistiques et Classement
+Le robot renseigne les statistiques de victoire et le classement. Chaque robot à son propre identifiant et ajoute des points aux gagnants qui a pris part au combat.
 
 ## personnalisation
 
 Les joueurs peuvent, avant le combat, personnaliser leurs robots avec des armes/accessoires dépendant de l'adversaire qu'ils vont affronter.
 
-## fonctionnalités
-
-## maquette
+## maquettes
