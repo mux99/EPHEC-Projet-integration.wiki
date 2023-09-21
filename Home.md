@@ -27,6 +27,7 @@ La solution consiste en un jeu de combat de robots télécommandés à distance 
 
 ## statistiques et Classement
 Le robot renseigne les statistiques de victoire et le classement. Chaque robot à son propre identifiant et ajoute des points aux gagnants qui a pris part au combat.
+Le joueur à accès 
 
 ## personnalisation
 
