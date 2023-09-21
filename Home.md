@@ -2,14 +2,14 @@
 
 | Name            | Github Username |
 | --------------- | --------------- |
-| Biermez Nicolas | [Karitchi ](https://github.com/Karitchi)        |
-| Dourov Maxime   | [mux99](https://github.com/mux99)           |
-| Gendebien Jonas | [jgendebien](https://github.com/jgendebien)      |
-| Grotard Amaury  | [Amauryeen](https://github.com/Amauryeen)       |
-| Libon Noé       | [LibonNoe](https://github.com/LibonNoe)        |
-| Maes Simon      | [MachiganMC](https://github.com/MachiganMC)      |
-| Meire Julien    | [julienmeire](https://github.com/julienmeire)     |
-| Moers Simon     | [thePFLy](https://github.com/thePFLy)         |
+| Biermez Nicolas | [Karitchi ](https://github.com/Karitchi) | Web |
+| Dourov Maxime   | [mux99](https://github.com/mux99) | Robot |
+| Gendebien Jonas | [jgendebien](https://github.com/jgendebien) | Robot |
+| Grotard Amaury  | [Amauryeen](https://github.com/Amauryeen) | Web |
+| Libon Noé       | [LibonNoe](https://github.com/LibonNoe) | Web |
+| Maes Simon      | [MachiganMC](https://github.com/MachiganMC) | Web |
+| Meire Julien    | [julienmeire](https://github.com/julienmeire) | Robot |
+| Moers Simon     | [thePFLy](https://github.com/thePFLy) | Robot |
 
 ## client
 
