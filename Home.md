@@ -1,7 +1,7 @@
 ## Membres du groupe
 
-| Name            | Github Username |
-| --------------- | --------------- |
+| Name            | Github Username | Specifications |
+| --------------- | --------------- | --------------- |
 | Biermez Nicolas | [Karitchi ](https://github.com/Karitchi) | Web |
 | Dourov Maxime   | [mux99](https://github.com/mux99) | Robot |
 | Gendebien Jonas | [jgendebien](https://github.com/jgendebien) | Robot |
