@@ -23,10 +23,8 @@ Le client constate que certaines personnes, y compris des élèves, éprouvent p
 
 La solution consiste en un jeu de combat de robots télécommandés à distance par téléphone ou PC, offrant une expérience compétitive. Après chaque victoire, l'utilisateur aura la possibilité d'ajouter un point sur un site web, de consulter ses statistiques personnelles ainsi que celles des autres joueurs, le tout accompagné d'un classement pour mesurer sa performance par rapport à la communauté de joueurs.
 
-## Objectif du Jeu
-Les deux robots en combat possèdent 3 cylindres à l'arrière, il y'a deux manières de gagner une partie:
-- Faire tomber les 3 cylindres à l'arrière du robot advèrse d'une manière ou d'une autre.
-- Renverser le robot adverse.
+## Objectif du projet
+
 
 ## système de Combat
 
