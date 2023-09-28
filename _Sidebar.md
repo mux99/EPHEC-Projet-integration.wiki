@@ -5,7 +5,6 @@
    - [Description du client](https://github.com/mux99/PocketBot/wiki/Analyse-des-besoins-et-Backlog#Description-du-client)
    - [Contacts avec le client](https://github.com/mux99/PocketBot/wiki/Analyse-des-besoins-et-Backlog#Contacts-avec-le-client)
    - [Description du projet](https://github.com/mux99/PocketBot/wiki/Analyse-des-besoins-et-Backlog#Description-du-projet)
-   - [Conception UI](https://github.com/mux99/PocketBot/wiki/Analyse-des-besoins#conception-de-lui)
 3. [Analyse technique: Architecture et Backend](https://github.com/mux99/PocketBot/wiki/Architecture-et-Backend)
    - [Architecture](https://github.com/mux99/PocketBot/wiki/Architecture-et-Backend#Architecture)
    - [Backend](https://github.com/mux99/PocketBot/wiki/Architecture-et-Backend#Backend)
