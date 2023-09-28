@@ -8,7 +8,7 @@
 | Dourov Maxime   | mux99         | [Lien US]              | [Lien US]                  |
 | Gendebien Jonas | jgendebien    | [Lien US]              | [Lien US]                  |
 | Grotard Amaury  | Amauryeen     | [Lien US]              | [Lien US]                  |
-| Libon Noé       | LibonNoe      | [Lien US]              | [Lien US]                  |
+| Libon Noé       | libonnoe      | [Lien US]              | [Lien US]                  |
 | Maes Simon      | MachiganMC    | [Lien US]              | [Lien US]                  |
 | Meire Julien    | julienmeire   | [Lien US]              | [Lien US]                  |
 | Moers Simon     | thePFLy       | [Lien US]              | [Lien US]                  |
