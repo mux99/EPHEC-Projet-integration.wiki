@@ -17,6 +17,8 @@
 
 Un jeu de combat de robots télécommandés à distance par téléphone ou PC, offrant une expérience compétitive. Après chaque victoire, l'utilisateur aura la possibilité d'ajouter un point sur un site web, de consulter ses statistiques personnelles ainsi que celles des autres joueurs, le tout accompagné d'un classement pour mesurer sa performance par rapport à la communauté de joueurs. Les robots sont doté de différents moyens de mettre l'autre K.O. mais néanmoins, ils sont conçus pour toujours pouvoir être ramené facilement à leurs état initial.
 
+## Aspects d'intégrations
+
 ## Liens vers les outils
 - [Gestionnaire de tâches](https://github.com/users/mux99/projects/1)
 <!--
