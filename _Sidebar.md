@@ -4,7 +4,7 @@
 1. [client](https://github.com/mux99/PocketBot/wiki/Client)
 2. [Projet](https://github.com/mux99/PocketBot/wiki/Projet)
 3. [Backlog](https://github.com/mux99/PocketBot/wiki#liens-vers-les-outils)
-4. [Intégration]()
+4. [Intégration](https://github.com/mux99/PocketBot/wiki#aspects-dint%C3%A9grations)
 5. [Sprints]()
 6. [Technologies]()
 7. [Méthodologie]()
