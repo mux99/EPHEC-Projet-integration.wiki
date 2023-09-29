@@ -13,15 +13,16 @@
 | Meire Julien    | julienmeire   | [Lien US]              | [Lien US]                  |
 | Moers Simon     | thePFLy       | [Lien US]              | [Lien US]                  |
 
+## Résumé du projet
 
-<!--`
+Un jeu de combat de robots télécommandés à distance par téléphone ou PC, offrant une expérience compétitive. Après chaque victoire, l'utilisateur aura la possibilité d'ajouter un point sur un site web, de consulter ses statistiques personnelles ainsi que celles des autres joueurs, le tout accompagné d'un classement pour mesurer sa performance par rapport à la communauté de joueurs. Les robots sont doté de différents moyens de mettre l'autre K.O. mais néanmoins, ils sont conçus pour toujours pouvoir être ramené facilement à leurs état initial.
+
+
+
+<!--
 ## problématique (point de l'ancient wiki)
 
 Le client constate que certaines personnes, y compris des élèves, éprouvent parfois des difficultés à occuper leur temps en attendant un événement quelconque. Par exemple, il peut arriver que des élèves attendent leur professeur sans savoir comment occuper cette période d'attente. Pour remédier à cette situation, il serait judicieux de proposer des activités ou des ressources qui leur permettent de tirer profit de ces moments d'attente de manière productive et surtout divertissante.
-
-## solution (point de l'ancient wiki)
-
-La solution consiste en un jeu de combat de robots télécommandés à distance par téléphone ou PC, offrant une expérience compétitive. Après chaque victoire, l'utilisateur aura la possibilité d'ajouter un point sur un site web, de consulter ses statistiques personnelles ainsi que celles des autres joueurs, le tout accompagné d'un classement pour mesurer sa performance par rapport à la communauté de joueurs.
 
 ## statistiques et Classement (point de l'ancient wiki)
 
@@ -70,15 +71,12 @@ Lorsque un joueur gagne la partie, le robot le détecte et met à jour les satis
 
 -->
 
-## Site du projet
-
-[Accès au site du projet](https://url_to_fill)
-
 ## Liens vers les outils
-
+<!--
 - [Gestionnaire de tâches](https://url_to_fill)
 - [Gestionnaire de temps](https://url_to_fill)
 - [Fichier de suivi](https://url_to_fill)
 - [Documentation de l'API](https://url_to_fill)
 - [Vidéo de présentation du projet final](https://url_to_fill)
 - ...
+-->
