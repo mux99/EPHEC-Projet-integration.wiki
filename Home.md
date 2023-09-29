@@ -1,4 +1,4 @@
-# Dev Web - Groupe [XX] - Projet [nom_projet]
+# Poket Bot - projet d'intégration - Groupe 7
 
 ## Membres du groupe
 
