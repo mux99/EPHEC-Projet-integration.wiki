@@ -1,6 +1,7 @@
 # Table des matières
 
-1. [Sujet et Groupe](https://github.com/mux99/PocketBot/wiki/Home)
+0. [Infos et Liens](https://github.com/mux99/PocketBot/wiki/Home)
+1. [client]()
 2. [Analyse des besoins et Backlog](https://github.com/mux99/PocketBot/wiki/Analyse-des-besoins-et-Backlog)
    - [Description du client](https://github.com/mux99/PocketBot/wiki/Analyse-des-besoins-et-Backlog#Description-du-client)
    - [Contacts avec le client](https://github.com/mux99/PocketBot/wiki/Analyse-des-besoins-et-Backlog#Contacts-avec-le-client)
