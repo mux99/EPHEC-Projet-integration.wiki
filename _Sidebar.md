@@ -1,7 +1,9 @@
 # Table des matières
 
 0. [Infos et Liens](https://github.com/mux99/PocketBot/wiki/Home)
-1. [client]()
+1. [client](https://github.com/mux99/PocketBot/wiki/Client)
+
+<!--
 2. [Analyse des besoins et Backlog](https://github.com/mux99/PocketBot/wiki/Analyse-des-besoins-et-Backlog)
    - [Description du client](https://github.com/mux99/PocketBot/wiki/Analyse-des-besoins-et-Backlog#Description-du-client)
    - [Contacts avec le client](https://github.com/mux99/PocketBot/wiki/Analyse-des-besoins-et-Backlog#Contacts-avec-le-client)
@@ -32,3 +34,4 @@
     - [Bilan global de la réalisation](https://github.com/mux99/PocketBot/wiki/Bilan-du-projet#Bilan-global-de-la-réalisation)
     - [Bilans individuels](https://github.com/mux99/PocketBot/wiki/Bilan-du-projet#Bilans-individuels)
 11. [Bibliographie](https://github.com/mux99/PocketBot/wiki/Bibliographie)
+-->
