@@ -13,6 +13,8 @@
 | Meire Julien    | julienmeire   | [Lien US]              | [Lien US]                  |
 | Moers Simon     | thePFLy       | [Lien US]              | [Lien US]                  |
 
+
+<!--
 ## problématique (point de l'ancient wiki)
 
 Le client constate que certaines personnes, y compris des élèves, éprouvent parfois des difficultés à occuper leur temps en attendant un événement quelconque. Par exemple, il peut arriver que des élèves attendent leur professeur sans savoir comment occuper cette période d'attente. Pour remédier à cette situation, il serait judicieux de proposer des activités ou des ressources qui leur permettent de tirer profit de ces moments d'attente de manière productive et surtout divertissante.
@@ -66,15 +68,7 @@ Les deux joueurs combattent en mettant en avant une stratégie ou un plan de com
 
 Lorsque un joueur gagne la partie, le robot le détecte et met à jour les satistiques du gagnant.
 
-## Description du projet (point de l'ancient wiki)
-
-[Résumé du projet : Besoin, client, cible. Version courte, 2-3 lignes]
-
-## Technologies choisies
-
-- Backend :
-- Frontend :
-- ...
+-->
 
 ## Site du projet
 
