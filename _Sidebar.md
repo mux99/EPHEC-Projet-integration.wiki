@@ -2,8 +2,8 @@
 
 0. [Infos et Liens](https://github.com/mux99/PocketBot/wiki/Home)
 1. [client](https://github.com/mux99/PocketBot/wiki/Client)
-2. [Projet]()
-3. [Backlog]()
+2. [Projet](https://github.com/mux99/PocketBot/wiki/Projet)
+3. [Backlog](https://github.com/mux99/PocketBot/wiki#liens-vers-les-outils)
 4. [Intégration]()
 5. [Sprints]()
 6. [Technologies]()
