@@ -28,3 +28,6 @@ Un jeu de combat de robots télécommandés à distance par téléphone ou PC, o
 - [Vidéo de présentation du projet final](https://url_to_fill)
 - ...
 -->
+
+## analyses
+[besoin matériels](https://github.com/mux99/PocketBot/wiki/analyse-mat%C3%A9riel-physisque)
