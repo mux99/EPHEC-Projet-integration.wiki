@@ -7,7 +7,7 @@ A titre de rappel le robot à réaliser doit pouvoir être contrôler en Bluetoo
 Affin de féliciter la vérification des score chaque robot doit savoir si il a perdu ou non par le biais de capteurs.
 
 <details>
-<summary>Il est également important de noté que tout le document qui suit base les besoin sur les premiers design.</summary>
+<summary>Il est également important de noté que tout le document qui suit base les besoin sur les premiers design. [cliquez pour voir les plans]</summary>
 
 ![](https://cdn.discordapp.com/attachments/613049042230050816/1158801542451830926/20231003_181758.jpg?ex=651d9189&is=651c4009&hm=f69ea093269c714d198b6c4e1f30ece680bbb53b227632c84ec01df00e338b33&)
 ![](https://cdn.discordapp.com/attachments/613049042230050816/1158801542812553226/20231003_181812.jpg?ex=651d9189&is=651c4009&hm=60e3f278706f31d3b00565dcdfc65535c3c9344c4ce0c0b4c8eb19636b366190&)
