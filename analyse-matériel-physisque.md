@@ -90,6 +90,18 @@ pour le calcul nous utiliseront des approximations et des moyennes faite au juge
 
 voici les estimations nécessaire:
 - acrylique
+ il est possible d'extraire du plan (image plus haut) la liste des panneau de 3mm qui seront nécessaires. nous utiliseront **0.00118 g/mm³** comme densité.
+ | taille (mm) | poids (g) |
+ | --- | --- |
+ | (205x120)*2 | |
+ | 60x140 | |
+ | 95x140 | |
+ | 70x100 | |
+ | (70x60)*2 | |
+ | 205x140 | |
+ | 50x140 | |
+ | 80x140 | |
+
 - deux moteurs
 - deux servos
 - une batterie
