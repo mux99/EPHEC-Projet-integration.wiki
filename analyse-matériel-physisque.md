@@ -16,13 +16,13 @@ Affin de féliciter la vérification des score chaque robot doit savoir si il a 
 
 # besoins
 voici la liste des pièces pour lesquels une réflexion individuelle est nécessaire:
-- moteur pour les déplacements
-- servo pour les bras
-- microcontrôleur
-- batterie
-- capteur magnétique
-- "accéléromètre"
-- courroie pour les chenilles
+-[] moteur pour les déplacements
+-[] servo pour les bras
+-[] microcontrôleur
+-[] batterie
+-[] capteur magnétique
+-[] "accéléromètre"
+-[] courroie pour les chenilles
 
 # évaluation des options
 ## le microcontrôleur
