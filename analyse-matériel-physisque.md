@@ -34,4 +34,6 @@ dans les gammes de microcontrôleur, deux marques sont a comparer: Arduino et Ra
 | prix | 12.5€ | 21.60€ | 21.60€ |  4.50€ |
 | Voltage (IN) | 7-21V | 7-12V | 7-12V | 1.8–5.5V |
 | PWM | 5 | 6 | 7 | 16 |
-| UART | 1 | 0 | 0 | 2 |
+| UART | 1 | 1 | 1 | 1 |
+| Analog IN | 8 | 8 | 12 | 3 |
+| clock | 20MHz | 16MHz | 16MHz | ~133 MHz |
