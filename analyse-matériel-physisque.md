@@ -81,3 +81,22 @@ comme décrit dans l'article (le lien Pfeifer) il existe un grand nombre de prof
 
 ==TODO==
 
+## moteurs et servos
+Les moteurs et servos devant directement interagir avec soit le robot soit un autre robot, il devient nécessaire de ce faire une idée générale du poids du robot. La raisons étant que le torque des moteurs et servos est un facteur décisif (le robot pourrais être immobilisé, lent ou ne pourrais pas renverser son adversaire.
+
+<details><summary>le poids est donc estimé à []Kg</summary>
+
+pour le calcul nous utiliseront des approximations et des moyennes faite au juger en parcourant la gamme de certains composants, le but n'est pas d’être précis alors peut ou pas de sources seront donnée. (par gain de temps)
+
+voici les estimations nécessaire:
+- acrylique
+- deux moteurs
+- deux servos
+- une batterie
+- un microcontrôleur
+- PLA (impression 3D)
+- électronique et cables
+- marge de sécurité
+
+
+</details>
