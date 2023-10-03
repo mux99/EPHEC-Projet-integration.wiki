@@ -29,8 +29,9 @@ voici la liste des pièces pour lesquels une réflexion individuelle est nécess
 dans les gammes de microcontrôleur, deux marques sont a comparer: Arduino et Raspberry
 étant donné que les besoins calculatoire sont petit pour ce projet, nous allons nous orienter vers les gamme de petites tailles et a bas prix:
 
-| critère | [Arduino Every](https://store.arduino.cc/collections/boards-modules/products/arduino-nano-every?_pos=1&_fid=bfeb70b6e&_ss=c) | [Arduino Nano](https://store.arduino.cc/collections/boards-modules/products/arduino-nano?_pos=8&_fid=bfeb70b6e&_ss=c) | [Arduino Micro](https://store.arduino.cc/collections/boards-modules/products/arduino-micro?_pos=9&_fid=bfeb70b6e&_ss=c) | [Raspberry PI Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) | [Raspberry PI Zero](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/) |
-| --- | --- | --- | --- | --- | --- | 
-| prix | 12.5€ | 21.60€ | 21.60€ |  4.50€ | 19.90€ |
-| Voltage (IN) | 7-21V | 7-12V | 7-12V | 1.8–5.5V | /? |
-| Voltage (OUT) |
+| critère | [Arduino Every](https://store.arduino.cc/collections/boards-modules/products/arduino-nano-every?_pos=1&_fid=bfeb70b6e&_ss=c) | [Arduino Nano](https://store.arduino.cc/collections/boards-modules/products/arduino-nano?_pos=8&_fid=bfeb70b6e&_ss=c) | [Arduino Micro](https://store.arduino.cc/collections/boards-modules/products/arduino-micro?_pos=9&_fid=bfeb70b6e&_ss=c) | [Raspberry PI Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) |
+| --- | --- | --- | --- | --- |
+| prix | 12.5€ | 21.60€ | 21.60€ |  4.50€ |
+| Voltage (IN) | 7-21V | 7-12V | 7-12V | 1.8–5.5V |
+| PWM | 5 | 6 | 7 | 16 |
+| UART | 1 | 0 | 0 | 2 |
