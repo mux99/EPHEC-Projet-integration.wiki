@@ -89,7 +89,7 @@ Les moteurs et servos devant directement interagir avec soit le robot soit un au
 pour le calcul nous utiliseront des approximations et des moyennes faite au juger en parcourant la gamme de certains composants, le but n'est pas d’être précis alors peut ou pas de sources seront donnée. (par gain de temps)
 
 voici les estimations nécessaire:
-- acrylique
+#### acrylique
  il est possible d'extraire du plan (image plus haut) la liste des panneau de 3mm qui seront nécessaires. nous utiliseront **0.00118 g/mm³** comme densité.
 
  | taille (mm) | poids (g) |
@@ -104,13 +104,13 @@ voici les estimations nécessaire:
  | 80x140 | |
  | total | |
 
-- deux moteurs
-- deux servos
-- une batterie
-- un microcontrôleur
-- PLA (impression 3D)
-- électronique et cables
-- marge de sécurité
+#### deux moteurs
+#### deux servos
+#### une batterie
+#### un microcontrôleur
+#### PLA (impression 3D)
+#### électronique et cables
+#### marge de sécurité
 
 
 </details>
