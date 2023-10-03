@@ -41,7 +41,8 @@ dans les gammes de microcontrôleur, deux marques sont a comparer: Arduino et Ra
 <details>
 <summary>contexte sur les valeurs</summary>
 
-- Voltage
+- <details><summary>Voltage</summary>
+ </details>
 - PWM
 - UART
 - Analog IN
