@@ -6,7 +6,8 @@
 3. [Backlog](https://github.com/mux99/PocketBot/wiki#liens-vers-les-outils)
 4. [Intégration](https://github.com/mux99/PocketBot/wiki#aspects-dint%C3%A9grations)
 5. [Sprints]()
-6. [Analyses]()
+6. Analyses:
+  - []()
 7. [Architecture / Schémas]()
 8. [Testing]()
 9. [Sécurité]()
