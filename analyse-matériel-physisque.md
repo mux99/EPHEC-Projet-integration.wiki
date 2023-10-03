@@ -21,7 +21,7 @@ voici la liste des pièces pour lesquels une réflexion individuelle est nécess
 - microcontrôleur
 - batterie
 - capteur magnétique
-- accéléromètre
+- "accéléromètre"
 - courroie pour les chenilles
 
 # évaluation des options
@@ -56,3 +56,13 @@ Ces deux types d'entrée seront utilisée pour la lecture des capteurs in faut 3
 <details><summary>Clock</summary>
 La vitesse de l’horloge dicte la vitesse a laquelle le programme tourne et donc la fréquence maximale de contrôle du robot (fréquence d’horloge * un nombre entre 0 et 1) ici tant que la valeur est supérieure a 10KHz c'est suffisant.
 </details>
+
+## Capteurs
+Lorsque il s'agit de capteurs, le moins cher possédant les caractéristiques requise fera parfaitement l'affaire.
+le comparatif ce fera via les prix de [MCHobby](https://shop.mchobby.be/) il s’agit probablement du site sur lequel nous feront la commande, il à été recommandé par un habitué de la robotique avec lequel nous avons parlé.
+
+### Capteur à effet hall
+étant donné que le but de notre capteur est juste de détecter la présence ou non de magnétisme il n'est pas nécessaire d'une échelle analogique précise. Nous choisiront donc le [US5881LUA](https://shop.mchobby.be/en/distance-proximity/86-senseur-effet-hall-us5881lua-extra-3232100000865.html) car son comportement de transistor est exactement ce que nous recherchons.
+
+### Accéléromètre
+dans ce cas ci prendre un accéléromètre serait 'Overkill' puis-que nous ne devons détecter que le retournement approximatif du robot une méthode mécanique sera donc plus appropriée. celle ci sera déterminée lors du design dans Fusion360. Un argument supplémentaire pour cette décision est que les accéléromètre sont chère (~20€) ce qui est équivalant au prix des microcontrôleurs.
