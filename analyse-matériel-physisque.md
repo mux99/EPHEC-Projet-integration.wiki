@@ -26,9 +26,14 @@ voici la liste des pièces pour lesquels une réflexion individuelle est nécess
 
 # évaluation des options
 ## le microcontrôleur
-dans les gammes de microcontrôleur, deux marques sont a comparer: Arduino et RaspberryPY
-| critère | Arduino | Raspberry |
-| --- | --- | --- |
-| | | |
+dans les gammes de microcontrôleur, deux marques sont a comparer: Arduino et Raspberry
+étant donné que les besoins calculatoire sont petit pour ce projet, nous allons nous orienter vers les gamme de petites tailles et a bas prix:
 
-# choix
+| critère | [Arduino Every](https://store.arduino.cc/collections/boards-modules/products/arduino-nano-every?_pos=1&_fid=bfeb70b6e&_ss=c) | [Arduino Nano](https://store.arduino.cc/collections/boards-modules/products/arduino-nano?_pos=8&_fid=bfeb70b6e&_ss=c) | [Arduino Micro](https://store.arduino.cc/collections/boards-modules/products/arduino-micro?_pos=9&_fid=bfeb70b6e&_ss=c) | [Raspberry PI Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) | [Raspberry PI Zero](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/) |
+| --- | --- | --- | --- | --- | --- | 
+| prix |
+| language |
+|  |
+
+# bibliographie
+- 
