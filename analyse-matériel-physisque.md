@@ -1,8 +1,19 @@
 # problématique
+comme expliqué dans la présentation générale du projet, nous devons construire 
+ robot. Affin de faciliter les calculs, toutes les estimations de coût seront pour un seul robot. Les économie d'échelles permettrons donc de réduire certains coût l'hors de la réalisation. A noter que l'estimation pessimiste permet de ce prémunir d'imprévus de fabrications.
+
+A titre de rappel le robot à réaliser doit pouvoir être contrôler en Bluetooth, peut ce déplacer et possède un moyen de retourner l'adversaire ainsi que trois vies (émenté) détachable.
+
+Affin de féliciter la vérification des score chaque robot doit savoir si il a perdu ou non par le biais de capteurs.
+
+Il est également important de noté que tout le document qui suit base les besoin sur les premiers design
+![](https://cdn.discordapp.com/attachments/613049042230050816/1158801542451830926/20231003_181758.jpg?ex=651d9189&is=651c4009&hm=f69ea093269c714d198b6c4e1f30ece680bbb53b227632c84ec01df00e338b33&)
+![](https://cdn.discordapp.com/attachments/613049042230050816/1158801542812553226/20231003_181812.jpg?ex=651d9189&is=651c4009&hm=60e3f278706f31d3b00565dcdfc65535c3c9344c4ce0c0b4c8eb19636b366190&)
 
 # besoins
-- 2 moteurs pour les déplacements
-- 2 servo pour les bras
+voici la liste des pièces pour lesquels une réflexion individuelle est nécessaire:
+- moteur pour les déplacements
+- servo pour les bras
 - 1 arduino micro
 - 1 batterie (lipo)
 - x couroie pour les chenilles
