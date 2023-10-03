@@ -31,27 +31,28 @@ dans les gammes de microcontrôleur, deux marques sont a comparer: Arduino et Ra
 
 | critère | [Arduino Every](https://store.arduino.cc/collections/boards-modules/products/arduino-nano-every?_pos=1&_fid=bfeb70b6e&_ss=c) | [Arduino Nano](https://store.arduino.cc/collections/boards-modules/products/arduino-nano?_pos=8&_fid=bfeb70b6e&_ss=c) | [Arduino Micro](https://store.arduino.cc/collections/boards-modules/products/arduino-micro?_pos=9&_fid=bfeb70b6e&_ss=c) | [Raspberry PI Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) |
 | --- | --- | --- | --- | --- |
-| prix | 12.5€ | 21.60€ | 21.60€ |  4.50€ |
+| prix (officiels) | 12.5€ | 21.60€ | 21.60€ |  4.50€ |
 | Voltage (IN) | 7-21V | 7-12V | 7-12V | 1.8–5.5V |
 | PWM | 5 | 6 | 7 | 16 |
 | UART | 1 | 1 | 1 | 1 |
 | Analog IN | 8 | 8 | 12 | 3 |
+| Digital IN | 21 | 22 | 20 | 26 |
 | Clock | 20MHz | 16MHz | 16MHz | ~133 MHz |
 
-#### contexte sur les valeurs_
+#### contexte sur les valeurs
 
 <details><summary>Voltage</summary>
 Le voltage en entrée en intéressant si on peut le faire coïncider avec celui de la batterie mais comme il est toujours possible d'utiliser un convertisseur on peut largement l'ignorer pour le moment.
 </details>
 <details><summary>PWM</summary>
-PWM ou "pulse width modulation" est un type de signal qui va nous permettre de contrôler les servo, et certains types de moteurs par sécuritée il nous en faut donc un minimum de 4. 
+PWM ou "pulse width modulation" est un type de signal qui va nous permettre de contrôler les servo, et certains types de moteurs par sécurité il nous en faut donc un minimum de 4 (il est possible que l'on en utilise que deux). 
 </details>
 <details><summary>UART</summary>
-
+UART est l'un des standard de communication 'Serial' il est nécessaire pour connecter le module Bluetooth (1 suffit)
 </details>
-<details><summary>Analog IN</summary>
-
+<details><summary>Analog IN & Digital IN</summary>
+Ces deux types d'entrée seront utilisée pour la lecture des capteurs in faut 3 analogiques pour les capteur 'Hall' et plusieurs autres selon l’accéléromètre qui sera choisit.
 </details>
 <details><summary>Clock</summary>
-
+La vitesse de l’horloge dicte la vitesse a laquelle le programme tourne et donc la fréquence maximale de contrôle du robot (fréquence d’horloge * un nombre entre 0 et 1) ici tant que la valeur est supérieure a 10KHz c'est suffisant.
 </details>
