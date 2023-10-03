@@ -116,3 +116,7 @@ voici les estimations nécessaire:
 
 
 </details>
+
+https://shop.mchobby.be/en/dc-motor/803-motor-12v-191-axis-6mm-d-37d-metal-gear-3232100008038.html
+
+https://shop.mchobby.be/en/dc-motor/1434-motor-12v-501-6mm-d-shaft-37d-metal-gearbox-64-cpr-encoder-3232100014343.html
