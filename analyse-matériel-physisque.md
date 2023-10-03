@@ -71,3 +71,8 @@ Dans le cas ou celui ci ne conviendrait pas, le [SS495A](https://shop.mchobby.be
 
 ### Accéléromètre
 dans ce cas ci prendre un accéléromètre serait 'Overkill' puis-que nous ne devons détecter que le retournement approximatif du robot une méthode mécanique sera donc plus appropriée. celle ci sera déterminée lors du design dans Fusion360. Un argument supplémentaire pour cette décision est que les accéléromètre sont chère (~20€) ce qui est équivalant au prix des microcontrôleurs.
+
+## Courroie
+le choix des courroie est complexe car il s’agit d'un élément autant esthétique que fonctionnel. Étant donné l’infinité de configuration possible, Il est important de commencer par du contexte des différente variables.
+
+![](https://www.pfeiferindustries.com/images/articles/CTD_Timing_Belt_Tooth_Profile.jpg) diagramme vient de [Pfeifer Industries](https://www.pfeiferindustries.com/timing-belt-tooth-profiles-and-pitches) un fabriquant de ce type de produit
