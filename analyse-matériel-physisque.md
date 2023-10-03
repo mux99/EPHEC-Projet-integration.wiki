@@ -25,6 +25,7 @@ voici la liste des pièces pour lesquels une réflexion individuelle est nécess
 - [ ] courroie pour les chenilles
 - [ ] structure interne
 - [ ] extérieur
+- [ ] assemblage
 
 # évaluation des options
 ## le microcontrôleur
