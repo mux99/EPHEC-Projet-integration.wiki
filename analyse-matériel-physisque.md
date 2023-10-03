@@ -23,6 +23,8 @@ voici la liste des pièces pour lesquels une réflexion individuelle est nécess
 - [x] capteur magnétique
 - [x] "accéléromètre"
 - [ ] courroie pour les chenilles
+- [ ] structure interne
+- [ ] extérieur
 
 # évaluation des options
 ## le microcontrôleur
