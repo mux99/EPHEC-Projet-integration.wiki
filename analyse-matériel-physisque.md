@@ -38,13 +38,13 @@ dans les gammes de microcontrôleur, deux marques sont a comparer: Arduino et Ra
 | Analog IN | 8 | 8 | 12 | 3 |
 | Clock | 20MHz | 16MHz | 16MHz | ~133 MHz |
 
-**__contexte sur les valeurs__**
+#### contexte sur les valeurs_
 
 <details><summary>Voltage</summary>
-
+Le voltage en entrée en intéressant si on peut le faire coïncider avec celui de la batterie mais comme il est toujours possible d'utiliser un convertisseur on peut largement l'ignorer pour le moment.
 </details>
 <details><summary>PWM</summary>
-
+PWM ou "pulse width modulation" est un type de signal qui va nous permettre de contrôler les servo, et certains types de moteurs par sécuritée il nous en faut donc un minimum de 4. 
 </details>
 <details><summary>UART</summary>
 
