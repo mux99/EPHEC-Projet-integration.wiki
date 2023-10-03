@@ -90,19 +90,21 @@ pour le calcul nous utiliseront des approximations et des moyennes faite au juge
 
 voici les estimations nécessaire:
 - acrylique
- il est possible d'extraire du plan (image plus haut) la liste des panneau de 3mm qui seront nécessaires. nous utiliseront **0.00118 g/mm³** comme densité.
+ il est possible d'extraire du plan (image plus haut) la liste des panneau qui seront nécessaires. nous utiliseront **0.00118 g/mm³** comme densité.
 
- | taille (mm) | poids (g) |
+ | taille (mm) | poids 3mm (g) |
  | --- | --- |
- | (205x120)*2 | |
- | 60x140 | |
- | 95x140 | |
- | 70x100 | |
- | (70x60)*2 | |
- | 205x140 | |
- | 50x140 | |
- | 80x140 | |
- | total | |
+ | (205x120)*2 | 174.168 |
+ | 60x140 | 29.736 |
+ | 95x140 | 47.082 |
+ | 70x100 | 24.78 |
+ | (70x60)*2 | 29.736 |
+ | 205x140 | 101.598 |
+ | 50x140 | 24.78 |
+ | 80x140 | 39.648 |
+ | total | **471.528g** |
+
+ a titre indicatif, le poids pour 4mm est: **628.704g** et 5mm est **785.88g**
 
 - deux moteurs
 - deux servos
