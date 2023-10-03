@@ -102,7 +102,7 @@ voici les estimations nécessaire:
  | 205x140 | 101.598 |
  | 50x140 | 24.78 |
  | 80x140 | 39.648 |
- | total | **471.528g** |
+ | **total** | **471.528g** |
 
  a titre indicatif, le poids pour 4mm est: **628.704g** et 5mm est **785.88g**
 
