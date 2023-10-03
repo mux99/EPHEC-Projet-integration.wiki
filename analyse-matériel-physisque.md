@@ -78,3 +78,6 @@ le choix des courroie est complexe car il s’agit d'un élément autant esthét
 ![](https://www.pfeiferindustries.com/images/articles/CTD_Timing_Belt_Tooth_Profile.jpg) diagramme vient de [Pfeifer Industries](https://www.pfeiferindustries.com/timing-belt-tooth-profiles-and-pitches) un fabriquant de ce type de produit
 
 comme décrit dans l'article (le lien Pfeifer) il existe un grand nombre de profils différent. Cependant, pour nos besoin le profil n'est pas très important, le seul facteur est la facilitée de le reproduire pour la création des roues (imprimée en 3D)
+
+==TODO==
+
