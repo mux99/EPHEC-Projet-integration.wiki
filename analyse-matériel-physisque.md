@@ -18,12 +18,17 @@ Affin de féliciter la vérification des score chaque robot doit savoir si il a 
 voici la liste des pièces pour lesquels une réflexion individuelle est nécessaire:
 - moteur pour les déplacements
 - servo pour les bras
-- 1 arduino micro
-- 1 batterie (lipo)
-- x couroie pour les chenilles
-- x panneau d'acrylique (3mm)
-- x impression 3D
+- microcontrôleur
+- batterie
+- capteur magnétique
+- accéléromètre
+- courroie pour les chenilles
 
-# options
+# évaluation des options
+## le microcontrôleur
+dans les gammes de microcontrôleur, deux marques sont a comparer: Arduino et RaspberryPY
+| critère | Arduino | Raspberry |
+| --- | --- | --- |
+| | | |
 
 # choix
