@@ -38,22 +38,20 @@ dans les gammes de microcontrôleur, deux marques sont a comparer: Arduino et Ra
 | Analog IN | 8 | 8 | 12 | 3 |
 | Clock | 20MHz | 16MHz | 16MHz | ~133 MHz |
 
-<details>
-<summary>contexte sur les valeurs</summary>
+**__contexte sur les valeurs__**
 
-- <details><summary>Voltage</summary>
+<details><summary>Voltage</summary>
 
- </details>
-- <details><summary>PWM</summary>
+</details>
+<details><summary>PWM</summary>
 
- </details>
-- <details><summary>UART</summary>
+</details>
+<details><summary>UART</summary>
 
- </details>
-- <details><summary>Analog IN</summary>
+</details>
+<details><summary>Analog IN</summary>
 
- </details>
-- <details><summary>Clock</summary>
+</details>
+<details><summary>Clock</summary>
 
- </details>
 </details>
