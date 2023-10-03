@@ -31,8 +31,8 @@ dans les gammes de microcontrôleur, deux marques sont a comparer: Arduino et Ra
 
 | critère | [Arduino Every](https://store.arduino.cc/collections/boards-modules/products/arduino-nano-every?_pos=1&_fid=bfeb70b6e&_ss=c) | [Arduino Nano](https://store.arduino.cc/collections/boards-modules/products/arduino-nano?_pos=8&_fid=bfeb70b6e&_ss=c) | [Arduino Micro](https://store.arduino.cc/collections/boards-modules/products/arduino-micro?_pos=9&_fid=bfeb70b6e&_ss=c) | [Raspberry PI Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) | [Raspberry PI Zero](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/) |
 | --- | --- | --- | --- | --- | --- | 
-| prix |
-| language |
+| prix | 12.5€ | 21.60€ | 21.60€ |  4.50€ | 19.90€ |
+| languag |
 |  |
 
 # bibliographie
