@@ -16,8 +16,8 @@ Affin de féliciter la vérification des score chaque robot doit savoir si il a 
 
 # besoins
 voici la liste des pièces pour lesquels une réflexion individuelle est nécessaire:
-- [ ] moteur pour les déplacements
-- [ ] servo pour les bras
+- [x] moteur pour les déplacements
+- [x] servo pour les bras
 - [x] microcontrôleur
 - [ ] batterie
 - [ ] charge de la batterie
@@ -84,6 +84,8 @@ comme décrit dans l'article (le lien Pfeifer) il existe un grand nombre de prof
 
 ## moteurs
 
+Le choix du moteur est crucial car il s’agit de la pièce directement responsable de la qualité du guidage. Pour que celle ci soit le plus fun possible nous voulons que le robot puisse se déplacer et changer de direction rapidement. Pour cela, il nous faut un moteur capable d'endiguer l’inertie du robot. La valeur que l'on recherche est donc un haut torque ou couple. il est également important que le moteur ne tourne pas trop vite (même ci il n'atteindra jamais la vitesse renseignée une fois monté au robot)
+
 | critère | [MOT-GEARM-19:1](https://shop.mchobby.be/en/dc-motor/803-motor-12v-191-axis-6mm-d-37d-metal-gear-3232100008038.html) | [MOT-GEARM-50:1](https://shop.mchobby.be/en/dc-motor/805-motor-12v-501-axis-6mm-d-37d-metal-gear-3232100008052.html) | [MOT-GEARM-1:1-CPR64](https://shop.mchobby.be/en/dc-motor/1635-moteur-12v-11-axe-6mm-d-37d-encodeur-cpr64-3232100016354.html) | [MOT-GEARM-25:1-20D](https://shop.mchobby.be/en/dc-motor/1718-moteur-6v-251-axe-4mm-d-20d-engrenage-metal-3232100017184-pololu.html) |
 | --- | --- | --- | --- | --- |
 | Prix | | | | |
@@ -93,7 +95,25 @@ comme décrit dans l'article (le lien Pfeifer) il existe un grand nombre de prof
 | Vitesse | 500 RPM | 200 RPM | 10.000 RPM | ? |
 | Control | [L298N](https://wiki.mchobby.be/index.php?title=Pont-H_L298N) | [L298N](https://wiki.mchobby.be/index.php?title=Pont-H_L298N) | [L298N](https://wiki.mchobby.be/index.php?title=Pont-H_L298N) | DC |
 
+<details><summary>Voltage</summary>
+Le voltage nous indique le voltage de batterie dont nous auront besoin. il est préférable de ne pas convertir le courant pour les moteurs car ils sont gourmand, cela créerais des pertes inutiles.
+</details>
+<details><summary>Torque</summary>
+il s’agit de la force angulaire du moteur, comme le moteur actionne une roue et pas un bras il n'y a pas de risque que le robot n'avance pas mais une valeur élevée permet de rapidement changer le robot de direction, ce qui augmente la finesse de contrôle.
+</details>
+<details><summary>Ratio</summary>
+Les moteurs on tous une boite de réduction. c'est une série d'engrenage qui réduise la vitesse de rotation pour obtenir plus de force angulaire. 
+</details>
+<details><summary>Vitesse</summary>
+La vitesse est exprimée en rpm ou rotation par minute comme dit plus haut, une valeur trop élevée est purement inutile
+</details>
+<details><summary>Control</summary>
+le système de contrôle indique si il faut un contrôleur de moteur ou juste un courant DC.
+</details>
+
 ## servos
+
+
 | critère | [SERVO-TP-SG90](https://shop.mchobby.be/en/servo-motor/64-micro-servo-tower-pro-sg90-sg92r-3232100000643.html) | [ SERVO-TP-SG5010](https://shop.mchobby.be/en/servo-motor/85-standard-servo-sg5010-3232100000858.html) | [SERVO-HD-DSM44](https://shop.mchobby.be/en/servo-motor/506-servo-standard-tower-pro-sg5010-3232100005068.html) | [SERVO-CONT-ROT-SG90](https://shop.mchobby.be/en/servo-motor/1388-continuous-rotation-micro-servo-motor-sg90-sizing-3232100013889.html) | [SERVO-MG90](https://shop.mchobby.be/en/servo-motor/1880-mg90-micro-servo-270-metal-analog-feedback-3232100018808-dfrobot.html) |
 | --- | --- | --- | --- | --- | --- |
 | Prix | 7.82€ | 13.70€ | 15.84€ | 9.08€ | 9.20€ |
