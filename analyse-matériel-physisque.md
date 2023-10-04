@@ -131,6 +131,15 @@ il s’agit de la vitesse de rotation du servo mais comme les servos ne font pas
 l'angle max possible pour le servo toujours par ce qu'il ne peut pas faire de tours complet.
 </details>
 
+## Batterie
+Pour des raisons évidente nous n'utiliseront pas de pilles AA standard, il nous faut donc une batterie rechargeable pour cela, le standard dans le domaine de la robotique c'est les batteries LiPo pour "Lithium polymer" le problème de ces batteries est leurs prix, l’alternative est une batterie lithium moins chère mais aussi moins de capacité pour un volume donné.
+
+### Modèle
+==TODO==
+
+### Charge
+==TODO==
+
 ## Électronique supplémentaire
 - [port USB-C](https://shop.mchobby.be/en/breakout/1451-usb-20-type-c-connector-breakout-board-usb-c-3232100014510-pololu.html) pour la charge **5.28€**
 - [pont H](https://opencircuit.be/product/l298n-motor-driver-module-h-bridge) pour le contrôle des moteurs **4.65€**
