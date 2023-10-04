@@ -86,6 +86,7 @@ comme décrit dans l'article (le lien Pfeifer) il existe un grand nombre de prof
 
 | critère | [MOT-GEARM-19:1](https://shop.mchobby.be/en/dc-motor/803-motor-12v-191-axis-6mm-d-37d-metal-gear-3232100008038.html) | [MOT-GEARM-50:1](https://shop.mchobby.be/en/dc-motor/805-motor-12v-501-axis-6mm-d-37d-metal-gear-3232100008052.html) | [MOT-GEARM-1:1-CPR64](https://shop.mchobby.be/en/dc-motor/1635-moteur-12v-11-axe-6mm-d-37d-encodeur-cpr64-3232100016354.html) | [MOT-GEARM-25:1-20D](https://shop.mchobby.be/en/dc-motor/1718-moteur-6v-251-axe-4mm-d-20d-engrenage-metal-3232100017184-pololu.html) |
 | --- | --- | --- | --- | --- |
+| Prix | | | | |
 | Voltage | 12V | 12V | 12V | 6V |
 | Torque (Kg-cm)| 5 | 12 | 0,5 | 1,9 |
 | Ratio | 19:1 | 50:1 | 1:1 | 25:1 |
@@ -93,7 +94,16 @@ comme décrit dans l'article (le lien Pfeifer) il existe un grand nombre de prof
 | Control | [L298N](https://wiki.mchobby.be/index.php?title=Pont-H_L298N) | [L298N](https://wiki.mchobby.be/index.php?title=Pont-H_L298N) | [L298N](https://wiki.mchobby.be/index.php?title=Pont-H_L298N) | DC |
 
 ## servos
+| critère | [SERVO-TP-SG90](https://shop.mchobby.be/en/servo-motor/64-micro-servo-tower-pro-sg90-sg92r-3232100000643.html) | [ SERVO-TP-SG5010](https://shop.mchobby.be/en/servo-motor/85-standard-servo-sg5010-3232100000858.html) | [SERVO-HD-DSM44](https://shop.mchobby.be/en/servo-motor/506-servo-standard-tower-pro-sg5010-3232100005068.html) | [SERVO-CONT-ROT-SG90](https://shop.mchobby.be/en/servo-motor/1388-continuous-rotation-micro-servo-motor-sg90-sizing-3232100013889.html) | [SERVO-MG90](https://shop.mchobby.be/en/servo-motor/1880-mg90-micro-servo-270-metal-analog-feedback-3232100018808-dfrobot.html) |
+| --- | --- | --- | --- | --- | --- |
+| Prix | 7.82€ | 13.70€ | 15.84€ | 9.08€ | 9.20€ |
+| Torque (kg-cm) | 1.2 | 8 | 1.6 ou 1.2 | 1.2 | ? | 1.3 ou 1.5 |
+| vitesse Ang (sec/60°) | 0.12 | 0.11 | 0.07 ou 0.09 | 0.12 ou 0.1 |
+| Voltage | 4.8-6v | 3.5-8.4v | 4.8-6v | 4.8-6v | 4.8V-6V |
+| Angle max | 0-180° | 0-180° | 0-90° | continuous |
 
 https://shop.mchobby.be/en/breakout/1451-usb-20-type-c-connector-breakout-board-usb-c-3232100014510-pololu.html
 
 https://shop.mchobby.be/en/dc-motor/2283-12mm-hex-wheel-adapter-for-6mm-shaft-20mm-len-2-pack-3232100022836.html
+
+https://opencircuit.be/product/l298n-motor-driver-module-h-bridge
