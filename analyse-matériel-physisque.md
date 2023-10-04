@@ -82,54 +82,13 @@ comme décrit dans l'article (le lien Pfeifer) il existe un grand nombre de prof
 
 ==TODO==
 
-## moteurs et servos
-Les moteurs et servos devant directement interagir avec soit le robot soit un autre robot, il devient nécessaire de ce faire une idée générale du poids du robot. La raisons étant que le torque des moteurs et servos est un facteur décisif (le robot pourrais être immobilisé, lent ou ne pourrais pas renverser son adversaire.
+## moteurs
 
-<details><summary>le poids est donc estimé à []Kg</summary>
-
-pour le calcul nous utiliseront des approximations et des moyennes faite au juger en parcourant la gamme de certains composants, le but n'est pas d’être précis alors peut ou pas de sources seront donnée. (par gain de temps)
-
-voici les estimations nécessaire:
-- acrylique
- il est possible d'extraire du plan (image plus haut) la liste des panneau qui seront nécessaires. nous utiliseront **0.00118 g/mm³** comme densité.
-
- | taille (mm) | poids 3mm (g) |
- | --- | --- |
- | (205x120)*2 | 174.168 |
- | 60x140 | 29.736 |
- | 95x140 | 47.082 |
- | 70x100 | 24.78 |
- | (70x60)*2 | 29.736 |
- | 205x140 | 101.598 |
- | 50x140 | 24.78 |
- | 80x140 | 39.648 |
- | **total** | **471.528g** |
-
- a titre indicatif, le poids pour 4mm est: **628.704g** et 5mm est **785.88g**
-
-- deux moteurs  
-pour estimer le poids du moteur on utilise deux moteurs type ([1](https://shop.mchobby.be/en/dc-motor/803-motor-12v-191-axis-6mm-d-37d-metal-gear-3232100008038.html) ,[2](https://shop.mchobby.be/en/dc-motor/1434-motor-12v-501-6mm-d-shaft-37d-metal-gearbox-64-cpr-encoder-3232100014343.html) ).
-
-puis que les ratio de réduction ne changent pas le poids, on peut largement l'ignorer ici. on se retrouve donc avec `2 * 188g = 376g` 
-
-- deux servos  
-même approche que pour les moteurs. [tel que celui ci](https://shop.mchobby.be/en/servo-motor/64-micro-servo-tower-pro-sg90-sg92r-3232100000643.html) ici comme ils sont tous largement identique au niveau du format. donc `9 * 2 = 18g`
-
-- une batterie  
-?
-
-- un microcontrôleur
+| critère | [MOT-GEARM-19:1](https://shop.mchobby.be/en/dc-motor/803-motor-12v-191-axis-6mm-d-37d-metal-gear-3232100008038.html) | [MOT-GEARM-50:1](https://shop.mchobby.be/en/dc-motor/805-motor-12v-501-axis-6mm-d-37d-metal-gear-3232100008052.html) | [MOT-GEARM-1:1-CPR64](https://shop.mchobby.be/en/dc-motor/1635-moteur-12v-11-axe-6mm-d-37d-encodeur-cpr64-3232100016354.html) | [MOT-GEARM-25:1-20D](https://shop.mchobby.be/en/dc-motor/1718-moteur-6v-251-axe-4mm-d-20d-engrenage-metal-3232100017184-pololu.html) |
+| --- | --- | --- | --- | --- |
+| | | | | |
 
 
-- PLA (impression 3D)
-
-
-- électronique et cables
-
-
-- marge de sécurité
-
-
-</details>
+## servos
 
 https://shop.mchobby.be/en/breakout/1451-usb-20-type-c-connector-breakout-board-usb-c-3232100014510-pololu.html
