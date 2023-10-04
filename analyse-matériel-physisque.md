@@ -92,3 +92,5 @@ comme décrit dans l'article (le lien Pfeifer) il existe un grand nombre de prof
 ## servos
 
 https://shop.mchobby.be/en/breakout/1451-usb-20-type-c-connector-breakout-board-usb-c-3232100014510-pololu.html
+
+https://shop.mchobby.be/en/dc-motor/2283-12mm-hex-wheel-adapter-for-6mm-shaft-20mm-len-2-pack-3232100022836.html
