@@ -95,7 +95,7 @@ comme décrit dans l'article (le lien Pfeifer) il existe un grand nombre de prof
 
 ## servos
 | critère | [SERVO-TP-SG90](https://shop.mchobby.be/en/servo-motor/64-micro-servo-tower-pro-sg90-sg92r-3232100000643.html) | [ SERVO-TP-SG5010](https://shop.mchobby.be/en/servo-motor/85-standard-servo-sg5010-3232100000858.html) | [SERVO-HD-DSM44](https://shop.mchobby.be/en/servo-motor/506-servo-standard-tower-pro-sg5010-3232100005068.html) | [SERVO-CONT-ROT-SG90](https://shop.mchobby.be/en/servo-motor/1388-continuous-rotation-micro-servo-motor-sg90-sizing-3232100013889.html) | [SERVO-MG90](https://shop.mchobby.be/en/servo-motor/1880-mg90-micro-servo-270-metal-analog-feedback-3232100018808-dfrobot.html) |
-| --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- |
 | Prix | 7.82€ | 13.70€ | 15.84€ | 9.08€ | 9.20€ |
 | Torque (kg-cm) | 1.2 | 8 | 1.6 ou 1.2 | 1.2 | 1.3 ou 1.5 |
 | vitesse Ang (sec/60°) | 0.12 | 0.11 | 0.07 ou 0.09 | ? | 0.12 ou 0.1 |
