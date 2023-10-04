@@ -27,6 +27,7 @@ voici la liste des pièces pour lesquels une réflexion individuelle est nécess
 - [ ] structure interne
 - [ ] extérieur
 - [ ] assemblage
+- [ ] électronique supplémentaire
 
 # évaluation des options
 ## le microcontrôleur
@@ -113,6 +114,7 @@ le système de contrôle indique si il faut un contrôleur de moteur ou juste un
 
 ## servos
 
+Le choix des servo est uniquement celui de la puissance (tempérée par le prix)
 
 | critère | [SERVO-TP-SG90](https://shop.mchobby.be/en/servo-motor/64-micro-servo-tower-pro-sg90-sg92r-3232100000643.html) | [ SERVO-TP-SG5010](https://shop.mchobby.be/en/servo-motor/85-standard-servo-sg5010-3232100000858.html) | [SERVO-HD-DSM44](https://shop.mchobby.be/en/servo-motor/506-servo-standard-tower-pro-sg5010-3232100005068.html) | [SERVO-CONT-ROT-SG90](https://shop.mchobby.be/en/servo-motor/1388-continuous-rotation-micro-servo-motor-sg90-sizing-3232100013889.html) | [SERVO-MG90](https://shop.mchobby.be/en/servo-motor/1880-mg90-micro-servo-270-metal-analog-feedback-3232100018808-dfrobot.html) |
 | --- | --- | --- | --- | --- | --- |
@@ -122,8 +124,15 @@ le système de contrôle indique si il faut un contrôleur de moteur ou juste un
 | Voltage | 4.8-6v | 3.5-8.4v | 4.8-6v | 4.8-6v | 4.8V-6V |
 | Angle max | 0-180° | 0-180° | 0-90° | continuous | 0-270° |
 
-https://shop.mchobby.be/en/breakout/1451-usb-20-type-c-connector-breakout-board-usb-c-3232100014510-pololu.html
+<details><summary>vitesse angulaire</summary>
+il s’agit de la vitesse de rotation du servo mais comme les servos ne font pas de tours complet (sauf exception) c'est mesurée en seconde / 60°, soit le temps nécessaire pour une rotation de 60°
+</details>
+<details><summary>angle max</summary>
+l'angle max possible pour le servo toujours par ce qu'il ne peut pas faire de tours complet.
+</details>
+
+## Électronique supplémentaire
+- [port USB-C](https://shop.mchobby.be/en/breakout/1451-usb-20-type-c-connector-breakout-board-usb-c-3232100014510-pololu.html) pour la charge **5.28€**
+- [pont H](https://opencircuit.be/product/l298n-motor-driver-module-h-bridge) pour le contrôle des moteurs **4.65€**
 
 https://shop.mchobby.be/en/dc-motor/2283-12mm-hex-wheel-adapter-for-6mm-shaft-20mm-len-2-pack-3232100022836.html
-
-https://opencircuit.be/product/l298n-motor-driver-module-h-bridge
