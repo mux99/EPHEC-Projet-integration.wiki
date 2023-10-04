@@ -107,11 +107,13 @@ voici les estimations nécessaire:
  a titre indicatif, le poids pour 4mm est: **628.704g** et 5mm est **785.88g**
 
 - deux moteurs
-pour estimer le poids du moteur on utilise deux moteurs type ( [1](https://shop.mchobby.be/en/dc-motor/803-motor-12v-191-axis-6mm-d-37d-metal-gear-3232100008038.html) [2](https://shop.mchobby.be/en/dc-motor/1434-motor-12v-501-6mm-d-shaft-37d-metal-gearbox-64-cpr-encoder-3232100014343.html) ).
+pour estimer le poids du moteur on utilise deux moteurs type ([1](https://shop.mchobby.be/en/dc-motor/803-motor-12v-191-axis-6mm-d-37d-metal-gear-3232100008038.html) ,[2](https://shop.mchobby.be/en/dc-motor/1434-motor-12v-501-6mm-d-shaft-37d-metal-gearbox-64-cpr-encoder-3232100014343.html) ).
 
-puis que les ratio de réduction ne changent pas le poids, on peut largement l'ignorer ici. on se retrouve donc avec ** 2 * 188g = 376g ** 
+puis que les ratio de réduction ne changent pas le poids, on peut largement l'ignorer ici. on se retrouve donc avec `2 * 188g = 376g` 
 
 - deux servos
+même approche que pour les moteurs. [tel que celui ci](https://shop.mchobby.be/en/servo-motor/64-micro-servo-tower-pro-sg90-sg92r-3232100000643.html) ici comme ils sont tous largement identique au niveau du format. donc `9 * 2 = 18g`
+
 - une batterie
 - un microcontrôleur
 - PLA (impression 3D)
