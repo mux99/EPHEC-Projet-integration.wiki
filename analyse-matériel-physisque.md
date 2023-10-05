@@ -140,14 +140,13 @@ Pour des raisons évidente nous n'utiliseront pas de pilles AA standard, il nous
 ### Charge
 ==TODO==
 
-## Électronique supplémentaire
+## Composants supplémentaire
 - [port USB-C](https://shop.mchobby.be/en/breakout/1451-usb-20-type-c-connector-breakout-board-usb-c-3232100014510-pololu.html) pour la charge **5.28€**
 - [pont H](https://opencircuit.be/product/l298n-motor-driver-module-h-bridge) pour le contrôle des moteurs **4.65€**
 
 - [receveur bluetoth](https://www.benl.ebay.be/itm/166101829011) **3.56€**
 - Bouton power (switch)
+- vis m3 ou m4
+- bearings (roues passives)
 
 https://shop.mchobby.be/en/dc-motor/2283-12mm-hex-wheel-adapter-for-6mm-shaft-20mm-len-2-pack-3232100022836.html
-
-### m3/m4 screw
-### Bearings
