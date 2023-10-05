@@ -89,7 +89,7 @@ Le choix du moteur est crucial car il s’agit de la pièce directement responsa
 
 | critère | [MOT-GEARM-19:1](https://shop.mchobby.be/en/dc-motor/803-motor-12v-191-axis-6mm-d-37d-metal-gear-3232100008038.html) | [MOT-GEARM-50:1](https://shop.mchobby.be/en/dc-motor/805-motor-12v-501-axis-6mm-d-37d-metal-gear-3232100008052.html) | [MOT-GEARM-1:1-CPR64](https://shop.mchobby.be/en/dc-motor/1635-moteur-12v-11-axe-6mm-d-37d-encodeur-cpr64-3232100016354.html) | [MOT-GEARM-25:1-20D](https://shop.mchobby.be/en/dc-motor/1718-moteur-6v-251-axe-4mm-d-20d-engrenage-metal-3232100017184-pololu.html) |
 | --- | --- | --- | --- | --- |
-| Prix | | | | |
+| Prix | 25.26€ | 25.26€ | 21.59€ | 21.95€ |
 | Voltage | 12V | 12V | 12V | 6V |
 | Torque (Kg-cm)| 5 | 12 | 0,5 | 1,9 |
 | Ratio | 19:1 | 50:1 | 1:1 | 25:1 |
