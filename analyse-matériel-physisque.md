@@ -1,13 +1,13 @@
 # problématique
 comme expliqué dans la présentation générale du projet, nous devons construire 
- robot. Affin de faciliter les calculs, toutes les estimations de coût seront pour un seul robot. Les économie d'échelles permettrons donc de réduire certains coût l'hors de la réalisation. A noter que l'estimation pessimiste permet de ce prémunir d'imprévus de fabrications.
+ robot. Afin de faciliter les calculs, toutes les estimations de coût seront pour un seul robot. Les économie d'échelles permettrons donc de réduire certains coût lors de la réalisation. À noter que l'estimation pessimiste permet de se prémunir d'imprévus de fabrication.
 
-A titre de rappel le robot à réaliser doit pouvoir être contrôler en Bluetooth, peut ce déplacer et possède un moyen de retourner l'adversaire ainsi que trois vies (émenté) détachable.
+À titre de rappel, le robot à réaliser doit pouvoir être contrôlé en Bluetooth, pouvoir se déplacer et possède un moyen de retourner l'adversaire ainsi que trois vies (émenté) détachable.
 
-Affin de féliciter la vérification des score chaque robot doit savoir si il a perdu ou non par le biais de capteurs.
+Afin de faciliter la vérification des scores chaque robot doit savoir s'il a perdu ou non par le biais de capteurs.
 
 <details>
-<summary>Il est également important de noté que tout le document qui suit base les besoin sur les premiers design. [cliquez pour voir les plans]</summary>
+<summary>Il est également important de noter que tout le document qui suit base les besoins sur les premiers designs. [cliquez pour voir les plans]</summary>
 
 ![](https://cdn.discordapp.com/attachments/613049042230050816/1158803386930565170/914325c5-3529-4ff7-9192-772068ff275d.jpg?ex=651d9340&is=651c41c0&hm=3e5b7a575bc49b7a6def1d2efb953f2bb356f4b070bfe9befd0e4b76eb65a969&)
 ![](https://cdn.discordapp.com/attachments/613049042230050816/1158801542451830926/20231003_181758.jpg?ex=651d9189&is=651c4009&hm=f69ea093269c714d198b6c4e1f30ece680bbb53b227632c84ec01df00e338b33&)
@@ -32,7 +32,7 @@ voici la liste des pièces pour lesquels une réflexion individuelle est nécess
 # évaluation des options
 ## le microcontrôleur
 dans les gammes de microcontrôleur, deux marques sont a comparer: Arduino et Raspberry
-étant donné que les besoins calculatoire sont petit pour ce projet, nous allons nous orienter vers les gamme de petites tailles et a bas prix:
+étant donné que les besoins calculatoires sont petit pour ce projet, nous allons nous orienter vers les gammes de petites tailles et à bas prix:
 
 | critère | [Arduino Every](https://store.arduino.cc/collections/boards-modules/products/arduino-nano-every?_pos=1&_fid=bfeb70b6e&_ss=c) | [Arduino Nano](https://store.arduino.cc/collections/boards-modules/products/arduino-nano?_pos=8&_fid=bfeb70b6e&_ss=c) | [Arduino Micro](https://store.arduino.cc/collections/boards-modules/products/arduino-micro?_pos=9&_fid=bfeb70b6e&_ss=c) | [Raspberry PI Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) |
 | --- | --- | --- | --- | --- |
@@ -50,16 +50,16 @@ dans les gammes de microcontrôleur, deux marques sont a comparer: Arduino et Ra
 Le voltage en entrée en intéressant si on peut le faire coïncider avec celui de la batterie mais comme il est toujours possible d'utiliser un convertisseur on peut largement l'ignorer pour le moment.
 </details>
 <details><summary>PWM</summary>
-PWM ou "pulse width modulation" est un type de signal qui va nous permettre de contrôler les servo, et certains types de moteurs par sécurité il nous en faut donc un minimum de 4 (il est possible que l'on en utilise que deux). 
+PWM ou "pulse width modulation" est un type de signal qui va nous permettre de contrôler les servo, et certains types de moteurs. Par sécurité il nous en faut donc un minimum de 4 (il est possible que l'on n'en utilise que deux). 
 </details>
 <details><summary>UART</summary>
-UART est l'un des standard de communication 'Serial' il est nécessaire pour connecter le module Bluetooth (1 suffit)
+UART est l'un des standard de communication 'Serial'. Il est nécessaire pour connecter le module Bluetooth (1 suffit)
 </details>
 <details><summary>Analog IN & Digital IN</summary>
-Ces deux types d'entrée seront utilisée pour la lecture des capteurs in faut 3 analogiques pour les capteur 'Hall' et plusieurs autres selon l’accéléromètre qui sera choisit.
+Ces deux types d'entrées seront utilisées pour la lecture des capteurs, il en faut 3 analogiques pour les capteur 'Hall' et plusieurs autres selon l’accéléromètre qui sera choisit.
 </details>
 <details><summary>Clock</summary>
-La vitesse de l’horloge dicte la vitesse a laquelle le programme tourne et donc la fréquence maximale de contrôle du robot (fréquence d’horloge * un nombre entre 0 et 1) ici tant que la valeur est supérieure a 10KHz c'est suffisant.
+La vitesse de l’horloge dicte la vitesse à laquelle le programme tourne et donc la fréquence maximale de contrôle du robot (fréquence d’horloge * un nombre entre 0 et 1) ici tant que la valeur est supérieure a 10KHz c'est suffisant.
 </details>
 
 ## Capteurs
@@ -69,23 +69,23 @@ le comparatif ce fera via les prix de [MCHobby](https://shop.mchobby.be/) il s�
 ### Capteur à effet hall
 étant donné que le but de notre capteur est juste de détecter la présence ou non de magnétisme il n'est pas nécessaire d'une échelle analogique précise. Nous choisiront donc le [US5881LUA](https://shop.mchobby.be/en/distance-proximity/86-senseur-effet-hall-us5881lua-extra-3232100000865.html) **2.12€** car son comportement de transistor est exactement ce que nous recherchons.
 
-Dans le cas ou celui ci ne conviendrait pas, le [SS495A](https://shop.mchobby.be/en/distance-proximity/808-senseur-effet-hall-us5881lua-extra-3232100008083.html) **4.03€** est ca version analogique.
+Dans le cas ou celui ci ne conviendrait pas, le [SS495A](https://shop.mchobby.be/en/distance-proximity/808-senseur-effet-hall-us5881lua-extra-3232100008083.html) **4.03€** est sa version analogique.
 
 ### Accéléromètre
-dans ce cas ci prendre un accéléromètre serait 'Overkill' puis-que nous ne devons détecter que le retournement approximatif du robot une méthode mécanique sera donc plus appropriée. celle ci sera déterminée lors du design dans Fusion360. Un argument supplémentaire pour cette décision est que les accéléromètre sont chère (~20€) ce qui est équivalant au prix des microcontrôleurs.
+Dans ce cas ci prendre un accéléromètre serait 'Overkill' puis-que nous ne devons détecter que le retournement approximatif du robot. Une méthode mécanique sera donc plus appropriée. Celle ci sera déterminée lors du design dans Fusion360. Un argument supplémentaire pour cette décision est que les accéléromètre sont chère (~20€) ce qui est équivalant au prix des microcontrôleurs.
 
 ## Courroie
-le choix des courroie est complexe car il s’agit d'un élément autant esthétique que fonctionnel. Étant donné l’infinité de configuration possible, Il est important de commencer par du contexte des différente variables.
+Le choix des courroies est complexe car il s’agit d'un élément autant esthétique que fonctionnel. Étant donné l’infinité de configuration possible, Il est important de commencer par le contexte des différentes variables.
 
 ![](https://www.pfeiferindustries.com/images/articles/CTD_Timing_Belt_Tooth_Profile.jpg) diagramme vient de [Pfeifer Industries](https://www.pfeiferindustries.com/timing-belt-tooth-profiles-and-pitches) un fabriquant de ce type de produit
 
-comme décrit dans l'article (le lien Pfeifer) il existe un grand nombre de profils différent. Cependant, pour nos besoin le profil n'est pas très important, le seul facteur est la facilitée de le reproduire pour la création des roues (imprimée en 3D)
+comme décrit dans l'article (le lien Pfeifer) il existe un grand nombre de profils différents. Cependant, pour nos besoins, le profil n'est pas très important, le seul facteur est la facilitée de le reproduire pour la création des roues (imprimée en 3D)
 
 ==TODO==
 
 ## moteurs
 
-Le choix du moteur est crucial car il s’agit de la pièce directement responsable de la qualité du guidage. Pour que celle ci soit le plus fun possible nous voulons que le robot puisse se déplacer et changer de direction rapidement. Pour cela, il nous faut un moteur capable d'endiguer l’inertie du robot. La valeur que l'on recherche est donc un haut torque ou couple. il est également important que le moteur ne tourne pas trop vite (même ci il n'atteindra jamais la vitesse renseignée une fois monté au robot)
+Le choix du moteur est crucial car il s’agit de la pièce directement responsable de la qualité du guidage. Pour que celle-ci soit le plus fun possible nous voulons que le robot puisse se déplacer et changer de direction rapidement. Pour cela, il nous faut un moteur capable d'endiguer l’inertie du robot. La valeur que l'on recherche est donc un haut torque ou couple. Il est également important que le moteur ne tourne pas trop vite (même ci il n'atteindra jamais la vitesse renseignée une fois monté au robot)
 
 | critère | [MOT-GEARM-19:1](https://shop.mchobby.be/en/dc-motor/803-motor-12v-191-axis-6mm-d-37d-metal-gear-3232100008038.html) | [MOT-GEARM-50:1](https://shop.mchobby.be/en/dc-motor/805-motor-12v-501-axis-6mm-d-37d-metal-gear-3232100008052.html) | [MOT-GEARM-1:1-CPR64](https://shop.mchobby.be/en/dc-motor/1635-moteur-12v-11-axe-6mm-d-37d-encodeur-cpr64-3232100016354.html) | [MOT-GEARM-25:1-20D](https://shop.mchobby.be/en/dc-motor/1718-moteur-6v-251-axe-4mm-d-20d-engrenage-metal-3232100017184-pololu.html) |
 | --- | --- | --- | --- | --- |
@@ -97,10 +97,10 @@ Le choix du moteur est crucial car il s’agit de la pièce directement responsa
 | Control | [L298N](https://wiki.mchobby.be/index.php?title=Pont-H_L298N) | [L298N](https://wiki.mchobby.be/index.php?title=Pont-H_L298N) | [L298N](https://wiki.mchobby.be/index.php?title=Pont-H_L298N) | DC |
 
 <details><summary>Voltage</summary>
-Le voltage nous indique le voltage de batterie dont nous auront besoin. il est préférable de ne pas convertir le courant pour les moteurs car ils sont gourmand, cela créerais des pertes inutiles.
+Le voltage nous indique le voltage de batterie dont nous auront besoin. Il est préférable de ne pas convertir le courant pour les moteurs car ils sont gourmand, cela créerais des pertes inutiles.
 </details>
 <details><summary>Torque</summary>
-il s’agit de la force angulaire du moteur, comme le moteur actionne une roue et pas un bras il n'y a pas de risque que le robot n'avance pas mais une valeur élevée permet de rapidement changer le robot de direction, ce qui augmente la finesse de contrôle.
+il s’agit de la force angulaire du moteur, comme le moteur actionne une roue et non pas un bras il n'y a pas de risque que le robot n'avance pas mais une valeur élevée permet de rapidement changer le robot de direction, ce qui augmente la finesse de contrôle.
 </details>
 <details><summary>Ratio</summary>
 Les moteurs on tous une boite de réduction. c'est une série d'engrenage qui réduise la vitesse de rotation pour obtenir plus de force angulaire. 
@@ -109,7 +109,7 @@ Les moteurs on tous une boite de réduction. c'est une série d'engrenage qui r�
 La vitesse est exprimée en rpm ou rotation par minute comme dit plus haut, une valeur trop élevée est purement inutile
 </details>
 <details><summary>Control</summary>
-le système de contrôle indique si il faut un contrôleur de moteur ou juste un courant DC.
+le système de contrôle indique s'il faut un contrôleur de moteur ou juste un courant DC.
 </details>
 
 ## servos
