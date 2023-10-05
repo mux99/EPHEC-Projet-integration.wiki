@@ -145,5 +145,6 @@ Pour des raisons évidente nous n'utiliseront pas de pilles AA standard, il nous
 - [pont H](https://opencircuit.be/product/l298n-motor-driver-module-h-bridge) pour le contrôle des moteurs **4.65€**
 
 - [receveur bluetoth](https://www.benl.ebay.be/itm/166101829011) **3.56€**
+- Bouton power (switch)
 
 https://shop.mchobby.be/en/dc-motor/2283-12mm-hex-wheel-adapter-for-6mm-shaft-20mm-len-2-pack-3232100022836.html
