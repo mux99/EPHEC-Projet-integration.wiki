@@ -7,7 +7,7 @@ comme expliqué dans la présentation générale du projet, nous devons construi
 Afin de faciliter la vérification des scores chaque robot doit savoir s'il a perdu ou non par le biais de capteurs.
 
 <details>
-<summary>Il est également important de noter que tout le document qui suit base les besoins sur les premiers designs. *[cliquez pour voir les plans]*</summary>
+<summary>Il est également important de noter que tout le document qui suit base les besoins sur les premiers designs. *cliquez pour voir les plans*</summary>
 
 ![](https://cdn.discordapp.com/attachments/613049042230050816/1158803386930565170/914325c5-3529-4ff7-9192-772068ff275d.jpg?ex=651d9340&is=651c41c0&hm=3e5b7a575bc49b7a6def1d2efb953f2bb356f4b070bfe9befd0e4b76eb65a969&)
 ![](https://cdn.discordapp.com/attachments/613049042230050816/1158801542451830926/20231003_181758.jpg?ex=651d9189&is=651c4009&hm=f69ea093269c714d198b6c4e1f30ece680bbb53b227632c84ec01df00e338b33&)
