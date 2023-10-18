@@ -23,10 +23,7 @@ voici la liste des pièces pour lesquels une réflexion individuelle est nécess
 - [ ] charge de la batterie
 - [x] capteur magnétique
 - [x] "accéléromètre"
-- [ ] courroie pour les chenilles
-- [ ] structure interne
-- [ ] extérieur
-- [ ] assemblage
+- [ ] courroie pour les chenille
 - [ ] électronique supplémentaire
 
 # évaluation des options
@@ -63,16 +60,15 @@ La vitesse de l’horloge dicte la vitesse à laquelle le programme tourne et do
 </details>
 
 ## Capteurs
-Lorsque il s'agit de capteurs, le moins cher possédant les caractéristiques requise fera parfaitement l'affaire.
-le comparatif ce fera via les prix de [MCHobby](https://shop.mchobby.be/) il s’agit probablement du site sur lequel nous feront la commande, il à été recommandé par un habitué de la robotique avec lequel nous avons parlé.
+Lorsque il s'agit de capteurs, le moins cher possédant les caractéristiques requise fera parfaitement l'affaire. Amazon est donc tout indiqué pour trouver toutes sortes de composants.
 
 ### Capteur à effet hall
-étant donné que le but de notre capteur est juste de détecter la présence ou non de magnétisme il n'est pas nécessaire d'une échelle analogique précise. Nous choisiront donc le [US5881LUA](https://shop.mchobby.be/en/distance-proximity/86-senseur-effet-hall-us5881lua-extra-3232100000865.html) **2.12€** car son comportement de transistor est exactement ce que nous recherchons.
+étant donné que le but de notre capteur est juste de détecter la présence ou non de magnétisme il n'est pas nécessaire d'une échelle analogique précise. Nous choisiront donc le [A3144](https://www.amazon.com.be/dp/B08HV8W3H3) **5.90€/10**.
 
 Dans le cas ou celui ci ne conviendrait pas, le [SS495A](https://shop.mchobby.be/en/distance-proximity/808-senseur-effet-hall-us5881lua-extra-3232100008083.html) **4.03€** est sa version analogique.
 
 ### Accéléromètre
-Dans ce cas ci prendre un accéléromètre serait 'Overkill' puis-que nous ne devons détecter que le retournement approximatif du robot. Une méthode mécanique sera donc plus appropriée. Celle ci sera déterminée lors du design dans Fusion360. Un argument supplémentaire pour cette décision est que les accéléromètre sont chère (~20€) ce qui est équivalant au prix des microcontrôleurs.
+Il n'existe pas une très grande variété d'accéléromètre monté pour hobby PCB. nous nous dirigeront donc vers l'[ADXL345](https://www.amazon.com.be/dp/B07F8831KH) a **7.39€**. *nécessite un library tel que Adafruit pour fonctionner sur l’Arduino*
 
 ## Courroie
 Le choix des courroies est complexe car il s’agit d'un élément autant esthétique que fonctionnel. Étant donné l’infinité de configuration possible, Il est important de commencer par le contexte des différentes variables.
@@ -81,7 +77,7 @@ Le choix des courroies est complexe car il s’agit d'un élément autant esthé
 
 comme décrit dans l'article (le lien Pfeifer) il existe un grand nombre de profils différents. Cependant, pour nos besoins, le profil n'est pas très important, le seul facteur est la facilitée de le reproduire pour la création des roues (imprimée en 3D)
 
-==TODO==
+une différence a faire dans l'achat de courroie est qu'il y a deux format: une boucle déjà formée ou un bande ouverte. le prix des boucles est bien plus élevé et ne permettent que certaines combinaisons de diamètre et de dents. nous allons donc commander une bande ouverte que nous fermerons nous même. en ce qui concerne la grande variété de formes de dents nous pouvons prendre n’importe le-quelle car nous désignons nos propres roues. nous choisiront donc [celle ci](https://www.ebay.com/itm/363536142042?var=632760557516) qui offre un prix raisonnable pour les quantités donc nous avons besoin. soit 2m de **HTD-5M** de **30mm** de largeur a **22,68€**
 
 ## moteurs
 
@@ -95,6 +91,8 @@ Le choix du moteur est crucial car il s’agit de la pièce directement responsa
 | Ratio | 19:1 | 50:1 | 1:1 | 25:1 |
 | Vitesse | 500 RPM | 200 RPM | 10.000 RPM | ? |
 | Control | [L298N](https://wiki.mchobby.be/index.php?title=Pont-H_L298N) | [L298N](https://wiki.mchobby.be/index.php?title=Pont-H_L298N) | [L298N](https://wiki.mchobby.be/index.php?title=Pont-H_L298N) | DC |
+
+edit: le moteur initialement choisit était le __MOT-GEARM-50:1__ mais comme il n'est plus disponible nous nous sommes penché sur amazon pour un choix plus large, affin de trouver un moteur similaire. nous avons trouvé celui-[ci](https://www.amazon.com.be/dp/B0BQZ1W7VZ) pour **25.3€/2** il n'a pas de datasheet mais les info que nous avons trouvé montre que les specs sont très similaire.
 
 <details><summary>Voltage</summary>
 Le voltage nous indique le voltage de batterie dont nous auront besoin. Il est préférable de ne pas convertir le courant pour les moteurs car ils sont gourmand, cela créerais des pertes inutiles.
@@ -124,6 +122,8 @@ Le choix des servo est uniquement celui de la puissance (tempérée par le prix)
 | Voltage | 4.8-6v | 3.5-8.4v | 4.8-6v | 4.8-6v | 4.8V-6V |
 | Angle max | 0-180° | 0-180° | 0-90° | continuous | 0-270° |
 
+edit: le *SERVO-TP-SG5010* que nous avons initialement choisit n'est pas non plus disponible, mais pour un prix similaire nous avons trouvé le [DS3218MG](https://www.amazon.com.be/dp/B08P3XCM2G) a **29,48€/2** il est plus pluissant (20Kg-cm), fonctionne également sur 5V et est continu en rotation.
+
 <details><summary>vitesse angulaire</summary>
 il s’agit de la vitesse de rotation du servo mais comme les servos ne font pas de tours complet (sauf exception) c'est mesurée en seconde / 60°, soit le temps nécessaire pour une rotation de 60°
 </details>
@@ -135,7 +135,7 @@ l'angle max possible pour le servo toujours par ce qu'il ne peut pas faire de to
 Pour des raisons évidente nous n'utiliseront pas de pilles AA standard, il nous faut donc une batterie rechargeable pour cela, le standard dans le domaine de la robotique c'est les batteries LiPo pour "Lithium polymer" le problème de ces batteries est leurs prix, l’alternative est une batterie lithium moins chère mais aussi moins de capacité pour un volume donné.
 
 ### Modèle
-==TODO==
+Le marché des batteries Lipo est celui de la concurrence vers une résistance interne minimale ce qui pousse les prix vers le haut. étant donné nos besoin nous pouvont nous contenter de batterie pas cher tant qu'elle réponde a nos besoins de voltage et de puissance.
 
 ### Charge
 ==TODO==
