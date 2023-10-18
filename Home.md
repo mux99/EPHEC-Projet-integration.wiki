@@ -11,7 +11,7 @@
 | Libon Noé       | noelibzz      | [Lien US]              | [Lien US]                  |
 | Maes Simon      | MachiganMC    | [Lien US]              | [Lien US]                  |
 | Meire Julien    | julienmeire   | [Lien US](https://github.com/mux99/PocketBot/wiki/US_Julien_Meire)              | [Lien US]                  |
-| Moers Simon     | thePFLy       | [Lien US]              | [Lien US]                  |
+| Moers Simon     | thePFLy       | [Lien US](https://github.com/mux99/PocketBot/wiki/US_Simon_Moers)              | [Lien US]                  |
 
 ## Résumé du projet
 
