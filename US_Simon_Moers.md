@@ -14,10 +14,35 @@ Tâche prioritaire: plus tôt le modèle 3D est réalisé plus tôt le test peut
 
 ### Implémentation
 Il n'y a pas beaucoup d’étapes étant donné qu'il s'agit d'une implémentation 3D
-1. 
-2.
-3.
+1. prise en comptes des dimensions
+notes:
+```
+HTD5M
+Diamètre 70mm
+
+dents: 45
+diamètre primaire: 71.62
+diamètre extérieure: 70.48
+Le caoutchouc doit dépasser en hauteur (pour ne pas rouler sur le pla) et doit être à "l'intérieur" des roues
+Largeur du caoutchouc = 30mm
+Prévoir minimum 2mm pour le côté exterieur qui dépasse du caoutchouc
+```
+2. prise en compte de la chenille
+
+extérieur chenille:
+
+![image](https://github.com/mux99/PocketBot/assets/92318644/66b79fe6-9fae-4081-8b3e-6b588c3f36a1)
+
+global:
+
+![image](https://github.com/mux99/PocketBot/assets/92318644/97985f17-db88-49d0-a113-8cda08630330)
+
+
+3. fusion 360
+
+![image](https://github.com/mux99/PocketBot/assets/92318644/1e6f7dd1-e30b-4fdd-b286-7811c06a547e)
+
 
 ### liens
-US: [lien US](https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=40687614)
-vidéo: 
+- US: [lien US](https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=40687614)
+- vidéo: 
