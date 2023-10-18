@@ -45,4 +45,5 @@ global:
 
 ### liens
 - US: [lien US](https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=40687614)
-- vidéo: 
+note: je parle dans la vidéo de 6 roues par chenille mais il y'aura en fait 3 roues par chenille
+- vidéo: [lien vidéo explicative](https://ephec-my.sharepoint.com/:v:/g/personal/he202071_students_ephec_be/ESSbB4_oSlFOkfuzglrlDmcBuVCtVCTmljbDvaXcoarM5Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=MNhhoA)
