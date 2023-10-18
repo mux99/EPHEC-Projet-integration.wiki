@@ -41,7 +41,7 @@ dans les gammes de microcontrôleur, deux marques sont a comparer: Arduino et Ra
 | Digital IN | 21 | 22 | 20 | 26 |
 | Clock | 20MHz | 16MHz | 16MHz | ~133 MHz |
 
-par facilitée et par non envie de travailler avec micro python, nous pouvons utiliser n’importe lequel des Arduino, nous prendront donc le 
+par facilitée et par non envie de travailler avec micro python, nous pouvons utiliser n’importe lequel des Arduino, nous prendront donc le **micro** pour la versatilité de ses pins.
 
 #### contexte sur les valeurs
 
@@ -137,7 +137,9 @@ l'angle max possible pour le servo toujours par ce qu'il ne peut pas faire de to
 Pour des raisons évidente nous n'utiliseront pas de pilles AA standard, il nous faut donc une batterie rechargeable pour cela, le standard dans le domaine de la robotique c'est les batteries LiPo pour "Lithium polymer" le problème de ces batteries est leurs prix, l’alternative est une batterie lithium moins chère mais aussi moins de capacité pour un volume donné.
 
 ### Modèle
-Le marché des batteries Lipo est celui de la concurrence vers une résistance interne minimale ce qui pousse les prix vers le haut. étant donné nos besoin nous pouvont nous contenter de batterie pas cher tant qu'elle réponde a nos besoins de voltage et de puissance.
+Le marché des batteries Lipo est celui de la concurrence vers une résistance interne minimale ce qui pousse les prix vers le haut. étant donné nos besoin nous pouvons nous contenter de batterie pas cher tant qu'elle réponde a nos besoins de voltage et de puissance.
+
+Le consensus sur les batteries semble être que pour des application basique ou une utilisation non "pro" la plupart des marques se valent en termes de qualité. nous nous pencheront donc sur la marque Zeee car facile a trouver sur amazon et des prix très abordable par rapport a la concurrence. Affin d’éclaircir nos doutes quand a la fiabilité de la marque, un rapide tour sur [Reddit](https://www.reddit.com/r/rccars/comments/163uw1b/is_the_zeee_battery_any_good_what_are_the/) nous informe que pour nos besoin leurs produits sont un choix parfait. nous utiliseront donc celle-[ci](https://www.amazon.com.be/-/en/gp/product/B0C2CFR5K7) a **43.99€/2**.
 
 ### Charge
 ==TODO==
