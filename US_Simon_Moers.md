@@ -1,6 +1,6 @@
 ## Analyse US perso
 ### description
-En tant que designer 3D, je souhaite concevoir les roues du robot mécanique de manière à garantir que la chenille qui sera installée autour de ces roues s'insère de manière optimale. Cette conception vise à assurer une performance maximale. A partir des dimensions de la chenille (HTD - 5M) je souhaite concevoir notamment la face extérieur de la roue par rapports a toutes les dimensions disponibles en cohérence avec le reste du robot.
+Le but ici est de concevoir les roues du robot mécanique de manière à garantir que la chenille qui sera installée autour de ces roues s'insère de manière optimale. Cette conception vise en fait à assurer une performance maximale. A partir des dimensions de la chenille (HTD - 5M) je veux concevoir notamment la face extérieur de la roue par rapports a toutes les dimensions disponibles en cohérence avec le reste du robot.
 
 ### critères d'acceptation
 - La modélisation 3D des roues doit être réalisée de manière précise, en respectant les dimensions spécifiques pour permettre une insertion parfaite de la chenille.
