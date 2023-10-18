@@ -8,5 +8,9 @@ En tant que designer 3D, je souhaite concevoir les roues du robot mécanique de 
 - La conception doit permettre un entretien facile et le remplacement rapide des roues en cas de besoin dans le futur
 - Les modèles 3D doivent être conçus pour faciliter la production, y compris l'usinage ou l'impression 3D, en garantissant une fabrication sans erreur.
 
-### tache a réaliser
+### spécificités
+Tâche technique spécifique au projet, elle permet de prochainement faire avancer le robot de manière optimale. Utilisation du fusion 360 pour modélisation 3D et des schémas et calcules pour les dimensions. 
+Tâche prioritaire: plus tôt le modèle 3D est réalisé plus tôt le test peut être appliqué.
+
+### lien vidéo
 
