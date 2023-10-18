@@ -19,12 +19,12 @@ voici la liste des pièces pour lesquels une réflexion individuelle est nécess
 - [x] moteur pour les déplacements
 - [x] servo pour les bras
 - [x] microcontrôleur
-- [ ] batterie
-- [ ] charge de la batterie
+- [x] batterie
+- [x] charge de la batterie
 - [x] capteur magnétique
 - [x] "accéléromètre"
-- [ ] courroie pour les chenille
-- [ ] électronique supplémentaire
+- [x] courroie pour les chenille
+- [x] électronique supplémentaire
 
 # évaluation des options
 ## le microcontrôleur
