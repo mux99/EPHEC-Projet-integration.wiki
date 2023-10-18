@@ -158,5 +158,3 @@ la charge d'une batterie est un élément délicat, il ne suffit pas de mettre 1
 - [insert M3](https://www.amazon.com.be/-/en/gp/product/B09ZPF48VK) **5.75€/50**
 - [émants](https://www.amazon.com.be/-/en/gp/product/B00TACGA0I) **7.68€/20**
 
-
-https://shop.mchobby.be/en/dc-motor/2283-12mm-hex-wheel-adapter-for-6mm-shaft-20mm-len-2-pack-3232100022836.html
