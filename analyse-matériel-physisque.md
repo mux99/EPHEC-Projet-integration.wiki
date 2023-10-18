@@ -75,7 +75,7 @@ Il n'existe pas une très grande variété d'accéléromètre monté pour hobby 
 ## Courroie
 Le choix des courroies est complexe car il s’agit d'un élément autant esthétique que fonctionnel. Étant donné l’infinité de configuration possible, Il est important de commencer par le contexte des différentes variables.
 
-![](https://www.pfeiferindustries.com/images/articles/CTD_Timing_Belt_Tooth_Profile.jpg) diagramme vient de [Pfeifer Industries](https://www.pfeiferindustries.com/timing-belt-tooth-profiles-and-pitches) un fabriquant de ce type de produit
+![](https://www.pfeiferindustries.com/images/articles/HTD_Timing_Belt_Tooth_Profile.jpg) diagramme vient de [Pfeifer Industries](https://www.pfeiferindustries.com/timing-belt-tooth-profiles-and-pitches) un fabriquant de ce type de produit
 
 comme décrit dans l'article (le lien Pfeifer) il existe un grand nombre de profils différents. Cependant, pour nos besoins, le profil n'est pas très important, le seul facteur est la facilitée de le reproduire pour la création des roues (imprimée en 3D)
 
