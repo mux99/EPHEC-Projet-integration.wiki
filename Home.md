@@ -10,7 +10,7 @@
 | Grotard Amaury  | Amauryeen     | [Lien US]              | [Lien US]                  |
 | Libon Noé       | noelibzz      | [Lien US]              | [Lien US]                  |
 | Maes Simon      | MachiganMC    | [Lien US]              | [Lien US]                  |
-| Meire Julien    | julienmeire   | [Lien US]              | [Lien US]                  |
+| Meire Julien    | julienmeire   | [Lien US](https://github.com/mux99/PocketBot/wiki/US_Julien_Meire)              | [Lien US]                  |
 | Moers Simon     | thePFLy       | [Lien US]              | [Lien US]                  |
 
 ## Résumé du projet
