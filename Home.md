@@ -11,7 +11,7 @@
 | Libon Noé       | noelibzz      | [Lien US]              | [Lien US]                  |
 | Maes Simon      | MachiganMC    | [Lien US]              | [Lien US]                  |
 | Meire Julien    | julienmeire   | [Lien US](https://github.com/mux99/PocketBot/wiki/US_Julien_Meire)              | [Lien US]                  |
-| Moers Simon     | thePFLy       | [Lien US](https://github.com/mux99/PocketBot/wiki/US_Simon_Moers)              | [Lien US]                  |
+| Moers Simon     | thePFLy       | [Lien US](https://github.com/mux99/PocketBot/wiki/US_Simon_Moers)              | [Lien US](https://ephec-my.sharepoint.com/:v:/g/personal/he202071_students_ephec_be/ESSbB4_oSlFOkfuzglrlDmcBuVCtVCTmljbDvaXcoarM5Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=MNhhoA)                  |
 
 ## Résumé du projet
 
