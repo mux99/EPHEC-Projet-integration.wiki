@@ -139,6 +139,8 @@ Pour des raisons évidente nous n'utiliseront pas de pilles AA standard, il nous
 ### Modèle
 Le marché des batteries Lipo est celui de la concurrence vers une résistance interne minimale ce qui pousse les prix vers le haut. étant donné nos besoin nous pouvons nous contenter de batterie pas cher tant qu'elle réponde a nos besoins de voltage et de puissance.
 
+![](https://cdn.discordapp.com/attachments/1081507557023170620/1164184359344017428/image.png?ex=65424a2c&is=652fd52c&hm=ab29c26625eb3df2cf0dd385901be14f09483652250c15cbff542c0c74cbe72b&)
+
 Le consensus sur les batteries semble être que pour des application basique ou une utilisation non "pro" la plupart des marques se valent en termes de qualité. nous nous pencheront donc sur la marque Zeee car facile a trouver sur amazon et des prix très abordable par rapport a la concurrence. Affin d’éclaircir nos doutes quand a la fiabilité de la marque, un rapide tour sur [Reddit](https://www.reddit.com/r/rccars/comments/163uw1b/is_the_zeee_battery_any_good_what_are_the/) nous informe que pour nos besoin leurs produits sont un choix parfait. nous utiliseront donc celle-[ci](https://www.amazon.com.be/-/en/gp/product/B0C2CFR5K7) a **43.99€/2**.
 
 ### Charge
