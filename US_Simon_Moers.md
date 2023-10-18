@@ -12,5 +12,6 @@ En tant que designer 3D, je souhaite concevoir les roues du robot mécanique de 
 Tâche technique spécifique au projet, elle permet de prochainement faire avancer le robot de manière optimale. Utilisation du fusion 360 pour modélisation 3D et des schémas et calcules pour les dimensions. 
 Tâche prioritaire: plus tôt le modèle 3D est réalisé plus tôt le test peut être appliqué.
 
-### lien vidéo
-
+### liens
+US: [lien US](https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=40687614)
+vidéo: 
