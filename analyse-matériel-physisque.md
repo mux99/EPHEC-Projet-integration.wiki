@@ -147,12 +147,16 @@ Le consensus sur les batteries semble être que pour des application basique ou 
 la charge d'une batterie est un élément délicat, il ne suffit pas de mettre 12V au bornes de la batterie pour la charger, elle vient avec un set de 4 cable prévu a set effet. Les batteries Lipo de 12V sont en fait de **11.1V** obtenu en mettant en série trois cellule de 3.7V les 4 cables vienne se connecter entre chaque cellule et au extrémité du pack. la raison est que lorsque l'on charge un batterie composée de plusieurs cellules, il faut les charger au même rythme. nous utilisons donc un circuit prévu a cet effetle [18650](https://www.amazon.com.be/dp/B096421BM1?psc=1&ref=ppx_yo2ov_dt_b_product_details) ferra très bien l'affaire. pour **6.99€**
 
 ## Composants supplémentaire
-- [port USB-C](https://shop.mchobby.be/en/breakout/1451-usb-20-type-c-connector-breakout-board-usb-c-3232100014510-pololu.html) pour la charge **5.28€**
-- [pont H](https://opencircuit.be/product/l298n-motor-driver-module-h-bridge) pour le contrôle des moteurs **4.65€**
+- [pont H](https://www.amazon.com.be/-/en/gp/product/B0BV79NX3B) permet le contrôle de deux moteur en PWM **9.99€/3**
+- [receveur bluetoth](https://www.amazon.com.be/dp/B09PZFVW6F) **8.68€**
+- [bouton power](https://www.amazon.com.be/dp/B07YCPLY1K) **7.60€**
+- [PCB prototypage](https://www.amazon.com.be/dp/B09N28GWSV) **11.59€/kit complet**
+- [transfo 12V ver 5V](https://www.amazon.com.be/dp/B00G890MIC) **8.32€**
+- connecteur [XT60](https://www.amazon.com.be/dp/B08FJ3PG36) **9.92€/15**
+- [barrel jack femelle](https://www.amazon.com.be/-/en/gp/product/B00WZ7W004) **3.50€/5**
+- [chargeur 12V 3A](https://www.amazon.com.be/-/en/gp/product/B00WZ7W004) **11.98€**
+- [insert M3](https://www.amazon.com.be/-/en/gp/product/B09ZPF48VK) **5.75€/50**
+- [émants](https://www.amazon.com.be/-/en/gp/product/B00TACGA0I) **7.68€/20**
 
-- [receveur bluetoth](https://www.benl.ebay.be/itm/166101829011) **3.56€**
-- Bouton power (switch)
-- vis m3 ou m4
-- bearings (roues passives)
 
 https://shop.mchobby.be/en/dc-motor/2283-12mm-hex-wheel-adapter-for-6mm-shaft-20mm-len-2-pack-3232100022836.html
