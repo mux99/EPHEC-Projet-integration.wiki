@@ -41,6 +41,8 @@ dans les gammes de microcontrôleur, deux marques sont a comparer: Arduino et Ra
 | Digital IN | 21 | 22 | 20 | 26 |
 | Clock | 20MHz | 16MHz | 16MHz | ~133 MHz |
 
+par facilitée et par non envie de travailler avec micro python, nous pouvons utiliser n’importe lequel des Arduino 
+
 #### contexte sur les valeurs
 
 <details><summary>Voltage</summary>
