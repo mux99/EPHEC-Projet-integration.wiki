@@ -41,7 +41,7 @@ dans les gammes de microcontrôleur, deux marques sont a comparer: Arduino et Ra
 | Digital IN | 21 | 22 | 20 | 26 |
 | Clock | 20MHz | 16MHz | 16MHz | ~133 MHz |
 
-par facilitée et par non envie de travailler avec micro python, nous pouvons utiliser n’importe lequel des Arduino 
+par facilitée et par non envie de travailler avec micro python, nous pouvons utiliser n’importe lequel des Arduino, nous prendront donc le 
 
 #### contexte sur les valeurs
 
@@ -94,7 +94,7 @@ Le choix du moteur est crucial car il s’agit de la pièce directement responsa
 | Vitesse | 500 RPM | 200 RPM | 10.000 RPM | ? |
 | Control | [L298N](https://wiki.mchobby.be/index.php?title=Pont-H_L298N) | [L298N](https://wiki.mchobby.be/index.php?title=Pont-H_L298N) | [L298N](https://wiki.mchobby.be/index.php?title=Pont-H_L298N) | DC |
 
-edit: le moteur initialement choisit était le __MOT-GEARM-50:1__ mais comme il n'est plus disponible nous nous sommes penché sur amazon pour un choix plus large, affin de trouver un moteur similaire. nous avons trouvé celui-[ci](https://www.amazon.com.be/dp/B0BQZ1W7VZ) pour **25.3€/2** il n'a pas de datasheet mais les info que nous avons trouvé montre que les specs sont très similaire.
+edit: le moteur initialement choisit était le *MOT-GEARM-50:1* mais comme il n'est plus disponible nous nous sommes penché sur amazon pour un choix plus large, affin de trouver un moteur similaire. nous avons trouvé celui-[ci](https://www.amazon.com.be/dp/B0BQZ1W7VZ) pour **25.3€/2** il n'a pas de datasheet mais les info que nous avons trouvé montre que les specs sont très similaire.
 
 <details><summary>Voltage</summary>
 Le voltage nous indique le voltage de batterie dont nous auront besoin. Il est préférable de ne pas convertir le courant pour les moteurs car ils sont gourmand, cela créerais des pertes inutiles.
