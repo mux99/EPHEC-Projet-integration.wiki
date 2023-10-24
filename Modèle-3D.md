@@ -1,9 +1,2 @@
-# Implémentation du modèle 3D dans Fusion 360
-## Objectif
-## Parties à implémenter
-### Côtés en acrilique (4mm)
-### Roues
-### Aileron
-### Connecteurs acrilique
-### Bras
-## Comment faire
+## Screenshot présentation
+![image](https://github.com/mux99/pocket-bot/assets/92318644/81987407-6490-4138-8371-4a23fd9f43aa)
