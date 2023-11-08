@@ -19,7 +19,7 @@ nous allons travailler avec une série de commandes suivie de leurs valeur, sans
 
 | code | valeurs [int] | description |
 | --- | --- | --- |
-| LEV | 0 -> 100 | niveau de charge de la batterie en pourcentage |
+| BAT | 0 -> 100 | niveau de charge de la batterie en pourcentage |
 | LIV | 0 -> 3 | nombre de vie restantes |
 | FLP | 0 -> 1 | 1 si le robot est retourné |
 | | | |
