@@ -4,7 +4,7 @@
 
 | Nom             | Pseudo Github | US personnelle décrite |  US personelle implémentée |
 | --------------- | ------------- | ---------------------- | -------------------------- |
-| Biermez Nicolas | Karitchi      | https://github.com/mux99/pocket-bot/issues/19              | [Lien US]                  |
+| Biermez Nicolas | Karitchi      | [Lien US](https://github.com/mux99/pocket-bot/issues/19 ) | [Lien US]                  |
 | Dourov Maxime   | mux99         | [Lien US](https://github.com/mux99/PocketBot/wiki/US_Maxime_Dourov)| [Lien US]                  |
 | Gendebien Jonas | jgendebien    | [Lien US]              | [Lien US]                  |
 | Grotard Amaury  | Amauryeen     | [Lien US]              | [Lien US]                  |
