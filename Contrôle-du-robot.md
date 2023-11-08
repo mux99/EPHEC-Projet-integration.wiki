@@ -3,19 +3,32 @@ le robot et l’application web, échangent des donnée par le biais d'une conne
 # comunication
 ## besoin
 le robot doit pouvoir communiquer:
-- son niveau de charge [int] 0-100
-- son nombre de vie [int] 0-3
+- son niveau de charge [int]
+- son nombre de vie [int]
 - si il est retourné ou pas [bool] 
 
 l'app doit comuniquer:
-- la vitesse de déplacement [int] 0-20
-- la direction de mouvement [int] 0-360
+- la vitesse de déplacement [int]
+- la direction de mouvement [int]
 - l'activation des bras [bool]
 
+il serait également important de pouvoir envoyer une information seule
+
 ## solution
+nous allons travailler avec une série de commandes suivie de leurs valeur, sans espaces
+
+| code | valeurs [int] | description |
+| --- | --- | --- |
+| LEV | 0 -> 100 | niveau de charge de la batterie en pourcentage |
+| LIV | 0 -> 3 | nombre de vie restantes |
+| FLP | 0 -> 1 | 1 si le robot est retourné |
+| | | |
+| MOV | -100 -> 100 | la vitesse de déplacement |
+| DIR | 0 -> 180 | l'angle du déplacement |
+| ARM | 0 -> 1 | l'activation ou non des bras |
 
 # calcul de mouvements
-## déplacments
+## déplacements
 
 ## bras
 
