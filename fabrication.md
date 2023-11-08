@@ -36,9 +36,11 @@ Tension maximum:	46 V
 Courant de sortie max par canal:	2 A
 Tension minimum:	4.5 V
 
+Le L298N est un pilote de moteur à double pont en H. les broches IN1 et IN2 sont utilisées pour contrôler le sens de rotation du moteur A, et les entrées 3 et 4 pour le moteur B. En utilisant ces broches, nous contrôlons en fait les commutateurs du pont en H à l'intérieur du circuit intégré. Si l'entrée 1 est FAIBLE et l'entrée 2 est HAUTE, le moteur avancera, et si l'entrée 1 est HAUTE et l'entrée 2 est FAIBLE, le moteur reculera. Dans le cas où les deux entrées sont identiques, soit LOW soit HIGH, le moteur s'arrêtera. Il en va de même pour les entrées 3 et 4 et le moteur B.
 
+Les broches Enable A et Enable B sont utilisées pour activer et contrôler la vitesse du moteur. Connecter une entrée PWM à ces broches et ainsi contrôler la vitesse des moteurs. Si nous connectons ces broches à une masse, les moteurs seront désactivés.
 
-### arduino Micro A000053
+### Arduino Micro A000053
 
 L'Arduino Micro est une carte de développement basée sur un microcontrôleur qui appartient à la famille des cartes Arduino. Elle est largement utilisé dans de nombreux projets électroniques, des projets de robotique aux systèmes de contrôle de maison intelligente en passant par les projets d'automatisation
 
