@@ -9,6 +9,7 @@
 6. Analyses:  
  . [analyse matériel physisque](https://github.com/mux99/PocketBot/wiki/analyse-mat%C3%A9riel-physisque)  
  . [materiel utilisé](https://github.com/mux99/PocketBot/wiki/fabrication#liste-des-composants)
+ . [contrôle du robot](https://github.com/mux99/pocket-bot/wiki/Contr%C3%B4le-du-robot)
 7. [Architecture / Schémas](https://github.com/mux99/PocketBot/wiki/fabrication)
 8. [Modèle 3D](https://github.com/mux99/PocketBot/wiki/Mod%C3%A8le-3D)
 9. [Testing]()
