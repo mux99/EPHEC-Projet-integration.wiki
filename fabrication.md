@@ -38,9 +38,9 @@ Tension minimum:	4.5 V
 
 
 
-### arduino Uno 
+### arduino Micro A000053
 
-L'Arduino Uno est une carte de développement basée sur un microcontrôleur qui appartient à la famille des cartes Arduino. Elle est largement utilisé dans de nombreux projets électroniques, des projets de robotique aux systèmes de contrôle de maison intelligente en passant par les projets d'automatisation
+L'Arduino Micro est une carte de développement basée sur un microcontrôleur qui appartient à la famille des cartes Arduino. Elle est largement utilisé dans de nombreux projets électroniques, des projets de robotique aux systèmes de contrôle de maison intelligente en passant par les projets d'automatisation
 
 
 Vin (Voltage In) : Cette broche permet d'alimenter l'arduino.
