@@ -15,7 +15,7 @@ l'app doit comuniquer:
 il serait également important de pouvoir envoyer une information seule
 
 ## solution
-nous allons travailler avec une série de commandes suivie de leurs valeur, on sépare les commandes par des virgules.
+nous allons travailler avec une série de commandes suivie de leurs valeur, les commandes se suivent directement.
 
 | code | valeurs [int] | description |
 | --- | --- | --- |
