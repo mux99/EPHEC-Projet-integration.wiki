@@ -21,6 +21,7 @@ Un jeu de combat de robots télécommandés à distance par téléphone ou PC, o
 
 ## Liens vers les outils
 - [Gestionnaire de tâches](https://github.com/users/mux99/projects/1)
+- [Gestionnaire de temps (excel)](https://ephec.sharepoint.com/:x:/s/Projetdintgrationtudiants2023-G7-PocketBot/EXDVz7eb1cZLsZmF3-d9_gcB_isPGvdUrTkhVg7w3OM_1g?e=mAxDTF)
 <!--
 - [Gestionnaire de temps](https://url_to_fill)
 - [Fichier de suivi](https://url_to_fill)
