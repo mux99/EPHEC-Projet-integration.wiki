@@ -48,5 +48,7 @@ mais ces fonctions ne peuvent pas être utilisée tout le temps, le tableau suiv
 ## bras
 
 # niveau de charge
+l'Arduino est relié à un pont diviseur de tension `R1=100Ω R2=220Ω` sur le port `A7`
+
 
 # protection de charge
