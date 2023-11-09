@@ -29,7 +29,21 @@ nous allons travailler avec une série de commandes suivie de leurs valeur, sans
 
 # calcul de mouvements
 ## déplacements
+le déplacement du robot ce fait pas la biais de deux moteurs (un par coté) il faut donc varier la vitesse des deux moteurs pour obtenir l'angle de déplacement souhaité.
 
+si on part du principe que le joystick nous donne deux valeur: `a: l'angle de direction` et `v: la vitesse du déplacement`. on considère également que l'angle 0° correspond a l'avant et 90° la gauche.
+
+nous utiliseront deux équations:
+- `eq1: cos(aπ/90)*v`
+- `eq2: cos((90+a)π/90)*v`
+
+mais ces fonctions ne peuvent pas être utilisée tout le temps, le tableau suivant décrit quelle valeur est a utiliser dans quel cas
+| / | Left | Right |
+| --- | --- | --- |
+| 0°-90° | eq1 | 100 |
+| 90°-180° | -100 | eq2 |
+| 180°-270° | eq2 | -100 |
+| 270°-360° | 100 | eq1 |
 
 ## bras
 
