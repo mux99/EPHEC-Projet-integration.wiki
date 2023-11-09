@@ -4,9 +4,10 @@
 ![pocketBot elec](https://github.com/mux99/pocket-bot/assets/71373002/4cb1469c-437f-4549-9e85-c72762862263)
 
 ## explications pins des composants
-
+<details>
+<summary>
 ### L298N
-
+</summary>
 Le L298N est un pilote de moteur à double pont en H. Le pont en H lui permet de contrôler avec précision la direction et la vitesse des moteurs.
 
 Input 1 (IN1) et Input 2 (IN2) : Ces broches sont utilisées pour contrôler le sens de rotation du premier moteur. Appliquez un signal logique (0 ou 1) à ces broches pour déterminer la direction dans laquelle le moteur tourne.
@@ -26,7 +27,7 @@ Vsense : Cette broche est utilisée pour surveiller le courant circulant à trav
 OUTEN : Cette broche est utilisée pour activer ou désactiver les sorties du L298N. Si vous appliquez une tension élevée (logique 1), les sorties sont activées. Si vous appliquez une tension basse (logique 0), les sorties sont désactivées.
 
 Vs (Logic Supply Voltage) : Cette broche est utilisée pour fournir une tension d'alimentation.
-
+</detail>
 
 #### Spécificités techniques:
 Tension	5 V
