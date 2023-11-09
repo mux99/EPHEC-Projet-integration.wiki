@@ -23,8 +23,8 @@ nous allons travailler avec une série de commandes suivie de leurs valeur, les 
 | LIV | 0 -> 3 | nombre de vie restantes |
 | FLP | 0 -> 1 | 1 si le robot est retourné |
 | | | |
-| LFT | 0 -> 100 | vitesse moteur gauche [50 = stop] |
-| RGT | 0 -> 100 | vitesse moteur droit [50 = stop] |
+| LFT | -100 -> 100 | vitesse moteur gauche |
+| RGT | -100 -> 100 | vitesse moteur droit |
 | ARM | 0 -> 1 | l'activation ou non des bras |
 
 # calcul de mouvements
