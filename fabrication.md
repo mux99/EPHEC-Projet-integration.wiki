@@ -107,7 +107,7 @@ Ensuite, surveillez la tension sur la broche 3, lorsque le pôle SUD d'un aimant
 
 <details>
 <summary>
-### SERVO SG5010
+SERVO SG5010
 </summary>
 
 Bleu (ou Blanc) - Fil de signal (Signal) : Ce fil est utilisé pour contrôler la position du servo. Vous connectez généralement ce fil à une broche PWM (Modulation de Largeur d'Impulsion) de votre microcontrôleur (comme un Arduino) pour envoyer des signaux de commande qui déterminent la position du servo.
@@ -125,7 +125,10 @@ Voltage: 3.5v to 8.4v
 
 </details>
 
-### HC-05 RS 232
+<details>
+<summary>
+HC-05 RS 232
+</summary>
 
 Le HC-05 est un module Bluetooth couramment utilisé pour établir une communication sans fil avec des dispositifs tels que des microcontrôleurs, des smartphones, des ordinateurs.
 
@@ -144,6 +147,7 @@ EN (Enable) : Cette broche est utilisée pour activer ou désactiver le module B
 Sensibilité typique de ‐80 dBm
 Puissance de transmission RF jusqu'à + 4 dBm
 Fonctionnement faible consommation 1,8 V, E/S 3,3 à 5 V
+</details>
 
 # fabrication
 ## calage
