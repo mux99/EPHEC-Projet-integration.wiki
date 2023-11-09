@@ -27,7 +27,8 @@ Vsense : Cette broche est utilisée pour surveiller le courant circulant à trav
 OUTEN : Cette broche est utilisée pour activer ou désactiver les sorties du L298N. Si vous appliquez une tension élevée (logique 1), les sorties sont activées. Si vous appliquez une tension basse (logique 0), les sorties sont désactivées.
 
 Vs (Logic Supply Voltage) : Cette broche est utilisée pour fournir une tension d'alimentation.
-</detail>
+
+</details>
 
 #### Spécificités techniques:
 Tension	5 V
