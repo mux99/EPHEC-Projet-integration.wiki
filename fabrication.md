@@ -6,7 +6,7 @@
 ## explications pins des composants
 <details>
 <summary>
-### L298N
+L298N
 </summary>
 Le L298N est un pilote de moteur à double pont en H. Le pont en H lui permet de contrôler avec précision la direction et la vitesse des moteurs.
 
@@ -28,8 +28,6 @@ OUTEN : Cette broche est utilisée pour activer ou désactiver les sorties du L2
 
 Vs (Logic Supply Voltage) : Cette broche est utilisée pour fournir une tension d'alimentation.
 
-</details>
-
 #### Spécificités techniques:
 Tension	5 V
 Actifs	≤ 25W
@@ -41,8 +39,12 @@ Tension minimum:	4.5 V
 Le L298N est un pilote de moteur à double pont en H. les broches IN1 et IN2 sont utilisées pour contrôler le sens de rotation du moteur A, et les entrées 3 et 4 pour le moteur B. En utilisant ces broches, nous contrôlons en fait les commutateurs du pont en H à l'intérieur du circuit intégré. Si l'entrée 1 est FAIBLE et l'entrée 2 est HAUTE, le moteur avancera, et si l'entrée 1 est HAUTE et l'entrée 2 est FAIBLE, le moteur reculera. Dans le cas où les deux entrées sont identiques, soit LOW soit HIGH, le moteur s'arrêtera. Il en va de même pour les entrées 3 et 4 et le moteur B.
 
 Les broches Enable A et Enable B sont utilisées pour activer et contrôler la vitesse du moteur. Connecter une entrée PWM à ces broches et ainsi contrôler la vitesse des moteurs. Si nous connectons ces broches à une masse, les moteurs seront désactivés.
+</details>
 
-### Arduino Micro A000053
+<details>
+<summary>
+Arduino Micro A000053
+</summary>
 
 L'Arduino Micro est une carte de développement basée sur un microcontrôleur qui appartient à la famille des cartes Arduino. Elle est largement utilisé dans de nombreux projets électroniques, des projets de robotique aux systèmes de contrôle de maison intelligente en passant par les projets d'automatisation
 
@@ -77,9 +79,13 @@ Broches d'E/S numériques 22 (dont 6 PWM)
 Sortie PWM 6
 Consommation électrique 19 mA
 
+</details>
 
 
-### effet hall 
+<details>
+<summary>
+effet hall 
+</summary>
 
 Le US5881LUA est un capteur de proximité magnétique utilisé pour détecter la présence d'un aimant permanent.
 
@@ -97,8 +103,13 @@ Connectez l'alimentation sur la broche 1 (à gauche), la masse/GND sur la broche
 
 Ensuite, surveillez la tension sur la broche 3, lorsque le pôle SUD d'un aimant passe près de l'avant du capteur, la broche 3 passe à 0 V. Sinon, la tension est celle imposée par la résistance de pull up (donc celle de l'alimentation). fournir).
 
+</details>
 
+<details>
+<summary>
 ### SERVO SG5010
+</summary>
+
 Bleu (ou Blanc) - Fil de signal (Signal) : Ce fil est utilisé pour contrôler la position du servo. Vous connectez généralement ce fil à une broche PWM (Modulation de Largeur d'Impulsion) de votre microcontrôleur (comme un Arduino) pour envoyer des signaux de commande qui déterminent la position du servo.
 
 Rouge (ou Jaune) - Fil d'alimentation (Power) : Ce fil est connecté à la tension d'alimentation. La plupart des servos SG5010 fonctionnent avec une tension d'alimentation de 4,8 V à 6 V, bien que certains modèles puissent supporter une plage plus large. Vous devez fournir la tension adéquate pour alimenter le servo.
@@ -112,7 +123,7 @@ Assurez-vous de consulter la documentation du servo SG5010 que vous utilisez, ca
 Torque: 8kg/cm at 4.8v, 11kg/cm at 6v !!!
 Voltage: 3.5v to 8.4v
 
-
+</details>
 
 ### HC-05 RS 232
 
