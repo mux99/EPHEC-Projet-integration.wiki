@@ -28,14 +28,51 @@ Le plan du robot papier est fini mais pourrait légèrement évolué pour concor
 
 Le modèle de DB à été correctement défini et permet d'assurer tous nos besoins. 
 
+- tenir à jour le gestionnaire de tâches
+- manque une colonne "TO DO SPRINT"
+- voir US par ordre de priorité
+
 # Sprint 2
 ## Planing
 |US code|temps|lien|
 | --- | --- | --- |
-| | | |
+|WEB1|3H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=39361923|
+|schéma électrique|7H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=39645644|
+|assemblage 3D|6H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=40690107|
+|créer modèle 3D|12H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=39600620|
+|plan acrilique|4H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=40686856|
+|commande pièces|6H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=40687212|
+|sélection pièces|4H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=42033785|
 
 ## Presentation
+
+La modélisation 3D continue et avec elle, l'assemblage des pièces entre elles. 
+
+Un schéma électrique est requis pour comprendre et appliquer ultérieurement le bon câblage inter composants.
+
+Il a été choisi de réaliser le robot en acrilique. Il nous faut donc des plans des pièces qui constitueront le châssis du robot.
+
+La sélection des pièces continuent et une fois cette dernière finie, la commande des composants sera passée.
+
+La prochaine étape web sera de développer un utilisateur et de gérer son authentification, ainsi que la gestion des cookies.
+
+
 ## Review
+
+La modélisation 3D et assemblage des pièces ont été finalisées.
+
+Le schéma électrique est abouti mais risque de recevoir des changement pour s'adapter à l'évolution des composants et nouvelles idées.
+
+Le plan d'acrilique est terminée nous donnant les dimensions du produit final.
+
+La commande des pièces à été placée et certains composants mettront un certain temps à arriver.
+
+L'utilisateur à la possibilité de s'enregistrer par un formulaire et ses informations sont vérifiées.
+
+- Penser à amener des screens et preuves des réalisation
+- Définir le mode de jeu et ses spécificités
+- Bien argumenter ses choix de technologies, pourquoi "svelte" et pas un autre ?
+- ne pas rester bloquer sur un logiciel comme fusion 360 mais demander l'aide de profs compétents.
 
 # Sprint 3
 ## Planing
