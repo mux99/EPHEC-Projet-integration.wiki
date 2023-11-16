@@ -8,7 +8,7 @@
 | Dourov Maxime   | mux99         | [Lien US](https://github.com/mux99/PocketBot/wiki/US_Maxime_Dourov)| [Lien US]                  |
 | Gendebien Jonas | jgendebien    | [Lien US]              | [Lien US]                  |
 | Grotard Amaury  | Amauryeen     | [Lien US]              | [Lien US]                  |
-| Libon Noé       | noelibon      | [Lien US](https://github.com/mux99/pocket-bot/issues/11)              | [Lien US]                  |
+| Libon Noé       | noelibon      | [Lien US](https://github.com/users/mux99/projects/1?pane=issue&itemId=42025271)              | [Lien US]                  |
 | Maes Simon      | MachiganMC    | [Lien US]              | [Lien US]                  |
 | Meire Julien    | julienmeire   | [Lien US](https://github.com/mux99/PocketBot/wiki/US_Julien_Meire)              | [Lien US]                  |
 | Moers Simon     | thePFLy       | [Lien US](https://github.com/mux99/PocketBot/wiki/US_Simon_Moers)              | [Lien video](https://ephec-my.sharepoint.com/:v:/g/personal/he202071_students_ephec_be/ESSbB4_oSlFOkfuzglrlDmcBuVCtVCTmljbDvaXcoarM5Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=MNhhoA)                  |
