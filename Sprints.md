@@ -78,10 +78,48 @@ L'utilisateur à la possibilité de s'enregistrer par un formulaire et ses infor
 ## Planing
 |US code|temps|lien|
 | --- | --- | --- |
-| | | |
+|description commu rob-app |3H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=44002597|
+|WEB2|6H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=43396722|
+|WEB3|7H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=39365016|
+|WEB4|4H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=41946551|
+|design raccordement plaques|12H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=41937036|
+|design roues|8H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=40687614|
+|design liaison roues|7H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=42746831|
+|assemblage électronique|6H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=44001980|
+|design bras|8H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=40688618|
+|format impression|1H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=40688747|
+|connexion bluetooth|4H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=40689161|
+|test composants|4H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=42039503|
+|design haut robot|2H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=44838724|
+|design yeux|1H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=44839100|
 
 ## Presentation
+
+Après avoir créer un utilisateur, gérer son interaction avec le site(connexion/déconnexion et cas d'erreurs), consulter ses statistiques et statistiques des autres utilisateurs. 
+
+Ajout d'une route administrateur pour soumettre les requêtes à une protection administrateur.
+
+Choisir la méthode de communication robot et application et la mettre en place.
+
+Designer la façon dont les plaques se raccorderont entre elles pour permettre une ouverture dans le robot.
+
+Designer les roues et leur liaison pour obtenir les dimensions pour les chenilles.
+
+Tester les composants et faire l'assemblage électronique une fois leur fonctionnement validé.
+
+Designer dernières parties du robot comme les bras et yeux.
+
 ## Review
+
+méthode de communication bluetooth choisie et implémentée.
+
+Design de toutes les parties finies et montées sur le chassis.
+
+Composants vérifiés et soudés.
+
+L'utilisateur peut se connecter et obtient un message si il est bien connecté ou si un problème est survenu. Il peut consulter ses statistiques et les globales. Route administrateur créée et testée.
+
+Pas de retour des profs.
 
 # Sprint 4
 ## Planing
