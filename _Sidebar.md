@@ -13,6 +13,7 @@
    - [Analyse Web](https://github.com/mux99/pocket-bot/wiki/Analyse-application-Web)
       - [FrameWork](https://github.com/mux99/pocket-bot/wiki/Analyse-application-Web#framework-frontendbackend)
       - [SGBD](https://github.com/mux99/pocket-bot/wiki/Analyse-application-Web#choix-du-sgbd-)
+      - [ORM ou pas ?](https://github.com/mux99/pocket-bot/wiki/Analyse-application-Web#orm-ou-pas-)
 7. [Architecture / Schémas](https://github.com/mux99/PocketBot/wiki/fabrication)
 8. [Modèle 3D](https://github.com/mux99/PocketBot/wiki/Mod%C3%A8le-3D)
 9. [Testing]()
