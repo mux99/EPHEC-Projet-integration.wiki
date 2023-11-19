@@ -5,8 +5,11 @@ Nous avons choisi un Framework full stack nommé [SvelteKit](https://kit.svelte.
 Étant un Framework full stack, SvelteKit nous donne le choix de faire une API ou non. Si on ne souhaite pas en faire une, le Framework nous propose plusieurs moyen de faire communiquer le backend avec le frontend (*et inversément*).
 Voici les 2 exemples qu'on utilise le plus dans notre application :
 
-### Du backend vers le frontend
-Il est possible de déclarer, dans le JavaScript côté client, une variable nommé `data` qui sera initialisé au chargement de la page, grâce à une fonction backend qui retournera sa valeur. Il est alors possible, de par exemple, aller chercher les informations de l'utilisateurs dans la base de données et de les contenir dans cette variable `data`.
+- ### Du backend vers le frontend
+   Il est possible de déclarer, dans le JavaScript côté client, une variable nommé `data` qui sera initialisé au chargement de la page, grâce à une fonction backend qui retournera sa valeur. Il est alors possible, de par exemple, aller chercher les informations de l'utilisateurs dans la base de données et de les contenir dans cette variable `data`.
+
+- ### Du frontend vers le backend
+   Une manière simple d'envoyer des données aux serveurs est via les "*Forms actions*". SvelteKit donne des outils très simples d'utilisations pour implémenter l'envoi des données d'un formulaire. En faisant une liste de clés valeurs pour le formulaire, la clé représentant l'action et la valeur l'action a effectué. L'action a effectué est une fonction, ce qui nous permet de renvoyer une valeur de retour qui pourra sera récupérée par le frontend et afficher pour le client.
 
 ## Un routage simple et lisible
 Le routage avec SvelteKit et très simple, car il est défini par l'architecture de dossiers se trouvant dans le répertoire `src/routes`. Chaque répertoire représentera une route.
