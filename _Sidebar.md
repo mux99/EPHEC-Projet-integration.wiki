@@ -1,15 +1,19 @@
 # Table des matières
 
 0. [Infos et Liens](https://github.com/mux99/PocketBot/wiki/Home)
-1. [client](https://github.com/mux99/PocketBot/wiki/Client)
+1. [Client](https://github.com/mux99/PocketBot/wiki/Client)
 2. [Projet](https://github.com/mux99/PocketBot/wiki/Projet)
 3. [Backlog](https://github.com/mux99/PocketBot/wiki#liens-vers-les-outils)
 4. [Intégration](https://github.com/mux99/PocketBot/wiki#aspects-dint%C3%A9grations)
 5. [Sprints](https://github.com/mux99/pocket-bot/wiki/Sprints)
 6. Analyses:  
- . [analyse matériel physisque](https://github.com/mux99/PocketBot/wiki/analyse-mat%C3%A9riel-physisque)  
- . [materiel utilisé](https://github.com/mux99/PocketBot/wiki/fabrication#liste-des-composants)  
- . [contrôle du robot](https://github.com/mux99/pocket-bot/wiki/Contr%C3%B4le-du-robot)
+   - [Analyse matériel physisque](https://github.com/mux99/PocketBot/wiki/analyse-mat%C3%A9riel-physisque)  
+   - [Materiel utilisé](https://github.com/mux99/PocketBot/wiki/fabrication#liste-des-composants)  
+   - [Contrôle du robot](https://github.com/mux99/pocket-bot/wiki/Contr%C3%B4le-du-robot)
+   - [Analyse Web](https://github.com/mux99/pocket-bot/wiki/Analyse-application-Web)
+      - [FrameWork](https://github.com/mux99/pocket-bot/wiki/Analyse-application-Web#framework-frontendbackend)
+      - [SGBD](https://github.com/mux99/pocket-bot/wiki/Analyse-application-Web#choix-du-sgbd-)
+   
 7. [Architecture / Schémas](https://github.com/mux99/PocketBot/wiki/fabrication)
 8. [Modèle 3D](https://github.com/mux99/PocketBot/wiki/Mod%C3%A8le-3D)
 9. [Testing]()
