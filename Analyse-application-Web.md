@@ -32,3 +32,11 @@ On aura les routes suivantes :
 `/parts/<partId` qui est une route paramétrée
 
 ## Le choix de la charge de travail :
+Avec SvelteKit, il est possible de choisir si c'est le serveur ou le client qui effectue les calculs. Et ce de manière très simple, encore une fois tout est défini par l'architecture des fichiers, mais cette fois-ci plus particulièrement leur nom.
+Dans un dossier qui représente une route, il est possible de créer plusieurs fichiers JavaScript qui seront reconnus d'une certaine manière par le Framework :
+- `+page.js` : le code sera exécuté par le client
+- `+page.server.js` : le code sera exécuté par le serveur
+
+***
+
+# Choix du SGBD :
