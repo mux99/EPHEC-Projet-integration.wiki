@@ -40,3 +40,5 @@ Dans un dossier qui représente une route, il est possible de créer plusieurs f
 ***
 
 # Choix du SGBD :
+
+# ORM ou pas ?
