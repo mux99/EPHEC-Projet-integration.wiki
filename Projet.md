@@ -51,40 +51,37 @@ Lorsque un joueur gagne la partie, le robot le détecte et met à jour les satis
 
 # Contraintes (techiques, finances, itilisateurs,...)
 ## Contraintes Techniques :
-
 ### Compatibilité Matérielle
-- S'assurer que les robots PocketBot et les téléphones utilisés pour la connexion Bluetooth sont compatibles.
-- Vérifier aussi la compatibilité de l'application web avec les principaux navigateurs.
-
-### Stabilité de la Connexion Bluetooth
-- Garantir une connexion Bluetooth stable entre le téléphone et le robot pendant toute la durée du combat.
-- Prévoir des mesures en cas de perte de connexion pendant le combat.
+- Les robots PocketBot et les téléphones utilisés pour la connexion Bluetooth sont compatibles.
+- Compatibilité de l'application web avec les principaux navigateurs.
+- Connexion Bluetooth stable entre le téléphone et le robot pendant toute la durée du combat.
 
 ### Performance de l'Application Web :
-- Optimiser l'application web pour une expérience utilisateur fluide et réactive.
-- Assurer la disponibilité des statistiques en temps réel et la mise à jour rapide des résultats.
+- L'application est fluide.
+- S'assurer de la disponibilité des stats en temps réel et la mise à jour rapide des résultats.
 
 ## Contraintes Financières :
 ### Coût du Matériel :
-- Respecter un budget défini pour le développement et la production des robots PocketBot.
+- Respecter un budget défini.
 - Évaluer les coûts associés aux téléphones et à l'application web.
 
 ### Prix d'Accessibilité pour les Utilisateurs :
-- Déterminer un prix d'achat raisonnable pour les robots afin de les rendre accessibles à un large public, y compris les élèves.
+- Déterminer un prix d'achat raisonnable pour les robots afin de les rendre accessibles aux écoles et maisons de jeunesse.
 
 ## Contraintes d'Utilisateurs :
 ### Facilité d'Utilisation :
 - Concevoir une interface utilisateur intuitive sur l'application web pour permettre une utilisation facile par les joueurs, y compris les élèves.
 
 ### Personnalisation Intuitive des Robots :
-- Assurer que le processus de personnalisation des robots avant le combat est simple et compréhensible pour tous les utilisateurs.
+- Le processus de personnalisation des robots est bien indiqué et compréhensible
 
 ## Contraintes de Sécurité :
 ### Sécurité des Données :
 - Mettre en place des mesures de sécurité pour protéger les données personnelles des utilisateurs stockées dans l'application web.
 
 ### Sécurité Physique :
-- Éviter tout risque physique lors du combat en s'assurant que les robots ne présentent aucun danger pour les joueurs.
+- Éviter tout risque physique sans réel dangé.
 
 ## Contraintes Environnementales :
-### Matériaux Écologiques : Utiliser des matériaux respectueux de l'environnement dans la fabrication des robots dans la mesure du possible.
+### Matériaux : 
+- Utiliser des matériaux respectueux de l'environnement dans la fabrication des robots dans la mesure du possible.
