@@ -17,7 +17,7 @@
 7. [Méthodologie](https://github.com/mux99/pocket-bot/wiki/M%C3%A9thodologie)
 8. [Architecture / Schémas](https://github.com/mux99/PocketBot/wiki/fabrication)
 8. [Modèle 3D](https://github.com/mux99/PocketBot/wiki/Mod%C3%A8le-3D)
-9. [Testing]()
+9. [Testing](https://github.com/mux99/pocket-bot/wiki/Testing)
 10. [Sécurité]()
 11. [Hébergement]()
 12. [Déploiement]()
