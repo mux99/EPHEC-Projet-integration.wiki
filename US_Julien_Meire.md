@@ -1,4 +1,9 @@
 # Analyse US perso
+
+lien vers les US/TT : 
+https://github.com/users/mux99/projects/1?pane=issue&itemId=39645644
+https://github.com/users/mux99/projects/1?pane=issue&itemId=44118118
+
 ## description
 Pour mener à bien notre projet de robotique, nous avions besoin de réaliser au plus vite un schéma électronique afin de bien saisir les composants nécessaires et leur disposition optimale.
 
