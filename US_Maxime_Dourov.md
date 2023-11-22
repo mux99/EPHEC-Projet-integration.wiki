@@ -64,4 +64,4 @@ il sont connecté a des pins analogique au cas ou leurs voltage de sortie serait
 les commandes sont décrites [ici](https://github.com/mux99/pocket-bot/wiki/Contr%C3%B4le-du-robot)
 
 ## Vidéo
-
+la vidéo sera en retard (Nov 22 au soir) car l’électronique nécessaire à faire la vidéo est temporairement avec un autre membre du groupe 
