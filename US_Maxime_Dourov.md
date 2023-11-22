@@ -52,9 +52,14 @@ il sont connecté a des pins analogique au cas ou leurs voltage de sortie serait
 
  
 ## critères d'acceptation
+étant donné la taille de cette "US" il y a deux phases
+
+### 1.
 - permettre la connection Bluetooth
 - arrêter le robot en cas de déconnexion
 - interpréter les commandes reçues et répondre ci besoin
+### 2.
+- commander correctement les différentes parties du robot
 
 les commandes sont décrites [ici](https://github.com/mux99/pocket-bot/wiki/Contr%C3%B4le-du-robot)
 
