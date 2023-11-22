@@ -10,12 +10,24 @@ Ce sera notre guide au moment de l'assemblage et dans le futur.
 
 Il aide à suivre le chemin qu'emprunte l'alimentation et signaux, permettant de diagnostiquer et résoudre des problèmes.
 
+Toute personne désireuse de remplacer une pièce comprendra où la placer et à quoi la connecter.
+
 Voila pourquoi il était primordial de s'occuper de cette US.
 
 La réalisation de cette US a demandé : 
 - Apprentissage du fonctionnement des composants et de leurs pins via les datasheet respectives
 - Chercher et importer les bonnes librairies dans Eagle pour avoir une représentation des plus précises
+- Calculer les valeurs des résistances pour fournir une protection suffisante sans diminuer la tension de manière excessive pour garder une différence de potentiel acceptable aux bornes des composants
 - Placer les composants de manière optimale et connecter pour le bon usage, les pins des différents composants
+- Coder en C++ pour vérifier que les composants réagissent correctement et que la connectivité soit bonne
+
+## Critères d'acceptation
+
+Pour valider cet US, il faudra : 
+- valider le bon fonctionnement des composants en testant l'état haut/bas de chaque pins
+- Placer les composants sur une breadbord, connecter un à un les différents composants à l'Arduino, les alimenter et vérifier que ces derniers communiquent correctement
+- Fournir un code à l'Arduino pour qu'il soit capable de faire bouger les moteurs et servos
+- S'assurer de la longévité du circuit en insérant des résistances de valeurs suffisantes et laisser le circuit sous tension pour s'assurer qu'aucun composant ne cèdent
 
 ## Implémentation
 
