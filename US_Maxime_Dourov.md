@@ -1,7 +1,61 @@
 # Analyse US perso
 ## description
+pour que le robot puisse fonctionner il lui faut un code sur le micro processeur
+le code gère tout les aspect du robot:
+- la communication Bluetooth
+- le comportement en cas de déconnexion
+- le sens et la vitesse des moteurs
+- l'angle des servos
+- le relevé des capteur a effet hall
+- la communication avec l'accéléromètre
+- le relevé du niveau de batterie
 
+## Pins
+| nom | connection |
+| --- | --- |
+| TX | RX module Bluetooth |
+| RX | TX module Bluetooth |
+| A6 | Bluetooth State |
+| | moteur INT 1 |
+| | moteur INT 2 |
+| | moteur INT 3 |
+| | moteur INT 4 |
+| | moteur EN 1 |
+| | moteur EN 2 |
+| | Servo 1 |
+| | Servo 2 |
+| A1 | Hall 1 |
+| A2 | Hall 2 |
+| A3 | Hall 3 |
+| SDA | SDA acceleromètre |
+| SCL | SCL acceleromètre |
+| A7 | Pont diviseur Charge batterie |
+
+### Bluetooth
+sur la connection serial1, le pin 12 est a l'état haut si la connection est établie
+
+### Servo
+les servos peuvent être contrôlé par la library standard `servo.h`
+
+### Accéléromètre
+utilise le protocole SDA, SCL.
+adresse est `0x53`
+il faut paramétrer `0x2D` a la valeur `8`
+pour obtenir la valeur souhaité, il faut écrire `0x36` puis faire une requête avec le paramètre `2`
+
+### Moteur
+les pin 5 à 8 contrôle le sens de rotation et les pins 9 et 10 donnent la vitesse de rotation (avec un signal PWM)
+
+### Capteurs Hall
+il sont connecté a des pins analogique au cas ou leurs voltage de sortie serait trop bas mais ils ce comportent bien de manière digitale. ils sont a l'état haut si ils détectent un champs magnétique.
+
+ 
 ## critères d'acceptation
+- permettre la connection Bluetooth
+- arrêter le robot en cas de déconnexion
+- interpréter les commandes reçues et répondre ci besoin
 
-## tache a réaliser
+les commandes sont décrites [ici](https://github.com/mux99/pocket-bot/wiki/Contr%C3%B4le-du-robot)
+
+## Vidéo
 
