@@ -1,3 +1,6 @@
+J'ai pris cette US, car je la trouvais plus intéressante au niveau des technologies utilisées, contrairement aux autres que j'ai faites qui étaient plus "*standards*".
+
+## Description :
 En tant qu'utilisateur connecté, je souhaite pouvoir proposer proposer une partie à un autre utilisateur sur base de son nom d'utilisateur afin de jouer au jeu du robot.
 
 ## Critères d'acceptation :
