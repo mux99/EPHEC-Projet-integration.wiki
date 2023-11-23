@@ -40,5 +40,17 @@ Dans un dossier qui représente une route, il est possible de créer plusieurs f
 ***
 
 # Choix du SGBD :
+Pour la base de données, vous avons décider de travailler avec le SGBD **PostgreSQL** étant le SGBD le plus performant parmi les gratuits.
 
 # ORM ou pas ?
+Nous avons décidé de ne pas travaillé avec un ORM afin de pouvoir faire facilement des transactions complexes.
+Pour les faire, nous utilisons la libraire [PG](https://www.npmjs.com/package/pg). Cette librairie permet de faire des transactions paramétrées facilement tout en évitant les injections SQL.
+Exemple :
+```js
+const { rows } = await pool.query({
+	text: 'SELECT * FROM admins WHERE user_id = $1',
+	values: [locals.userInfo.user_id]
+});
+```
+- `text` : permet d'écrire la transactions en remplaçant ses paramètres par `$<numéro du paramètre>`.
+- `values` : permet d'inscrire (*via une liste*) tous les paramètres de la transaction dans l'ordre.
