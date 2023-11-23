@@ -18,3 +18,4 @@ En tant qu'utilisateur connecté, je souhaite pouvoir proposer proposer une part
 - [Issue](https://github.com/mux99/pocket-bot/issues/25)
 - [Pull Request](https://github.com/mux99/pocket-bot/pull/33)
 - [Vidéo](https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-G7-PocketBot/Documents%20partages/G7-PocketBot/Pr%C3%A9sentation%20US%20-%20MAES%20Simon.mp4?csf=1&web=1&e=ppSvP4)
+- [Branche](https://github.com/mux99/pocket-bot/tree/feature/ask-part)
