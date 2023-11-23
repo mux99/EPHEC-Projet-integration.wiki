@@ -1,8 +1,7 @@
 # Analyse US perso
 
-lien vers les US/TT : 
+lien vers la US/TT : 
 - https://github.com/users/mux99/projects/1?pane=issue&itemId=39645644
-- https://github.com/users/mux99/projects/1?pane=issue&itemId=44118118
 
 ## description
 Pour mener à bien notre projet de robotique, nous avions besoin de réaliser au plus vite un schéma électronique afin de bien saisir les composants nécessaires et leur disposition optimale.
@@ -213,4 +212,4 @@ void loop() {
 
 ## Lien vers la vidéo explicative
 
-https://ephec-my.sharepoint.com/:f:/g/personal/he124902_students_ephec_be/ErOGwciNPDJFhkBDbr5N0iYByoHY0zpfyG6Wriwi3EY6uQ?e=V6Aj6z
+
