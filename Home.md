@@ -10,7 +10,7 @@
 | Grotard Amaury  | Amauryeen     | [Lien US]              | [Lien US]                  |
 | Libon Noé       | noelibon      | [Lien US](https://github.com/users/mux99/projects/1?pane=issue&itemId=42025271)              | [Lien US](https://github.com/mux99/pocket-bot/pull/12)                  |
 | Maes Simon      | MachiganMC    | [Lien US](https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=44779465)              | [Lien US](https://github.com/mux99/pocket-bot/wiki/US-Simon-Maes)                  |
-| Meire Julien    | julienmeire   | [Lien US](https://github.com/mux99/PocketBot/wiki/US_Julien_Meire)              | [Lien US]                  |
+| Meire Julien    | julienmeire   | [Lien US](https://github.com/mux99/PocketBot/wiki/US_Julien_Meire)              | [Lien video](https://ephec-my.sharepoint.com/:v:/g/personal/he124902_students_ephec_be/EXZP4ReHd4VPvfspdMr3JdEBG8wFZaleWnXtteJmp5nWwg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=7a2CLR)                  |
 | Moers Simon     | thePFLy       | [Lien US](https://github.com/mux99/PocketBot/wiki/US_Simon_Moers)              | [Lien video](https://ephec-my.sharepoint.com/:v:/g/personal/he202071_students_ephec_be/ESSbB4_oSlFOkfuzglrlDmcBuVCtVCTmljbDvaXcoarM5Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=MNhhoA)                  |
 
 ## Résumé du projet
