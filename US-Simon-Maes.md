@@ -12,3 +12,9 @@ En tant qu'utilisateur connecté, je souhaite pouvoir proposer proposer une part
 - Créer une table dans la base de données reprenant les demandes de partie
 - Créer une route pour accéder à la page de demandes de partie
 - Implémenter des SSE (*Server-Sent Events*) afin de de tenir informé l'utilisateur de l'état de son invitation
+
+## Liens 
+- [Backlog](https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=44779465)
+- [Issue](https://github.com/mux99/pocket-bot/issues/25)
+- [Pull Request](https://github.com/mux99/pocket-bot/pull/33)
+- [Vidéo](https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-G7-PocketBot/Documents%20partages/G7-PocketBot/Pr%C3%A9sentation%20US%20-%20MAES%20Simon.mp4?csf=1&web=1&e=ppSvP4)
