@@ -1,8 +1,8 @@
 # Analyse US perso
 
 lien vers les US/TT : 
-https://github.com/users/mux99/projects/1?pane=issue&itemId=39645644
-https://github.com/users/mux99/projects/1?pane=issue&itemId=44118118
+- https://github.com/users/mux99/projects/1?pane=issue&itemId=39645644
+- https://github.com/users/mux99/projects/1?pane=issue&itemId=44118118
 
 ## description
 Pour mener à bien notre projet de robotique, nous avions besoin de réaliser au plus vite un schéma électronique afin de bien saisir les composants nécessaires et leur disposition optimale.
@@ -165,6 +165,50 @@ EN (Enable) : Cette broche est utilisée pour activer ou désactiver le module B
 Sensibilité typique de ‐80 dBm.
 Puissance de transmission RF jusqu'à +4 dBm.
 Fonctionnement basse consommation 1,8 V, E/S 3,3 à 5 V.
+
+## code de test
+
+Voici le code qui a permis de tester la connectivité entre les composants.
+Si le schéma et le montage sont corrects, le code permet au moteur de tourner à une vitesse donné puis de faire une pause de 3 sec avant de recommencer à tourner
+
+```
+int motor1pin1 = 2;
+int motor1pin2 = 3;
+
+int motor2pin1 = 4;
+int motor2pin2 = 8;
+
+void setup() {
+  pinMode(motor1pin1, OUTPUT);
+  pinMode(motor1pin2, OUTPUT);
+  pinMode(motor2pin1, OUTPUT);
+  pinMode(motor2pin2, OUTPUT);
+
+  pinMode(9,   OUTPUT); 
+  pinMode(10, OUTPUT);
+}
+
+void loop() {
+
+  analogWrite(9, 150); //ENA   pin
+  analogWrite(10, 150); //ENB pin
+  
+  digitalWrite(motor1pin1, LOW);
+  digitalWrite(motor1pin2, HIGH);
+
+  digitalWrite(motor2pin1, LOW);
+  digitalWrite(motor2pin2, HIGH);
+  delay(3000);
+
+  digitalWrite(motor1pin1, HIGH);
+  digitalWrite(motor1pin2, LOW);
+
+  digitalWrite(motor2pin1, HIGH);
+  digitalWrite(motor2pin2, LOW);
+  delay(3000);
+}
+
+```
 
 
 ## Lien vers la vidéo explicative
