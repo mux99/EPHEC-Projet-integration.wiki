@@ -19,3 +19,5 @@ En tant qu'utilisateur connecté, je souhaite pouvoir proposer proposer une part
 - [Pull Request](https://github.com/mux99/pocket-bot/pull/33)
 - [Vidéo](https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-G7-PocketBot/Documents%20partages/G7-PocketBot/Pr%C3%A9sentation%20US%20-%20MAES%20Simon.mp4?csf=1&web=1&e=ppSvP4)
 - [Branche](https://github.com/mux99/pocket-bot/tree/feature/ask-part)
+- [Clockify](https://app.clockify.me/shared/655ea73bdb535a414c992450) 
+   Je n'ai pas réussi à partager le temps pour la tâche de l'US précisément, donc je partage le temps du sprint pendant lequel j'ai fait l'US. Je pourrai toujours montrer en présentiel le temps de l'US de manière plus précise.
