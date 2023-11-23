@@ -42,6 +42,8 @@ Dans un dossier qui représente une route, il est possible de créer plusieurs f
 # Choix du SGBD :
 Pour la base de données, vous avons décider de travailler avec le SGBD **PostgreSQL** étant le SGBD le plus performant parmi les gratuits.
 
+[Benchmark PostgreSQL vs MySQL](https://sgbd.developpez.com/actu/87327/Benchmark-PostgreSQL-vs-MySQL-par-Gugelhupf/)
+
 # ORM ou pas ?
 Nous avons décidé de ne pas travaillé avec un ORM afin de pouvoir faire facilement des transactions complexes.
 Pour les faire, nous utilisons la libraire [PG](https://www.npmjs.com/package/pg). Cette librairie permet de faire des transactions paramétrées facilement tout en évitant les injections SQL.
