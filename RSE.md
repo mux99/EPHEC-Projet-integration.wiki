@@ -9,3 +9,4 @@
 - Inscrivez votre projet dans une démarche RSE
 - Expliquez en quoi votre projet répond à au moins un des ODD
 - Expliquez comment votre projet s'inscrit dans l'économie circulaire
+- a continuer avec le document mis en ligne
