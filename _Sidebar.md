@@ -22,7 +22,7 @@
 11. [Hébergement]()
 12. [Déploiement]()
 13. [GDPR]()
-14. [RSE]()
+14. [RSE](https://github.com/mux99/pocket-bot/wiki/RSE)
 15. [Manuel d'installation]()
 16. [Us personnelles + vidéos :](https://github.com/mux99/pocket-bot/wiki)
       - [Simon Moers](https://github.com/mux99/pocket-bot/wiki/US_Simon_Moers)
