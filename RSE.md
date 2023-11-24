@@ -1,5 +1,7 @@
 1. 
 - Comprendre les besoins de la cible
+Pouvoir se relaxer et passer un bon moment par un jeu ludique
+
 - La carte d'empathie
 - Décrire les besoins, motivations et freins de la cible
 - Décrire la préoccupation environnementale ou sociétale des cibles
