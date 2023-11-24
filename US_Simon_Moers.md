@@ -1,49 +1,71 @@
-## Analyse US perso
-### description
-Le but ici est de concevoir les roues du robot mécanique de manière à garantir que la chenille qui sera installée autour de ces roues s'insère de manière optimale. Cette conception vise en fait à assurer une performance maximale. A partir des dimensions de la chenille (HTD - 5M) je veux concevoir notamment la face extérieur de la roue par rapports a toutes les dimensions disponibles en cohérence avec le reste du robot.
+## Tâche technique
+La Tâche technique concerne le développement de la mise en page de la télécommande pour contrôler un robot à l'aide de Svelte. Voici les détails de la User Story :
 
-### critères d'acceptation
-- La modélisation 3D des roues doit être réalisée de manière précise, en respectant les dimensions spécifiques pour permettre une insertion parfaite de la chenille.
-- je dois prendre en compte les tolérances dimensionnelles pour garantir un ajustement serré mais non contraignant de la chenille.
-- La conception doit permettre un entretien facile et le remplacement rapide des roues en cas de besoin dans le futur
-- Les modèles 3D doivent être conçus pour faciliter la production, y compris l'usinage ou l'impression 3D, en garantissant une fabrication sans erreur.
+En tant que développeur, je dois créer la mise en page de la télécommande pour le contrôle du robot en utilisant Svelte. La page de contrôle doit inclure:
 
-### spécificités
-Tâche technique spécifique au projet, elle permet de prochainement faire avancer le robot de manière optimale. Utilisation du fusion 360 pour modélisation 3D et des schémas et calcules pour les dimensions. 
-Tâche prioritaire: plus tôt le modèle 3D est réalisé plus tôt le test peut être appliqué.
+### les éléments suivants :
 
-### Implémentation
-Il n'y a pas beaucoup d’étapes étant donné qu'il s'agit d'une implémentation 3D
-1. prise en comptes des dimensions
-notes:
-```
-HTD5M
-Diamètre 70mm
+- Pourcentage de Batterie : Affichage du pourcentage de la batterie avec une icône de couleur en fonction du pourcentage.
 
-dents: 45
-diamètre primaire: 71.62
-diamètre extérieure: 70.48
-Le caoutchouc doit dépasser en hauteur (pour ne pas rouler sur le pla) et doit être à "l'intérieur" des roues
-Largeur du caoutchouc = 30mm
-Prévoir minimum 2mm pour le côté exterieur qui dépasse du caoutchouc
-```
-2. prise en compte de la chenille
+-  Nombre de Vies : Affichage du nombre de vies restantes du robot en haut à gauche de la page.
 
-extérieur chenille:
+- Joystick : Implémentation d'un joystick pour le déplacement du robot. Le joystick doit être visible et comporter une partie intérieure qui peut être déplacée jusqu'à l'extérieur du cercle extérieur. Si l'utilisateur clique et sort du cercle extérieur, tant qu'il n'a pas lâché le clic, le bouton intérieur du joystick reste sur le cercle extérieur.
 
-![image](https://github.com/mux99/PocketBot/assets/92318644/66b79fe6-9fae-4081-8b3e-6b588c3f36a1)
+- Bouton d'Actionnement des Bras : Création d'un bouton d'actionnement des bras du robot. Le bouton doit être d'une taille similaire au bouton extérieur du joystick.
 
-global:
+### Critères d'Acceptation 
 
-![image](https://github.com/mux99/PocketBot/assets/92318644/97985f17-db88-49d0-a113-8cda08630330)
+- Tous les éléments de la page sont présents.
+- Le pourcentage de la batterie est affiché avec une icône de couleur appropriée, et le pourcentage est affiché à l'intérieur.
+- Le nombre de vies restantes du robot est affiché en haut à gauche.
+- Le joystick est visible et comporte une partie intérieure qui peut être déplacée jusqu'à l'extérieur du cercle extérieur.
+- Le bouton d'actionnement des bras est visible et change de couleur au survol.
+- La page est responsive pour les téléphones.
 
+### Procédure :
+1. Utiliser Svelte pour créer les composants nécessaires.
+2. Mettre en place le rendu du pourcentage de la batterie avec une icône de couleur.
+3. Afficher le nombre de vies restantes du robot.
+4. Implémenter le joystick pour le déplacement.
+5. Créer le bouton d'actionnement des bras.
+6. Tester l'apparence de la télécommande pour s'assurer que tous les éléments sont correctement positionnés et stylisés.
 
-3. fusion 360
+## Fonctionnement Technique :
 
-![image](https://github.com/mux99/PocketBot/assets/92318644/1e6f7dd1-e30b-4fdd-b286-7811c06a547e)
+Le fonctionnement technique de la télécommande implique plusieurs composants Svelte et scripts JavaScript. Les principaux points sont les suivants :
+
+1. Initialisation : Le script page.svelte s'occupe de l'initialisation des éléments de la page, tels que le joystick, le bouton d'action, la batterie, et les vies.
+
+2. Mise à Jour : La mise à jour de la batterie et des vies est gérée par le script update.js. Il met à jour visuellement le pourcentage de la batterie et affiche les vies restantes.
+
+3. Contrôle au Clavier : Le script key.js gère le contrôle du joystick à l'aide du clavier. Il détecte les touches enfoncées et relâchées pour déplacer le joystick.
+
+4. Contrôle au Joystick : Le script joystick.js gère le déplacement du joystick à la souris. Il détecte les mouvements de la souris pour ajuster la position du joystick.
+
+5. Configuration : Le fichier config.js contient les configurations telles que le pourcentage initial de la batterie, le nombre initial de vies, etc.
+
+### Schéma des Fichiers :
+
+src  
+|  
++-- routes  
+|   |  
+|   +-- controller  
+|       |  
+|       +-- scripts  
+|       |   |  
+|       |   +-- joystick.js  
+|       |   +-- key.js  
+|       |   +-- update.js  
+|       |  
+|       +-- config.js  
+|       +-- page.svelte  
+|  
++-- App.svelte  
++-- main.js  
+
+Dans ce schéma, le dossier controller regroupe tous les fichiers spécifiques à la télécommande, y compris les scripts et la configuration. Le composant principal est page.svelte, et l'application est lancée depuis main.js.
 
 
 ### liens
-- US: [lien US](https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=40687614)
-note: je parle dans la vidéo de 6 roues par chenille mais il y'aura en fait 3 roues par chenille
-- vidéo: [lien vidéo explicative](https://ephec-my.sharepoint.com/:v:/g/personal/he202071_students_ephec_be/ESSbB4_oSlFOkfuzglrlDmcBuVCtVCTmljbDvaXcoarM5Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=MNhhoA)
+
