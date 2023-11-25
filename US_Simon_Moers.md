@@ -49,13 +49,13 @@ Ce fichier est responsable de l'initialisation des éléments de la page, tels q
 
 **Les différentes fonctions**
 
-La fonction init est responsable de l'initialisation des éléments de la page, tels que le joystick, le bouton d'action, la batterie, et les vies. Elle attache également les gestionnaires d'événements nécessaires, comme le démarrage du glisser-déposer pour le joystick et la détection des touches du clavier.
+La fonction **init** est responsable de l'initialisation des éléments de la page, tels que le joystick, le bouton d'action, la batterie, et les vies. Elle attache également les gestionnaires d'événements nécessaires, comme le démarrage du glisser-déposer pour le joystick et la détection des touches du clavier.
 Fonction onMount:
 
-La fonction onMount est un crochet de cycle de vie de Svelte qui est appelé après que le composant a été ajouté au DOM. Dans ce contexte, elle est utilisée pour récupérer les références des éléments de la page, comme le joystick, le bouton d'action, etc., et appeler la fonction init.
+La fonction **onMount** est un crochet de cycle de vie de Svelte qui est appelé après que le composant a été ajouté au DOM. Dans ce contexte, elle est utilisée pour récupérer les références des éléments de la page, comme le joystick, le bouton d'action, etc., et appeler la fonction init.
 Fonction afterUpdate:
 
-La fonction afterUpdate est un autre crochet de cycle de vie de Svelte qui est appelé après que le composant et ses enfants ont été mis à jour. Elle est utilisée pour appeler les fonctions de mise à jour de la batterie et des vies après chaque mise à jour.
+La **fonction afterUpdate** est un autre crochet de cycle de vie de Svelte qui est appelé après que le composant et ses enfants ont été mis à jour. Elle est utilisée pour appeler les fonctions de mise à jour de la batterie et des vies après chaque mise à jour.
 
 ```
 <script>
@@ -294,15 +294,13 @@ Ce fichier gère la mise à jour visuelle du pourcentage de la batterie et des v
 
 **Les différentes fonctions**
 
-Fonction updateLives:
-
-La fonction updateLives met à jour visuellement le nombre de vies restantes sur la page. Elle crée des icônes de cœur (images) en fonction du nombre actuel de vies et les affiche.
+La fonction **updateLives** met à jour visuellement le nombre de vies restantes sur la page. Elle crée des icônes de cœur (images) en fonction du nombre actuel de vies et les affiche.
 Fonction updateBattery:
 
-La fonction updateBattery met à jour visuellement le pourcentage de la batterie sur la page. Elle ajuste la couleur de fond de l'icône de batterie en fonction du pourcentage actuel, créant ainsi un effet de dégradé.
+La fonction **updateBattery** met à jour visuellement le pourcentage de la batterie sur la page. Elle ajuste la couleur de fond de l'icône de batterie en fonction du pourcentage actuel, créant ainsi un effet de dégradé.
 Fonction getGradientColor:
 
-La fonction getGradientColor est une fonction auxiliaire utilisée par updateBattery pour déterminer la couleur de fond en fonction du pourcentage de batterie. Elle retourne une couleur spécifique en fonction de tranches de pourcentage.
+La fonction **getGradientColor** est une fonction auxiliaire utilisée par updateBattery pour déterminer la couleur de fond en fonction du pourcentage de batterie. Elle retourne une couleur spécifique en fonction de tranches de pourcentage.
 
 ```
 import { lives_conf, batteryPercent_conf } from './config.js'
@@ -349,15 +347,13 @@ Ce fichier gère les événements du clavier pour le contrôle du joystick. Il d
 
 **Les différentes fonctions**
 
-Fonction handleKeyChanges:
-
-La fonction handleKeyChanges est appelée lorsqu'une touche du clavier est enfoncée ou relâchée. Elle calcule la nouvelle position du joystick en fonction des touches enfoncées et met à jour la position du joystick en conséquence.
+La fonction **handleKeyChanges** est appelée lorsqu'une touche du clavier est enfoncée ou relâchée. Elle calcule la nouvelle position du joystick en fonction des touches enfoncées et met à jour la position du joystick en conséquence.
 Fonction handleKeyDown:
 
-La fonction handleKeyDown est un gestionnaire d'événements appelé lorsqu'une touche du clavier est enfoncée. Elle met à jour l'état des touches enfoncées et appelle handleKeyChanges.
+La fonction **handleKeyDown** est un gestionnaire d'événements appelé lorsqu'une touche du clavier est enfoncée. Elle met à jour l'état des touches enfoncées et appelle handleKeyChanges.
 Fonction handleKeyUp:
 
-La fonction handleKeyUp est un gestionnaire d'événements appelé lorsqu'une touche du clavier est relâchée. Elle met à jour l'état des touches enfoncées et appelle handleKeyChanges.
+La fonction **handleKeyUp** est un gestionnaire d'événements appelé lorsqu'une touche du clavier est relâchée. Elle met à jour l'état des touches enfoncées et appelle handleKeyChanges.
 
 ```
 import { resetJoystickPosition, updatePosition  } from './joystick.js';
@@ -412,24 +408,22 @@ Ce fichier gère le déplacement du joystick à la souris. Il utilise les config
 
 **Les différentes fonctions**
 
-Fonction moveJoystick:
-
-La fonction moveJoystick est appelée lors du déplacement du joystick à la souris. Elle calcule la nouvelle position du joystick en fonction du mouvement de la souris par rapport au cercle extérieur et met à jour l'affichage en conséquence.
+La fonction **moveJoystick** est appelée lors du déplacement du joystick à la souris. Elle calcule la nouvelle position du joystick en fonction du mouvement de la souris par rapport au cercle extérieur et met à jour l'affichage en conséquence.
 Fonction startDrag:
 
-La fonction startDrag est appelée lorsqu'un clic de souris commence sur le joystick. Elle active le mode de "drag" (glisser) pour permettre au joystick de suivre le mouvement de la souris.
+La fonction **startDrag** est appelée lorsqu'un clic de souris commence sur le joystick. Elle active le mode de "drag" (glisser) pour permettre au joystick de suivre le mouvement de la souris.
 Fonction endDrag:
 
-La fonction endDrag est appelée lorsque l'utilisateur relâche le clic de souris après avoir déplacé le joystick. Elle désactive le mode de "drag" et réinitialise la position du joystick à sa position initiale.
+La fonction **endDrag** est appelée lorsque l'utilisateur relâche le clic de souris après avoir déplacé le joystick. Elle désactive le mode de "drag" et réinitialise la position du joystick à sa position initiale.
 Fonction updatePosition:
 
-La fonction updatePosition met à jour la position du joystick en fonction de l'angle et de la distance spécifiés. Elle est utilisée pour ajuster la position du joystick lors du déplacement à la souris.
+La fonction **updatePosition** met à jour la position du joystick en fonction de l'angle et de la distance spécifiés. Elle est utilisée pour ajuster la position du joystick lors du déplacement à la souris.
 Fonction resetJoystickPosition:
 
-La fonction resetJoystickPosition remet le joystick à sa position initiale au centre du cercle extérieur. Elle est appelée lorsque l'utilisateur relâche le joystick.
+La fonction **resetJoystickPosition** remet le joystick à sa position initiale au centre du cercle extérieur. Elle est appelée lorsque l'utilisateur relâche le joystick.
 Fonction calculateMotorSpeeds:
 
-La fonction calculateMotorSpeeds prend l'angle et la distance actuels du joystick et calcule les vitesses des moteurs correspondantes. Cela pourrait être utilisé dans un contexte de contrôle moteur pour déplacer un objet en fonction du mouvement du joystick.
+La fonction **calculateMotorSpeeds** prend l'angle et la distance actuels du joystick et calcule les vitesses des moteurs correspondantes. Cela pourrait être utilisé dans un contexte de contrôle moteur pour déplacer un objet en fonction du mouvement du joystick.
 
 ```
 import { isDragging_conf, distanceJoystick_conf, angleJoystick_conf } from './config.js'
