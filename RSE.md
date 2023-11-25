@@ -32,14 +32,48 @@ Elles entendent les résultats d'études pointant du doigt la condition des jeun
 
 Elles souffrent et souhaiteraient de tout cœur réglé ce mal mais aucune panacée n'existe pour soigner cette plaie. Chaque personne possédant une situation propre, il faudrait les écouter un à un mais manque de temps et de moyens, elles ne peuvent proposer que des solutions touchant le plus grand nombre.
 
+Elles essayent de se faire regrouper les jeunes par le billet d'événements car ensemble ils seront plus fort et à même d'affronter leurs démons. Elles proposent des conférence pour guider ces malheureux sur une voie les sillant mieux.
+
+Elles craignent d'être incapable de lutter contre ce fléau grandissant et de voir progressivement leurs étudiants tomber et abandonner. Elles craignent que la société ait raison de la jeunesse et tue leurs rêves et ambitions.
+
+Elles espèrent qu'un monde meilleur leur soit promis. Elles luttent à leur échelle en espérant combler les trous laissés par le temps et les épreuves. Elles souhaitent créer des liens pour qu'ensemble, ces jeunes trouvent la force de continuer.
+
 
 
 ## Décrire les besoins, motivations et freins de la cible
+
+besoins : 
+- faire en sorte que les étudiants se sentent mieux
+- se faire rencontrer des jeunes pour tisser des liens
+
+motivations : 
+- L'état mental des étudiants va mal
+- Beaucoup d'entre eux abandonnent
+- Le taux de présence diminue de semaine en semaine
+- Faire découvrir l'électronique sous forme de jeu
+
+freins : 
+- une solution parmi d'autre, pourquoi serait elle meilleure qu'une autre
+- le coût
+- devoir faire confiance avec des produits onéreux (Laisser des robots à plus de 300€ pièces à la vue de tous)
+- limité à deux joueurs 
+
 ## Décrire la préoccupation environnementale ou sociétale des cibles
+
+
+
 ## Décrire, si vous pensez que c'est utile, le processus d'achat + les intervenants dans le processus (Consummer Journey)
 
-2.
-- Inscrivez votre projet dans une démarche RSE
-- Expliquez en quoi votre projet répond à au moins un des ODD
-- Expliquez comment votre projet s'inscrit dans l'économie circulaire
-- a continuer avec le document mis en ligne
+Pas sur que ce point sois utile pour nous. On n'utilise pas de moyens de promotion ou d'intervenant extérieur qui viendrait inciter notre cible sur son voyage quotidien à consommer notre produit. Surtout qu'on ne cherche pas à engendrer un profit mais à répondre à un besoin. C'est nous qui allons chercher notre cible et pas l'inverse
+
+# RSE
+
+## Inscrivez votre projet dans une démarche RSE
+
+
+
+## Expliquez en quoi votre projet répond à au moins un des ODD
+
+
+
+## Expliquez comment votre projet s'inscrit dans l'économie circulaire
