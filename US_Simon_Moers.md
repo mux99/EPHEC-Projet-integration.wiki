@@ -534,5 +534,11 @@ src
 Dans ce schéma, le dossier controller regroupe tous les fichiers spécifiques à la télécommande, y compris les scripts et la configuration. Le composant principal est page.svelte, et l'application est lancée depuis main.js.
 
 
-### liens
+## Tests
+
+Dans le cadre de cette tâche technique il serait très compliqué de tester le code svelte pour la route controller spécifiquement.
+
+## Liens
+
+
 
