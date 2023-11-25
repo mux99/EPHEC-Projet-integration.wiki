@@ -45,7 +45,7 @@ Le fonctionnement technique de la télécommande implique plusieurs composants S
 5. Configuration : Le fichier config.js contient les configurations telles que le pourcentage initial de la batterie, le nombre initial de vies, etc.
 
 ### Fichier +page.svelte:
-Ce fichier est responsable de l'initialisation des éléments de la page, tels que le joystick, le bouton d'action, la batterie, et les vies.
+Ce fichier est responsable de l'initialisation des éléments de la page, tels que le joystick, le bouton d'action, la batterie, et les vies. Il utilise Svelte pour définir les éléments HTML et gère les événements tels que le déplacement du joystick à la souris, le contrôle au clavier, et la mise à jour visuelle de la batterie et des vies.
 
 ```
 <script>
@@ -323,7 +323,7 @@ function getGradientColor(percentage) {
 
 ### Fichier key.js:
 
-Ce fichier gère les événements du clavier pour le contrôle du joystick.
+Ce fichier gère les événements du clavier pour le contrôle du joystick. Il détecte les touches enfoncées et relâchées pour ajuster la position du joystick. Les fonctions handleKeyDown et handleKeyUp sont appelées en réponse à ces événements, mettant à jour la position du joystick en conséquence.
 
 ```
 import { resetJoystickPosition, updatePosition  } from './joystick.js';
@@ -374,7 +374,7 @@ export function handleKeyUp(event) {
 
 ### Fichier joystick.js:
 
-Ce fichier gère le déplacement du joystick à la souris.
+Ce fichier gère le déplacement du joystick à la souris. Il utilise les configurations initiales pour suivre le déplacement de la souris et ajuster la position du joystick en conséquence. Les fonctions moveJoystick, startDrag, endDrag, updatePosition, et resetJoystickPosition contrôlent le comportement du joystick.
 
 ```
 import { isDragging_conf, distanceJoystick_conf, angleJoystick_conf } from './config.js'
@@ -449,7 +449,8 @@ export function calculateMotorSpeeds(angle, distance) {
 
 ### Fichier config.js:
 
-Ce fichier contient les configurations initiales telles que le pourcentage initial de la batterie, le nombre initial de vies, etc.
+Ce fichier contient les configurations initiales telles que le pourcentage initial de la batterie, le nombre initial de vies, etc. Ces configurations sont utilisées dans d'autres fichiers pour initialiser et ajuster le comportement de la télécommande.
+
 ```
 export let isDragging_conf = false;
 export let distanceJoystick_conf = 0;
