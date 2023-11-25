@@ -79,7 +79,7 @@ https://www.lalibre.be/etudiant/vie-etudiante/2023/10/24/la-ministre-bertieaux-a
 
 Comme vous pouvez le constater avec ces quelques extraits d'articles, le mal être étudiant et un réel problème et ce dernier ne cesse de croître.
 
-De plus, malgré les nombreuses sonnettes d'alarme tirées pour endiguer cela, peu de personnes trouvent cela important ou minimise les effets sur les étudiants. Résultat, peu de budget alloué et de nombreuses personne en vienne à critiquer les jeunes étudiants du peu de force et de motivation qu'ils témoignent. 
+De plus, malgré les nombreuses sonnettes d'alarme tirées pour endiguer cela, peu de personnes témoignent de l'importance ou minimisent les effets sur les étudiants. Résultat, peu de budget alloué et de nombreuses personne en vienne à critiquer les jeunes pour le peu de force et de motivation qu'ils témoignent. 
 
 ## Décrire, si vous pensez que c'est utile, le processus d'achat + les intervenants dans le processus (Consummer Journey)
 
