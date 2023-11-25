@@ -60,7 +60,26 @@ freins :
 
 ## Décrire la préoccupation environnementale ou sociétale des cibles
 
+« Selon une enquête menée entre avril et juin 2021 auprès des étudiants de l'ULB et de l'UCLouvain, 59 % ont un niveau d'anxiété qui dépasse le seuil clinique »  
 
+https://www.lesoir.be/534657/article/2023-09-01/burn-out-les-etudiants-sont-loin-detre-en-reste#:~:text=%C2%AB%20Selon%20une%20enqu%C3%AAte%20men%C3%A9e%20entre,vie%20%C3%A9tudiante%20%C3%A0%20l'ULB.
+
+«Dès le premier confinement, les étudiants ont développé plus de maladies mentales que les non-étudiants. Au deuxième, 54% étaient déprimés, contre 27% des autres jeunes», souligne le scientifique qui a lancé une nouvelle étude comparative. Les résultats ne sont pas encore disponibles mais «il est certain que ça ne va pas mieux»   
+
+https://www.metrotime.be/fr/sante/le-mal-etre-des-etudiants-ne-sameliore-pas-malgre-la-fin-de-la-crise-sanitaire
+
+«la sollicitation des services d'aide psychologique au sein des universités est en forte augmentation. Ainsi, à l'ULiège, le nombre de demandes d'aide individuelle adressées par des étudiants est passé de 60 à 400 en l'espace de quelques années à peine, selon sa rectrice.»  
+
+https://www.lalibre.be/etudiant/vie-etudiante/2023/08/30/les-problemes-de-sante-mentale-chez-les-etudiants-sont-encore-plus-importants-que-pendant-la-crise-sanitaire-Q5EL34NZNFGJBBTS4UC4STBRTM/
+
+«La ministre Bertieaux appelle Vandenbroucke à l’aide sur la santé mentale des étudiants: "Je ne dispose pas du budget pour créer des services d'aide"
+La ministre de l’Enseignement Supérieur demande au ministre de la Santé de financer davantage les soins pour les jeunes.»
+
+https://www.lalibre.be/etudiant/vie-etudiante/2023/10/24/la-ministre-bertieaux-appelle-vandenbroucke-a-laide-sur-la-sante-mentale-des-etudiants-je-ne-dispose-pas-du-budget-pour-creer-des-services-daide-QCJOC5GZMNFK3PELKZPSWMQAAQ/
+
+Comme vous pouvez le constater avec ces quelques extraits d'articles, le mal être étudiant et un réel problème et ce dernier ne cesse de croître.
+
+De plus, malgré les nombreuses sonnettes d'alarme tirées pour endiguer cela, peu de personnes trouvent cela important ou minimise les effets sur les étudiants. Résultat, peu de budget alloué et de nombreuses personne en vienne à critiquer les jeunes étudiants du peu de force et de motivation qu'ils témoignent. 
 
 ## Décrire, si vous pensez que c'est utile, le processus d'achat + les intervenants dans le processus (Consummer Journey)
 
