@@ -541,5 +541,5 @@ Dans le cadre de cette tâche technique il serait très compliqué de tester le 
 ## Liens
 
 - [Mise en page de la télécommande et intégration avec svelte - TT](https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=44842587)
-- [Vidéo de présentation](tmp)
+- [Vidéo de présentation](https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-G7-PocketBot/Documents%20partages/G7-PocketBot/US%20Perso_Simon%20Moers.mp4?csf=1&web=1&e=jvIdx5&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
