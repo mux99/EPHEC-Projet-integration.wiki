@@ -44,7 +44,7 @@ Le fonctionnement technique de la télécommande implique plusieurs composants S
 
 5. Configuration : Le fichier config.js contient les configurations telles que le pourcentage initial de la batterie, le nombre initial de vies, etc.
 
-### Fichier page.svelte:
+### Fichier +page.svelte:
 Ce fichier est responsable de l'initialisation des éléments de la page, tels que le joystick, le bouton d'action, la batterie, et les vies.
 
 ```
