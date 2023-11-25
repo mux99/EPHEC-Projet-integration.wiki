@@ -540,5 +540,6 @@ Dans le cadre de cette tâche technique il serait très compliqué de tester le 
 
 ## Liens
 
-
+- [Mise en page de la télécommande et intégration avec svelte - TT](https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=44842587)
+- [Vidéo de présentation](tmp)
 
