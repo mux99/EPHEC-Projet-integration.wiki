@@ -89,10 +89,25 @@ Pas sur que ce point sois utile pour nous. On n'utilise pas de moyens de promoti
 
 ## Inscrivez votre projet dans une démarche RSE
 
+Notre projet ne vise pas à être lucratif mais à répondre à un besoin. Nous ne sommes pas dans une politique de générer un profit et de croissance au détriment d'autrui. Nous visons à proposer aux institutions, un moyen de divertissement pour leur étudiants. 
 
+Pour des raisons de coût et écologique, le châssis du robot est fait en PLA ( acide polylactique ) qui est un bioplastique recyclable pouvant être décomposé et réutilisé.
+
+Les plans électronique, de modélisation et d'impressions seront disponibles pour tous. Ainsi, quiconque possédera le matériel nécessaire pourra imprimer et remplacer des pièces. L'utilisation d'imprimantes 3D est disponible gratuitement dans certaines universités et kots à projets.
+
+Une liste des composants électroniques sera fourni ainsi qu'un schéma explicatif sur la connectivité des matériaux sera disponible permettant aux désireux de comprendre et remplacer des composants. 
+
+Cette volonté d'agir ainsi s'inscrit dans l'idée de laisser les cibles agir par elles même et être dépendante sans devoir passer par un nous pour se procurer une pièce ou réparer leur robot.
 
 ## Expliquez en quoi votre projet répond à au moins un des ODD
 
+Nous visons de répondre à l'objectif de bien durable lié à la santé et le bien être.
 
+Notre projet vise explicitement les jeunes étudiants en détresse, du au stress engendré par un changement de milieu, submergé par la quantité de travail
+ou se sentant isolé.
+
+Notre objectif est de répondre à leurs besoins de s'entourer et de partager des moments réconfortants et ludiques sans exiger quoi que ce soit en retour.
 
 ## Expliquez comment votre projet s'inscrit dans l'économie circulaire
+
+Le robot à été penser pour garantir une longue durée d'utilisation pour la cible. Le PLA peut être réutilisé et ce faisant, une partie défectueuse du robot n'est pas bonne pour aller à la poubelle mais permettra de générer une pièce fonctionnelle.
