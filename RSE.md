@@ -102,11 +102,14 @@ Cette volonté d'agir ainsi s'inscrit dans l'idée de laisser les cibles agir pa
 
 Nous visons de répondre à l'objectif de bien durable lié à la santé et le bien être.
 
-Notre projet vise explicitement les jeunes étudiants en détresse, du au stress engendré par un changement de milieu, submergé par la quantité de travail
-ou se sentant isolé.
+Notre projet s'inscrit pleinement dans l'Objectif de Développement Durable (ODD) lié à la santé et au bien-être. En ciblant spécifiquement les jeunes étudiants en détresse, notre initiative vise à atténuer les effets néfastes du stress lié aux changements de milieu, à la charge de travail écrasante, et au sentiment d'isolement. 
+
+En fournissant des expériences ludiques et réconfortantes, nous cherchons à renforcer le bien-être mental de ces étudiants, contribuant ainsi directement à l'amélioration de leur santé émotionnelle. En nous alignant sur cet ODD, nous aspirons à créer un impact positif et durable dans la vie des jeunes générations.
 
 Notre objectif est de répondre à leurs besoins de s'entourer et de partager des moments réconfortants et ludiques sans exiger quoi que ce soit en retour.
 
 ## Expliquez comment votre projet s'inscrit dans l'économie circulaire
 
-Le robot à été penser pour garantir une longue durée d'utilisation pour la cible. Le PLA peut être réutilisé et ce faisant, une partie défectueuse du robot n'est pas bonne pour aller à la poubelle mais permettra de générer une pièce fonctionnelle.
+Le robot à été penser pour garantir une longue durée d'utilisation pour la cible. En assurant une longue durée d'utilisation pour la cible, nous minimisons l'impact environnemental de notre projet. Le choix du PLA, un bioplastique recyclable, renforce cette approche en permettant la réutilisation des parties défectueuses. 
+
+Plutôt que d'être destinée à la poubelle, une partie défaillante du robot peut être récupérée et transformée en une pièce fonctionnelle, contribuant ainsi à la réduction des déchets électroniques. Cette stratégie s'inscrit dans notre engagement en faveur d'une économie circulaire, où chaque composant est valorisé et utilisé de manière optimale, prolongeant ainsi la durée de vie globale du produit.
