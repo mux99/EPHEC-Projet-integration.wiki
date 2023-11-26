@@ -60,6 +60,7 @@ il sont connecté a des pins analogique au cas ou leurs voltage de sortie serait
 - interpréter les commandes reçues et répondre ci besoin
 ### 2.
 - gérer correctement les commandes ci dessous
+
 | code | valeurs [int] | description |
 | --- | --- | --- |
 | BAT | 0 -> 100 | niveau de charge de la batterie en pourcentage |
