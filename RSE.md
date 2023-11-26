@@ -12,32 +12,31 @@ Toute institution ayant la charge d'étudiants (école, maison des jeunes et kot
 
 ## La carte d'empathie
 ### carte d'empathie des étudiants 
-Notre cible se sent seul et submergé par le stress. 
+L'étudiant se sent seul et submergé par le stress.
 
-Elle voit et entend ses cours et deadlines de projet se rapprocher. Elle possède peu de connaissances pour discuter et permettre à son esprit de s'échapper de sa réalité.
+Il voit et entend ses cours et les délais des projets se rapprocher. Il possède peu de connaissances pour engager des discussions et permettre à son esprit de s'évader de sa réalité.
 
-Généralement seul et refermé sur elle-même, notre cible se sent esseulée.
+Fréquemment isolé et replié sur lui-même, l'étudiant se sent esseulé.
 
-Elle se lève, se prépare pour ses cours, s'y rend, écoute, ne sais pas quoi faire du temps libre laissée par les pauses, rentre des cours, travaille les matières vues et à venir et finalement se couche en étant fatigué et avec le sentiment d'être coincé dans une boucle sans échappatoire et sans moment de réel répit.
+Chaque jour, il se lève, se prépare pour les cours, s'y rend, écoute, ne sait pas comment occuper le temps libre laissé par les pauses, rentre après les cours, travaille sur les matières actuelles et futures, et finalement se couche épuisé, avec le sentiment d'être pris dans une boucle sans issue et sans réel répit.
 
-Elle craint de n'y laisser son esprit, de perdre tout bonheur et d'agir comme un robot inexpressif. Elle craint de ne pas savoir supporter son fardeau et de laisser tomber. Elle craint de décevoir les personnes importantes pour elle.
+Il redoute de perdre son esprit, de sacrifier son bonheur en agissant comme un robot inexpressif. Il craint de ne pas pouvoir supporter le fardeau et de décevoir les personnes importantes pour lui.
 
-Elle espère trouver un ami, un endroit ou une activité qui lui laisse le temps de souffler, qui lui chasses ses démons même pour un bref moment. Elle aimerait se trouver entourée et partager de bons moments.
+Il espère trouver un ami, un endroit, ou une activité qui lui offre le temps de souffler, qui chasse ses démons, même pour un bref moment. Il aspire à être entouré et à partager des moments agréables.
 
 ### Carte d'empathie des institutions à charge d'étudiants
 
-Elles voient leurs étudiants souffrant et perdant pas à pas leur envie et motivation. Elles voient un nombre de présence chutant hebdomadairement et des mines mornes
+Les institutions observent leurs étudiants souffrir et perdre progressivement enthousiasme et motivation. Une diminution hebdomadaire du nombre de présences, accompagnée de visages moroses, est constatée.
 
-Elles entendent les résultats d'études pointant du doigt la condition des jeunes, ainsi que les quelques courageux qui prennent la parole pour défendre toute leur communauté. 
+Face aux résultats d'études soulignant la condition difficile des jeunes, ainsi qu'aux rares individus courageux prenant la parole pour défendre leur communauté, les institutions entendent un appel à l'aide.
 
-Elles souffrent et souhaiteraient de tout cœur réglé ce mal mais aucune panacée n'existe pour soigner cette plaie. Chaque personne possédant une situation propre, il faudrait les écouter un à un mais manque de temps et de moyens, elles ne peuvent proposer que des solutions touchant le plus grand nombre.
+Elles ressentent la souffrance et aspirent sincèrement à résoudre ce mal. Cependant, aucune solution miracle n'existe pour guérir cette plaie. Chaque personne ayant une situation unique, elles souhaiteraient les écouter individuellement, mais le manque de temps et de ressources ne leur permet que des solutions touchant le plus grand nombre.
 
-Elles essayent de se faire regrouper les jeunes par le billet d'événements car ensemble ils seront plus fort et à même d'affronter leurs démons. Elles proposent des conférence pour guider ces malheureux sur une voie les sillant mieux.
+L'organisation d'événements vise à rassembler les jeunes, car l'unité est perçue comme une force pour affronter leurs démons. Des conférences sont organisées pour guider ces individus sur un chemin plus serein.
 
-Elles craignent d'être incapable de lutter contre ce fléau grandissant et de voir progressivement leurs étudiants tomber et abandonner. Elles craignent que la société ait raison de la jeunesse et tue leurs rêves et ambitions.
+La crainte de l'impuissance face à une menace croissante, de voir leurs étudiants succomber progressivement et abandonner, hante les institutions. Elles redoutent que la société ne triomphe de la jeunesse, mettant ainsi fin à rêves et ambitions.
 
-Elles espèrent qu'un monde meilleur leur soit promis. Elles luttent à leur échelle en espérant combler les trous laissés par le temps et les épreuves. Elles souhaitent créer des liens pour qu'ensemble, ces jeunes trouvent la force de continuer.
-
+L'espoir d'un monde meilleur persiste chez elles. Elles luttent à leur niveau, espérant combler les lacunes laissées par le temps et les épreuves. L'aspiration à tisser des liens demeure, pour que, collectivement, ces jeunes trouvent la force de persévérer.
 
 
 ## Décrire les besoins, motivations et freins de la cible
