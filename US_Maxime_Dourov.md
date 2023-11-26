@@ -59,7 +59,16 @@ il sont connecté a des pins analogique au cas ou leurs voltage de sortie serait
 - arrêter le robot en cas de déconnexion
 - interpréter les commandes reçues et répondre ci besoin
 ### 2.
-- commander correctement les différentes parties du robot
+- gérer correctement les commandes ci dessous
+| code | valeurs [int] | description |
+| --- | --- | --- |
+| BAT | 0 -> 100 | niveau de charge de la batterie en pourcentage |
+| LIV | 0 -> 3 | nombre de vie restantes |
+| FLP | 0 -> 1 | 1 si le robot est retourné |
+| | | |
+| LFT | -100 -> 100 | vitesse moteur gauche |
+| RGT | -100 -> 100 | vitesse moteur droit |
+| ARM | 0 -> 1 | l'activation ou non des bras |
 
 les commandes sont décrites [ici](https://github.com/mux99/pocket-bot/wiki/Contr%C3%B4le-du-robot)
 
