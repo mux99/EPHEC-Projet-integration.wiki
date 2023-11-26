@@ -17,14 +17,14 @@ le code gère tout les aspect du robot:
 | TX | RX module Bluetooth |
 | RX | TX module Bluetooth |
 | A6 | Bluetooth State |
-| | moteur INT 1 |
-| | moteur INT 2 |
-| | moteur INT 3 |
-| | moteur INT 4 |
-| | moteur EN 1 |
-| | moteur EN 2 |
-| | Servo 1 |
-| | Servo 2 |
+| D2 | moteur INT 1 |
+| D3 | moteur INT 2 |
+| D4 | moteur INT 3 |
+| D8 | moteur INT 4 |
+| D9 | moteur EN 1 |
+| D10 | moteur EN 2 |
+| D6 | Servo 1 |
+| D7 | Servo 2 |
 | A1 | Hall 1 |
 | A2 | Hall 2 |
 | A3 | Hall 3 |
