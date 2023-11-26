@@ -59,7 +59,7 @@ il sont connecté a des pins analogique au cas ou leurs voltage de sortie serait
 - arrêter le robot en cas de déconnexion
 - interpréter les commandes reçues et répondre ci besoin
 ### 2.
-- gérer correctement les commandes ci dessous
+- gérer correctement les commandes ci dessous  
 
 | code | valeurs [int] | description |
 | --- | --- | --- |
