@@ -2,16 +2,16 @@
 
 ## Membres du groupe
 
-| Nom             | Pseudo Github | US personnelle décrite |  US personelle implémentée |
-| --------------- | ------------- | ---------------------- | -------------------------- |
+| Nom             | Pseudo Github | US personnelle décrite |  US personelle implémentée | Lien vidéo  |
+| --------------- | ------------- | ---------------------- | -------------------------- | --------------------------  |
 | Biermez Nicolas | Karitchi      | [Lien US](https://github.com/mux99/pocket-bot/issues/19 ) | [Lien US]                  |
 | Dourov Maxime   | mux99         | [Lien US](https://github.com/mux99/PocketBot/wiki/US_Maxime_Dourov)| [Lien video](https://youtu.be/0F97TYZF6i0)                  |
 | Gendebien Jonas | jgendebien    | [Lien US]              | [Lien US]                  |
 | Grotard Amaury  | Amauryeen     | [Lien US]              | [Lien US]                  |
 | Libon Noé       | noelibon      | [Lien US](https://github.com/users/mux99/projects/1?pane=issue&itemId=42025271)              | [Lien US](https://github.com/mux99/pocket-bot/pull/12)                  |
 | Maes Simon      | MachiganMC    | [Lien US](https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=44779465)              | [Lien US](https://github.com/mux99/pocket-bot/wiki/US-Simon-Maes)                  |
-| Meire Julien    | julienmeire   | [Lien US](https://github.com/mux99/PocketBot/wiki/US_Julien_Meire)              | [Lien video](https://ephec-my.sharepoint.com/:v:/g/personal/he124902_students_ephec_be/EXZP4ReHd4VPvfspdMr3JdEBG8wFZaleWnXtteJmp5nWwg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=7a2CLR)                  |
-| Moers Simon     | thePFLy       | [Lien US](https://github.com/mux99/pocket-bot/wiki/US_Simon_Moers)              | [Lien video](https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-G7-PocketBot/Documents%20partages/G7-PocketBot/US%20Perso_Simon%20Moers.mp4?csf=1&web=1&e=jvIdx5&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)                  |
+| Meire Julien    | julienmeire   | [Lien US](https://github.com/mux99/PocketBot/wiki/US_Julien_Meire)              |                   | [Lien video](https://ephec-my.sharepoint.com/:v:/g/personal/he124902_students_ephec_be/EXZP4ReHd4VPvfspdMr3JdEBG8wFZaleWnXtteJmp5nWwg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=7a2CLR) |
+| Moers Simon     | thePFLy       | [Lien US](https://github.com/mux99/pocket-bot/wiki/US_Simon_Moers)              |         [Lien commit](https://github.com/mux99/pocket-bot/commit/3515d2f16bca5e9cd6c1c927850036bb8a98fd7e)          | [Lien video](https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-G7-PocketBot/Documents%20partages/G7-PocketBot/US%20Perso_Simon%20Moers.mp4?csf=1&web=1&e=jvIdx5&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 
 ## Résumé du projet
 
