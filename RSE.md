@@ -108,8 +108,12 @@ En fournissant des expériences ludiques et réconfortantes, nous cherchons à r
 
 Notre objectif est de répondre à leurs besoins de s'entourer et de partager des moments réconfortants et ludiques sans exiger quoi que ce soit en retour.
 
-## Expliquez comment votre projet s'inscrit dans l'économie circulaire
+## Expliquez comment votre projet s'inscrit dans l'économie circulaire et est cohérent par rapport à au moins trois des boucles de l’économie circulaire 
 
 Le robot à été penser pour garantir une longue durée d'utilisation pour la cible. En assurant une longue durée d'utilisation pour la cible, nous minimisons l'impact environnemental de notre projet. Le choix du PLA, un bioplastique recyclable, renforce cette approche en permettant la réutilisation des parties défectueuses. 
 
 Plutôt que d'être destinée à la poubelle, une partie défaillante du robot peut être récupérée et transformée en une pièce fonctionnelle, contribuant ainsi à la réduction des déchets électroniques. Cette stratégie s'inscrit dans notre engagement en faveur d'une économie circulaire, où chaque composant est valorisé et utilisé de manière optimale, prolongeant ainsi la durée de vie globale du produit.
+
+## Intégrer la logique du Green-IT dans votre projet : Audit de votre site internet/application & décrire 3 actions minimum pour réduire l’impact au niveau du Green-IT.
+
+## Intégrer la logique de l'accessibilité numérique dans votre projet : 7 critères minimum
