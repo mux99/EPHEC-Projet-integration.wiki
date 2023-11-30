@@ -124,7 +124,11 @@ utilisation de certaines technologies meilleurs que d'autres ?
 ## Intégrer la logique de l'accessibilité numérique dans votre projet : 7 critères minimum
 
 couleur de la page (contraste optimal)
+
 Le code et le schéma électronique sont partagés sur une page Github permettant à quiconque de les parcourir et comprendre la logique derrière.
+
 Tout appareil pouvant disposer de google chrome peut jouer au robot
+
 Design de télécommande facile à prendre en main (suffit d'un pouce) et compréhensible pour tous
+
 Un guide sera disponible pour les utilisateurs, les aidant à comprendre comment se connecter et jouer
