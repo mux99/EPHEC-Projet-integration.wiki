@@ -124,6 +124,7 @@ Pas de retour des profs.
 # Sprint 4
 ## Planing
 |US code|temps|lien|
+| --- | --- | --- |
 |Code microcontrôleur du robot|10H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=44118118|
 |insert yeux 3D|1H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=44275412|
 |WEB6|8H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=42025271|
@@ -145,6 +146,8 @@ Après avoir rencontré bon nombre de soucis avec l'implémentation du code dû 
 
 La télécommande à été désignée mais des problèmes de communication persiste lors du passage sur le navigateur Chrome.
 
+Comme attendu l'impression 3D prend beaucoup de temps. La configuration de l'imprimante a pris un certain temps mais a été complétée, mais nous avons rencontré des soucis lors de l'impression des roues. Un léger courant d'air à fait se surélever légèrement l'arrière des deux pièces ce qui ne les a pas correctement dimensionnées. Des heures ont été perdues et l'avancement de cet TT est loin d'être finie. 
+
 Beaucoup de tâches web ont été finalisées sur leur branche et attendent une pull request. L'envoi d'une demande d'ami à été finalisée et mergée, et les autres US sont finies et attendent sur leur branche.
 
 Retour des profs : wiki pas à jour, se dépêcher de merge pour faire une démo avec des fonctionnalités.  
@@ -152,6 +155,7 @@ Retour des profs : wiki pas à jour, se dépêcher de merge pour faire une démo
 # Sprint 5
 ## Planing
 |US code|temps|lien|
+| --- | --- | --- |
 |WEB8|4H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=38752268|
 |Impression 3D|7H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=44118100|
 |Contrôle du robot via télécommande|8H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=44118140|
@@ -168,4 +172,9 @@ Retour des profs : wiki pas à jour, se dépêcher de merge pour faire une démo
 |WEB20|2H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=46170382|
 
 ## Presentation
+
+Le code pour la télécommande et sa communication via le navigateur Chrome est toujours en cours. L'impression des pièces prend énormément de temps et est également toujours en cours. Le support des servos est toujours en phase de design.
+
+La partie web se concentrera sur design de la page, la responsivité et l'hébergement comme tâches principales. Les US qui seront traités par après sont la définition et modification d'une photo de profil, le renforcement du mot de passe à la connexion et apporter des modifications à la DB pour la sécurité et gestion d'erreurs.
+
 ## Review
