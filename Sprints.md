@@ -137,17 +137,35 @@ Pas de retour des profs.
 
 La partie électronique étant finie, nous nous penchons sur le code de l'Arduino qui contrôlera tous les composants et sur la finition du design du châssis comme les yeux et les supports pour les servos. La partie robotique prendra en charge le développement de l'interface manette qui contrôlera le robot. Ce sprint marque également le lancement de l'impression 3D pour nos pièces. Chacune d'entre elles prendra un certain temps et pour nous donner une idée, nous avons fait le calcul du travail d'impression pour certaines pièces, et une estimation de 10 heures pour une roue en est ressortie. 
 
-La partie web se penchera sur l'envoi et le traitement d'une demande d'ami et l'ajout d'un utilisateur à un groupe pour le retrouver et lancer plus facilement une partie
+La partie web se penchera sur l'envoi et le traitement d'une demande d'ami et l'ajout d'un utilisateur à un groupe pour le retrouver et lancer plus facilement une partie. Ensuite le travail consistera à effectuer des tris sur la liste d'un groupe. D'un autre coté, la gestion de son compte et de sa suppression sera travaillé.
 
 ## Review
 
+Après avoir rencontré bon nombre de soucis avec l'implémentation du code dû à des caractères invisible apparaissant lors de la clôture de la communication, le code permettant un contrôle absolu sur les composant à été finalisé. Cependant, quelques petits accros viennent encore perturber la complétion de cet tâche, comme le mouvement anormalement lent de la rotation arrière des moteurs.
 
+La télécommande à été désignée mais des problèmes de communication persiste lors du passage sur le navigateur Chrome.
+
+Beaucoup de tâches web ont été finalisées sur leur branche et attendent une pull request. L'envoi d'une demande d'ami à été finalisée et mergée, et les autres US sont finies et attendent sur leur branche.
+
+Retour des profs : wiki pas à jour, se dépêcher de merge pour faire une démo avec des fonctionnalités.  
 
 # Sprint 5
 ## Planing
 |US code|temps|lien|
-| --- | --- | --- |
-| | | |
+|WEB8|4H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=38752268|
+|Impression 3D|7H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=44118100|
+|Contrôle du robot via télécommande|8H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=44118140|
+|Sélectionner un robot listé afin de pouvoir jouer avec|4H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=39406660|
+|Support des servos|10H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=44118006|
+|WEB11|6H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=45513012|
+|WEB13|2H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=45514065|
+|WEB15|12H+|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=45522806|
+|WEB16|2H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=45524629|
+|WEB12|2H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=45513863|
+|WEB17|4H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=45528503|
+|WEB18|5H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=45807476|
+|WEB19|1H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=46166661|
+|WEB20|2H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=46170382|
 
 ## Presentation
 ## Review
