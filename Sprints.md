@@ -124,11 +124,24 @@ Pas de retour des profs.
 # Sprint 4
 ## Planing
 |US code|temps|lien|
-| --- | --- | --- |
-| | | |
+|Code microcontrôleur du robot|10H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=44118118|
+|insert yeux 3D|1H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=44275412|
+|WEB6|8H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=42025271|
+|Mise en page de la télécommande et intégration avec svelte|7H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=44842587|
+|WEB8|4H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=38752268|
+|Impression des pièces 3D|7H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=44118100|
+|Liste des joueurs par statistiques décroissante|4H|https://github.com/mux99/pocket-bot/issues/42)|
+|Contrôle du robot via télécommande|8H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=44118140|
 
 ## Presentation
+
+La partie électronique étant finie, nous nous penchons sur le code de l'Arduino qui contrôlera tous les composants et sur la finition du design du châssis comme les yeux et les supports pour les servos. La partie robotique prendra en charge le développement de l'interface manette qui contrôlera le robot. Ce sprint marque également le lancement de l'impression 3D pour nos pièces. Chacune d'entre elles prendra un certain temps et pour nous donner une idée, nous avons fait le calcul du travail d'impression pour certaines pièces, et une estimation de 10 heures pour une roue en est ressortie. 
+
+La partie web se penchera sur l'envoi et le traitement d'une demande d'ami et l'ajout d'un utilisateur à un groupe pour le retrouver et lancer plus facilement une partie
+
 ## Review
+
+
 
 # Sprint 5
 ## Planing
