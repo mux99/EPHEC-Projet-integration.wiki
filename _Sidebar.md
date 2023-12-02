@@ -23,7 +23,7 @@
 12. [Déploiement](https://github.com/mux99/pocket-bot/wiki/D%C3%A9ploiement-et-Devops)
 13. [GDPR](https://github.com/mux99/pocket-bot/wiki/GDPR)
 14. [RSE](https://github.com/mux99/pocket-bot/wiki/RSE)
-15. [Manuel d'installation]()
+15. [Manuel d'installation](https://github.com/mux99/pocket-bot/wiki/Manuel-d'installation)
 16. [Us personnelles + vidéos :](https://github.com/mux99/pocket-bot/wiki)
       - [Simon Moers](https://github.com/mux99/pocket-bot/wiki/US_Simon_Moers)
       - [Maxime Dourove](https://github.com/mux99/pocket-bot/wiki/US_Maxime_Dourov)
