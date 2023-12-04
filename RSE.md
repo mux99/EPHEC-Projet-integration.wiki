@@ -5,10 +5,16 @@
 
 Toute institution ayant la charge d'étudiants (école, maison des jeunes et kot à projet) et sensible à leur bonheur.
 
+Grâce à la rencontre des étudiants de marketing, nous avons trouvé une nouvelle cible qui pourrait tout autant profité de notre produit, si ce n'est plus.
+
+Dans de nombreux hôpitaux se trouvent des enfants, malades, en rééducations ou abandonnés, ces derniers ne souhaitent que vivre des petits moments de bonheurs au quotidien.
+
 ## Besoin de la cible
 
 - Lutter contre le mal être étudiant
 - Offrir par des moyens ludiques, des moments d'amusement et de partage
+
+-* Proposer aux enfants à l'esprit tourmenté dû aux soins médicaux, un moyen de s'amuser et chasser leur mauvaises pensées.
 
 ## La carte d'empathie
 ### carte d'empathie des étudiants 
@@ -38,6 +44,17 @@ La crainte de l'impuissance face à une menace croissante, de voir leurs étudia
 
 L'espoir d'un monde meilleur persiste chez elles. Elles luttent à leur niveau, espérant combler les lacunes laissées par le temps et les épreuves. L'aspiration à tisser des liens demeure, pour que, collectivement, ces jeunes trouvent la force de persévérer.
 
+### carte d'empathie enfants dans les hôpitaux
+
+Ces enfants se sentent abandonnées. Toute la journée seule à suivre un traitement avec parfois de la visite quand leurs familles ont le temps.
+Également, ils s'ennuient de n'avoir rien à faire et d'attendre leur guérison.
+
+Ils cherchent des moyens de s'occuper et tuer le temps mais ne trouvent que peu de solutions à ces problèmes.
+
+Ils entendent des adultes tenter de les rassurer mais le temps paraît si long.
+
+Ils ne voient que des murs blancs sans vie et des malades tout autour d'eux.
+
 
 ## Décrire les besoins, motivations et freins de la cible
 
@@ -45,17 +62,25 @@ besoins :
 - faire en sorte que les étudiants se sentent mieux
 - se faire rencontrer des jeunes pour tisser des liens
 
+-* Trouver un moyen de s'amuser dans un environnement propice au déclin mental
+
 motivations : 
 - L'état mental des étudiants va mal
 - Beaucoup d'entre eux abandonnent
 - Le taux de présence diminue de semaine en semaine
 - Faire découvrir l'électronique sous forme de jeu
 
+-* Peu de moyens ludiques pour s'occuper, rêve de s'amuser avec des jouets comme les autres enfants
+
 freins : 
 - une solution parmi d'autre, pourquoi serait elle meilleure qu'une autre
 - le coût
 - devoir faire confiance avec des produits onéreux (Laisser des robots à plus de 300€ pièces à la vue de tous)
 - limité à deux joueurs 
+- n'intéresse que les hommes
+- n'intéresse que les mordus d'informatique, électronique
+
+-* devoir jouer sous la surveillance d'un adulte
 
 ## Décrire la préoccupation environnementale ou sociétale des cibles
 
