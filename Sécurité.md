@@ -14,6 +14,7 @@ pour palier a ces problèmes deux circuit ont été rajouté:
 - un circuit de protection de la batterie [BMS 3s 12v] qui gère tout les aspect de la charge et de la décharge
 - un relay [HK 19F 12v] qui empêche le robot de recevoir du courant si la charge est en cour
 
+# Sécurité de l'application web
 Un document expliquant la mise en place de la sécurité doit être fourni et joint au wiki, reprenant :
 --
 * Analyse de sécurité, quels sont les risques, les contre-mesures, quels éléments à sécuriser, code, serveur, logicielle, DB, autres…
