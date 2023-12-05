@@ -1,4 +1,4 @@
-## Hosting choice
+## Choix de l'hébergement
 
 Pour le projet PocketBot, des services d'hébergement potentiels tels que Google Cloud, AWS ou Azure pourraient être appropriés. Ces plateformes offrent la flexibilité pour une installation manuelle sur des machines virtuelles et présentent des structures tarifaires raisonnables basées sur le trafic de données.
 
