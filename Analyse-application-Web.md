@@ -40,7 +40,7 @@ Dans un dossier qui représente une route, il est possible de créer plusieurs f
 ***
 
 # Choix du SGBD :
-Pour la base de données, vous avons décider de travailler avec le SGBD **PostgreSQL** étant le SGBD le plus performant parmi les gratuits.
+Pour la base de données, nous avons décider de travailler avec le SGBD **PostgreSQL** étant le SGBD le plus performant parmi les gratuits.
 
 [Benchmark PostgreSQL vs MySQL](https://sgbd.developpez.com/actu/87327/Benchmark-PostgreSQL-vs-MySQL-par-Gugelhupf/)
 
