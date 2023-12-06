@@ -1,21 +1,21 @@
-le robot et l’application web, échangent des donnée par le biais d'une connection Bluetooth en mode serial. Il nous faut donc déterminer quel sera notre protocole de communication sou format texte.
+Le robot et l’application web échangent des donnée par le biais d'une connexion Bluetooth en mode serial. Il nous faut donc déterminer quel sera notre protocole de communication sous format texte.
 
-# comunication
-## besoin
-le robot doit pouvoir communiquer:
-- son niveau de charge [int]
-- son nombre de vie [int]
-- si il est retourné ou pas [bool] 
+# Communication
+## Besoin
+Le robot doit pouvoir communiquer:
+- Son niveau de charge [int]
+- Son nombre de vie [int]
+- S'il est retourné [bool] 
 
-l'app doit comuniquer:
-- la vitesse de déplacement [int]
-- la direction de mouvement [int]
-- l'activation des bras [bool]
+L'application doit communiquer:
+- La vitesse de déplacement [int]
+- La direction de mouvement [int]
+- L'activation des bras [bool]
 
-il serait également important de pouvoir envoyer une information seule
+Il serait également important de pouvoir envoyer une information seule.
 
-## solution
-nous allons travailler avec une série de commandes suivie de leurs valeur, les commandes se suivent directement.
+## Solution
+Nous allons travailler avec une série de commandes suivie de leurs valeur, les commandes se suivent directement.
 
 | code | valeurs [int] | description |
 | --- | --- | --- |
@@ -27,17 +27,17 @@ nous allons travailler avec une série de commandes suivie de leurs valeur, les 
 | RGT | -100 -> 100 | vitesse moteur droit |
 | ARM | 0 -> 1 | l'activation ou non des bras |
 
-# calcul de mouvements
-## déplacements
-le déplacement du robot ce fait pas la biais de deux moteurs (un par coté) il faut donc varier la vitesse des deux moteurs pour obtenir l'angle de déplacement souhaité.
+# Calcul de mouvements
+## Déplacements
+Le déplacement du robot se fait par la biais de deux moteurs (un par coté). Il faut donc varier la vitesse des deux moteurs pour obtenir l'angle de déplacement souhaité.
 
-si on part du principe que le joystick nous donne deux valeur: `a: l'angle de direction` et `v: la vitesse du déplacement`. on considère également que l'angle 0° correspond a l'avant et 90° la gauche.
+Si l'on part du principe que le joystick nous donne deux valeurs: `a: l'angle de direction` et `v: la vitesse du déplacement`. On considère également que l'angle 0° correspond à l'avant et 90° la gauche.
 
-nous utiliseront deux équations:
+Nous utiliserons deux équations:
 - `eq1: cos(aπ/90)*v`
 - `eq2: cos((90+a)π/90)*v`
 
-mais ces fonctions ne peuvent pas être utilisée tout le temps, le tableau suivant décrit quelle valeur est a utiliser dans quel cas
+Ces fonctions ne peuvent pas être utilisées tout le temps, le tableau suivant décrit quelle valeur est à utiliser et dans quel cas.
 | / | Left | Right |
 | --- | --- | --- |
 | 0°-90° | eq1 | 100 |
@@ -45,10 +45,10 @@ mais ces fonctions ne peuvent pas être utilisée tout le temps, le tableau suiv
 | 180°-270° | eq2 | -100 |
 | 270°-360° | 100 | eq1 |
 
-## bras
+## Bras
 
-# niveau de charge
+# Niveau de charge
 l'Arduino est relié à un pont diviseur de tension `R1=100Ω R2=220Ω` sur le port `A7`
 
 
-# protection de charge
+# Protection de charge
