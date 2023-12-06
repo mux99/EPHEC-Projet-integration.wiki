@@ -1,6 +1,10 @@
 Le robot et l’application web échangent des donnée par le biais d'une connexion Bluetooth en mode serial. Il nous faut donc déterminer quel sera notre protocole de communication sous format texte.
 
 # Communication
+
+![image](https://github.com/mux99/pocket-bot/assets/71373002/d7cc0aff-745f-4a12-be34-b31f74ba24ca)
+
+
 ## Besoin
 Le robot doit pouvoir communiquer:
 - Son niveau de charge [int]
