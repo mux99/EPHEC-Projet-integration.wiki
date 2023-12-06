@@ -11,7 +11,7 @@ D'un point de vue concret, il est prévu de laisser les étudiants TI de l'Ephec
 
 # Réunions avec le client
 
-La conséquence des limitations budgétaires et de notre absence de réel client fait que ce rôle retombe sur un des membre de notre groupe (Maxime Doubrov). En effet, étant la personne finançant le robot et celui qui le récupérera à la fin du projet, il est ce que nous avons de plus proche d'un utilisateur cible. La direction générale du projet et une grande partie des décision de design ont été prises en accord avec ce membre "patron" de notre groupe.
+La conséquence des limitations budgétaires et de notre absence de réel client fait que ce rôle retombe sur un des membre de notre groupe (Maxime Dourov). En effet, étant la personne finançant le robot et celui qui le récupérera à la fin du projet, il est ce que nous avons de plus proche d'un utilisateur cible. La direction générale du projet et une grande partie des décision de design ont été prises en accord avec ce membre "patron" de notre groupe.
 
 Bien que cette situation apporte certaines difficultés au projet, nous avons malgré tout une certaine facilité en terme d'organisation vis à vis du client et de l'organisation de rendez-vous.
 
