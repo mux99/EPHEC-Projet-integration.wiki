@@ -44,7 +44,7 @@ Le modèle de DB à été correctement défini et permet d'assurer tous nos beso
 |commande pièces|6H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=40687212|
 |sélection pièces|4H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=42033785|
 
-## Presentation
+## Présentation
 
 La modélisation 3D continue et avec elle, l'assemblage des pièces entre elles. 
 
@@ -93,7 +93,7 @@ L'utilisateur à la possibilité de s'enregistrer par un formulaire et ses infor
 |design haut robot|2H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=44838724|
 |design yeux|1H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=44839100|
 
-## Presentation
+## Présentation
 
 Après avoir créer un utilisateur, gérer son interaction avec le site(connexion/déconnexion et cas d'erreurs), consulter ses statistiques et statistiques des autres utilisateurs. 
 
@@ -134,7 +134,7 @@ Pas de retour des profs.
 |Liste des joueurs par statistiques décroissante|4H|https://github.com/mux99/pocket-bot/issues/42)|
 |Contrôle du robot via télécommande|8H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=44118140|
 
-## Presentation
+## Présentation
 
 La partie électronique étant finie, nous nous penchons sur le code de l'Arduino qui contrôlera tous les composants et sur la finition du design du châssis comme les yeux et les supports pour les servos. La partie robotique prendra en charge le développement de l'interface manette qui contrôlera le robot. Ce sprint marque également le lancement de l'impression 3D pour nos pièces. Chacune d'entre elles prendra un certain temps et pour nous donner une idée, nous avons fait le calcul du travail d'impression pour certaines pièces, et une estimation de 10 heures pour une roue en est ressortie. 
 
@@ -171,10 +171,22 @@ Retour des profs : wiki pas à jour, se dépêcher de merge pour faire une démo
 |WEB19|1H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=46166661|
 |WEB20|2H|https://github.com/users/mux99/projects/1/views/1?pane=issue&itemId=46170382|
 
-## Presentation
+## Présentation
 
 Le code pour la télécommande et sa communication via le navigateur Chrome est toujours en cours. L'impression des pièces prend énormément de temps et est également toujours en cours. Le support des servos est toujours en phase de design.
 
 La partie web se concentrera sur design de la page, la responsivité et l'hébergement comme tâches principales. Les US qui seront traités par après sont la définition et modification d'une photo de profil, le renforcement du mot de passe à la connexion et apporter des modifications à la DB pour la sécurité et gestion d'erreurs.
 
 ## Review
+
+L'impression 3D se poursuit et est sur ses dernières pièces. Le châssis est fini à 85 %, les plaques ont été poncées et forées. 
+
+L'électronique a subi quelques changement à cause d'une détérioration du microcontrôleur. Le tout a été ressoudé sur une nouvelle breadboard et placé dans le robot.
+
+La modélisation 3D des dernières pièces a été finalisée et attend son tour pour l'impression.
+
+Le problème de communication a été réglé mais est encore anormalement lent. Cela doit encore être améliorer.
+
+Les pages récapitulatives comme le fichier Excel ou le wiki ont été améliorés (correction orthographe et cohérence de l'information).
+
+Les différentes branches web ont été mergées mais d'autres sont apparues traitant d'autres bugs et US.
