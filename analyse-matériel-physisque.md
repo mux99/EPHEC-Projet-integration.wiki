@@ -1,13 +1,12 @@
-# problématique
-comme expliqué dans la présentation générale du projet, nous devons construire 
- robot. Afin de faciliter les calculs, toutes les estimations de coût seront pour un seul robot. Les économie d'échelles permettrons donc de réduire certains coût lors de la réalisation. À noter que l'estimation pessimiste permet de se prémunir d'imprévus de fabrication.
+# Problématique
+comme expliqué dans la présentation générale du projet, nous allons construire un robot. Afin de faciliter les calculs, toutes les estimations de coût seront pour un seul robot. Les économies d'échelles permettront de réduire certains coûts lors de la réalisation. À noter que l'estimation pessimiste permet de se prémunir d'imprévus de fabrication.
 
-À titre de rappel, le robot à réaliser doit pouvoir être contrôlé en Bluetooth, pouvoir se déplacer et possède un moyen de retourner l'adversaire ainsi que trois vies (émenté) détachable.
+À titre de rappel, le robot à réaliser doit pouvoir être contrôlé en Bluetooth, pouvoir se déplacer et possède un moyen de retourner l'adversaire ainsi que trois vies aimantées et détachables.
 
 Afin de faciliter la vérification des scores chaque robot doit savoir s'il a perdu ou non par le biais de capteurs.
 
 <details>
-<summary>Il est également important de noter que tout le document qui suit base les besoins sur les premiers designs. [cliquez pour voir les plans]</summary>
+<summary>Il est également important de noter que tout le document qui suit se base sur les besoins des premiers designs. [cliquez pour voir les plans]</summary>
 
 ![](https://cdn.discordapp.com/attachments/613049042230050816/1158803386930565170/914325c5-3529-4ff7-9192-772068ff275d.jpg?ex=651d9340&is=651c41c0&hm=3e5b7a575bc49b7a6def1d2efb953f2bb356f4b070bfe9befd0e4b76eb65a969&)
 ![](https://cdn.discordapp.com/attachments/613049042230050816/1158801542451830926/20231003_181758.jpg?ex=651d9189&is=651c4009&hm=f69ea093269c714d198b6c4e1f30ece680bbb53b227632c84ec01df00e338b33&)
@@ -23,13 +22,13 @@ voici la liste des pièces pour lesquels une réflexion individuelle est nécess
 - [x] charge de la batterie
 - [x] capteur magnétique
 - [x] "accéléromètre"
-- [x] courroie pour les chenille
+- [x] courroie pour les chenilles
 - [x] électronique supplémentaire
 
-# évaluation des options
-## le microcontrôleur
-dans les gammes de microcontrôleur, deux marques sont a comparer: Arduino et Raspberry
-étant donné que les besoins calculatoires sont petit pour ce projet, nous allons nous orienter vers les gammes de petites tailles et à bas prix:
+# Évaluation des options
+## Le microcontrôleur
+Dans les gammes de microcontrôleur, deux marques sont a comparer: Arduino et Raspberry.
+Étant donné que les besoins calculatoires sont petits pour ce projet, nous allons nous orienter vers les gammes de petites tailles et à bas prix:
 
 | critère | [Arduino Every](https://store.arduino.cc/collections/boards-modules/products/arduino-nano-every?_pos=1&_fid=bfeb70b6e&_ss=c) | [Arduino Nano](https://store.arduino.cc/collections/boards-modules/products/arduino-nano?_pos=8&_fid=bfeb70b6e&_ss=c) | [Arduino Micro](https://store.arduino.cc/collections/boards-modules/products/arduino-micro?_pos=9&_fid=bfeb70b6e&_ss=c) | [Raspberry PI Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) |
 | --- | --- | --- | --- | --- |
@@ -41,18 +40,18 @@ dans les gammes de microcontrôleur, deux marques sont a comparer: Arduino et Ra
 | Digital IN | 21 | 22 | 20 | 26 |
 | Clock | 20MHz | 16MHz | 16MHz | ~133 MHz |
 
-par facilitée et par non envie de travailler avec micro python, nous pouvons utiliser n’importe lequel des Arduino, nous prendront donc le **micro** pour la versatilité de ses pins.
+Par facilité et par un manque d'envie de travailler avec micro python, nous pouvons utiliser n’importe lequel des Arduino, nous prendrons donc le **micro** pour la versatilité de ses pins.
 
-#### contexte sur les valeurs
+#### Contexte sur les valeurs
 
 <details><summary>Voltage</summary>
-Le voltage en entrée en intéressant si on peut le faire coïncider avec celui de la batterie mais comme il est toujours possible d'utiliser un convertisseur on peut largement l'ignorer pour le moment.
+Le voltage en entrée est intéressant si on peut le faire coïncider avec celui de la batterie mais comme il est toujours possible d'utiliser un convertisseur, on peut largement l'ignorer pour le moment.
 </details>
 <details><summary>PWM</summary>
-PWM ou "pulse width modulation" est un type de signal qui va nous permettre de contrôler les servo, et certains types de moteurs. Par sécurité il nous en faut donc un minimum de 4 (il est possible que l'on n'en utilise que deux). 
+PWM ou "pulse width modulation" est un type de signal qui va nous permettre de contrôler les servos, et certains types de moteurs. Par sécurité, il nous en faut donc un minimum de 4 (il est possible que l'on n'en utilise que deux). 
 </details>
 <details><summary>UART</summary>
-UART est l'un des standard de communication 'Serial'. Il est nécessaire pour connecter le module Bluetooth (1 suffit)
+UART est l'un des standards de communication 'Serial'. Il est nécessaire pour connecter le module Bluetooth (1 suffit).
 </details>
 <details><summary>Analog IN & Digital IN</summary>
 Ces deux types d'entrées seront utilisées pour la lecture des capteurs, il en faut 3 analogiques pour les capteur 'Hall' et plusieurs autres selon l’accéléromètre qui sera choisit.
@@ -62,28 +61,28 @@ La vitesse de l’horloge dicte la vitesse à laquelle le programme tourne et do
 </details>
 
 ## Capteurs
-Lorsque il s'agit de capteurs, le moins cher possédant les caractéristiques requise fera parfaitement l'affaire. Amazon est donc tout indiqué pour trouver toutes sortes de composants.
+Lorsqu'il s'agit des capteurs, le moins cher possédant les caractéristiques requise fera parfaitement l'affaire. Amazon est donc tout indiqué pour trouver toutes sortes de composants.
 
 ### Capteur à effet hall
-étant donné que le but de notre capteur est juste de détecter la présence ou non de magnétisme il n'est pas nécessaire d'une échelle analogique précise. Nous choisiront donc le [A3144](https://www.amazon.com.be/dp/B08HV8W3H3) **5.90€/10**.
+Étant donné que le but de notre capteur est juste de détecter la présence de magnétisme, il n'est pas nécessaire d'avoir une échelle analogique précise. Nous choisirons donc le [A3144](https://www.amazon.com.be/dp/B08HV8W3H3) **5.90€/10**.
 
 Dans le cas ou celui ci ne conviendrait pas, le [SS495A](https://shop.mchobby.be/en/distance-proximity/808-senseur-effet-hall-us5881lua-extra-3232100008083.html) **4.03€** est sa version analogique.
 
 ### Accéléromètre
-Il n'existe pas une très grande variété d'accéléromètre monté pour hobby PCB. nous nous dirigeront donc vers l'[ADXL345](https://www.amazon.com.be/dp/B07F8831KH) a **7.39€**. *nécessite un library tel que Adafruit pour fonctionner sur l’Arduino*
+Il n'existe pas une très grande variété d'accéléromètre monté pour hobby PCB. nous nous dirigerons donc vers l'[ADXL345](https://www.amazon.com.be/dp/B07F8831KH) a **7.39€**. *Nécessite un library tel que Adafruit pour fonctionner sur l’Arduino*
 
 ## Courroie
 Le choix des courroies est complexe car il s’agit d'un élément autant esthétique que fonctionnel. Étant donné l’infinité de configuration possible, Il est important de commencer par le contexte des différentes variables.
 
-![](https://www.pfeiferindustries.com/images/articles/HTD_Timing_Belt_Tooth_Profile.jpg) diagramme vient de [Pfeifer Industries](https://www.pfeiferindustries.com/timing-belt-tooth-profiles-and-pitches) un fabriquant de ce type de produit
+![](https://www.pfeiferindustries.com/images/articles/HTD_Timing_Belt_Tooth_Profile.jpg) diagramme vient de [Pfeifer Industries](https://www.pfeiferindustries.com/timing-belt-tooth-profiles-and-pitches) un fabriquant de ce type de produit.
 
-comme décrit dans l'article (le lien Pfeifer) il existe un grand nombre de profils différents. Cependant, pour nos besoins, le profil n'est pas très important, le seul facteur est la facilitée de le reproduire pour la création des roues (imprimée en 3D)
+Comme décrit dans l'article (le lien Pfeifer), il existe un grand nombre de profils différents. Cependant, pour nos besoins, le profil n'est pas très important, le seul facteur est la facilitée de le reproduire pour la création des roues (imprimées en 3D).
 
-une différence a faire dans l'achat de courroie est qu'il y a deux format: une boucle déjà formée ou un bande ouverte. le prix des boucles est bien plus élevé et ne permettent que certaines combinaisons de diamètre et de dents. nous allons donc commander une bande ouverte que nous fermerons nous même. en ce qui concerne la grande variété de formes de dents nous pouvons prendre n’importe le-quelle car nous désignons nos propres roues. nous choisiront donc [celle ci](https://www.ebay.com/itm/363536142042?var=632760557516) qui offre un prix raisonnable pour les quantités donc nous avons besoin. soit 2m de **HTD-5M** de **30mm** de largeur a **22,68€**
+Une différence à faire dans l'achat de courroie, est qu'il y a deux formats: une boucle déjà formée ou une bande ouverte. le prix des boucles est bien plus élevé et elles ne permettent que certaines combinaisons de diamètre et de dents. Nous allons donc commander une bande ouverte que nous fermerons nous même. En ce qui concerne la grande variété de formes de dents, nous pouvons prendre n’importe lesquelles car nous désignons nos propres roues. nous choisirons donc [celle ci](https://www.ebay.com/itm/363536142042?var=632760557516) qui offre un prix raisonnable pour les quantités dont nous avons besoin. soit 2m de **HTD-5M** de **30mm** de largeur a **22,68€**
 
-## moteurs
+## Moteurs
 
-Le choix du moteur est crucial car il s’agit de la pièce directement responsable de la qualité du guidage. Pour que celle-ci soit le plus fun possible nous voulons que le robot puisse se déplacer et changer de direction rapidement. Pour cela, il nous faut un moteur capable d'endiguer l’inertie du robot. La valeur que l'on recherche est donc un haut torque ou couple. Il est également important que le moteur ne tourne pas trop vite (même ci il n'atteindra jamais la vitesse renseignée une fois monté au robot)
+Le choix du moteur est crucial car il s’agit de la pièce directement responsable de la qualité du guidage. Pour que celle-ci soit la plus fun possible, nous voulons que le robot puisse se déplacer et changer de direction rapidement. Pour cela, il nous faut un moteur capable d'endiguer l’inertie du robot. La valeur que l'on recherche est donc un haut torque ou couple. Il est également important que le moteur ne tourne pas trop vite (même si il n'atteindra jamais la vitesse renseignée une fois monté sur le robot).
 
 | critère | [MOT-GEARM-19:1](https://shop.mchobby.be/en/dc-motor/803-motor-12v-191-axis-6mm-d-37d-metal-gear-3232100008038.html) | [MOT-GEARM-50:1](https://shop.mchobby.be/en/dc-motor/805-motor-12v-501-axis-6mm-d-37d-metal-gear-3232100008052.html) | [MOT-GEARM-1:1-CPR64](https://shop.mchobby.be/en/dc-motor/1635-moteur-12v-11-axe-6mm-d-37d-encodeur-cpr64-3232100016354.html) | [MOT-GEARM-25:1-20D](https://shop.mchobby.be/en/dc-motor/1718-moteur-6v-251-axe-4mm-d-20d-engrenage-metal-3232100017184-pololu.html) |
 | --- | --- | --- | --- | --- |
@@ -94,27 +93,28 @@ Le choix du moteur est crucial car il s’agit de la pièce directement responsa
 | Vitesse | 500 RPM | 200 RPM | 10.000 RPM | ? |
 | Control | [L298N](https://wiki.mchobby.be/index.php?title=Pont-H_L298N) | [L298N](https://wiki.mchobby.be/index.php?title=Pont-H_L298N) | [L298N](https://wiki.mchobby.be/index.php?title=Pont-H_L298N) | DC |
 
-edit: le moteur initialement choisit était le *MOT-GEARM-50:1* mais comme il n'est plus disponible nous nous sommes penché sur amazon pour un choix plus large, affin de trouver un moteur similaire. nous avons trouvé celui-[ci](https://www.amazon.com.be/dp/B0BQZ1W7VZ) pour **25.3€/2** il n'a pas de datasheet mais les info que nous avons trouvé montre que les specs sont très similaire.
+Édit: le moteur initialement choisit était le *MOT-GEARM-50:1* mais comme il n'est plus disponible, nous nous sommes penchés sur Amazon pour un choix plus large, afin de trouver un moteur similaire. Nous avons trouvé celui-[ci](https://www.amazon.com.be/dp/B0BQZ1W7VZ) pour **25.3€/2**. Il n'a pas de datasheet mais les infos que nous avons trouvées montrent que les spécificités sont très similaires.
 
 <details><summary>Voltage</summary>
-Le voltage nous indique le voltage de batterie dont nous auront besoin. Il est préférable de ne pas convertir le courant pour les moteurs car ils sont gourmand, cela créerais des pertes inutiles.
+Le voltage nous indique celui dont la batterie aura besoin. Il est préférable de ne pas convertir le courant pour les moteurs car ils sont gourmands.
+Cela créerait des pertes inutiles.
 </details>
 <details><summary>Torque</summary>
-il s’agit de la force angulaire du moteur, comme le moteur actionne une roue et non pas un bras il n'y a pas de risque que le robot n'avance pas mais une valeur élevée permet de rapidement changer le robot de direction, ce qui augmente la finesse de contrôle.
+Il s’agit de la force angulaire du moteur. Comme le moteur actionne une roue et non pas un bras, il n'y a pas de risque que le robot n'avance pas. Mais une valeur élevée permet de rapidement changer le robot de direction, ce qui augmente la finesse de contrôle.
 </details>
 <details><summary>Ratio</summary>
-Les moteurs on tous une boite de réduction. c'est une série d'engrenage qui réduise la vitesse de rotation pour obtenir plus de force angulaire. 
+Les moteurs ont tous une boite de réduction. C'est une série d'engrenages qui réduisent la vitesse de rotation pour obtenir plus de force angulaire. 
 </details>
 <details><summary>Vitesse</summary>
-La vitesse est exprimée en rpm ou rotation par minute comme dit plus haut, une valeur trop élevée est purement inutile
+La vitesse est exprimée en rpm ou rotation par minute comme dit plus haut, une valeur trop élevée est purement inutile.
 </details>
 <details><summary>Control</summary>
-le système de contrôle indique s'il faut un contrôleur de moteur ou juste un courant DC.
+Le système de contrôle indique s'il faut un contrôleur de moteur ou juste un courant DC.
 </details>
 
 ## servos
 
-Le choix des servo est uniquement celui de la puissance (tempérée par le prix)
+Le choix des servo est uniquement centré sur la puissance (tempéré par le prix)
 
 | critère | [SERVO-TP-SG90](https://shop.mchobby.be/en/servo-motor/64-micro-servo-tower-pro-sg90-sg92r-3232100000643.html) | [ SERVO-TP-SG5010](https://shop.mchobby.be/en/servo-motor/85-standard-servo-sg5010-3232100000858.html) | [SERVO-HD-DSM44](https://shop.mchobby.be/en/servo-motor/506-servo-standard-tower-pro-sg5010-3232100005068.html) | [SERVO-CONT-ROT-SG90](https://shop.mchobby.be/en/servo-motor/1388-continuous-rotation-micro-servo-motor-sg90-sizing-3232100013889.html) | [SERVO-MG90](https://shop.mchobby.be/en/servo-motor/1880-mg90-micro-servo-270-metal-analog-feedback-3232100018808-dfrobot.html) |
 | --- | --- | --- | --- | --- | --- |
@@ -124,27 +124,27 @@ Le choix des servo est uniquement celui de la puissance (tempérée par le prix)
 | Voltage | 4.8-6v | 3.5-8.4v | 4.8-6v | 4.8-6v | 4.8V-6V |
 | Angle max | 0-180° | 0-180° | 0-90° | continuous | 0-270° |
 
-edit: le *SERVO-TP-SG5010* que nous avons initialement choisit n'est pas non plus disponible, mais pour un prix similaire nous avons trouvé le [DS3218MG](https://www.amazon.com.be/dp/B08P3XCM2G) a **29,48€/2** il est plus pluissant (20Kg-cm), fonctionne également sur 5V et est continu en rotation.
+Édit: le *SERVO-TP-SG5010* que nous avons initialement choisi n'est pas non plus disponible, mais pour un prix similaire nous avons trouvé le [DS3218MG](https://www.amazon.com.be/dp/B08P3XCM2G) a **29,48€/2**. Il est plus puissant (20Kg-cm), fonctionne également sur 5V et est continu en rotation.
 
 <details><summary>vitesse angulaire</summary>
-il s’agit de la vitesse de rotation du servo mais comme les servos ne font pas de tours complet (sauf exception) c'est mesurée en seconde / 60°, soit le temps nécessaire pour une rotation de 60°
+il s’agit de la vitesse de rotation du servo mais comme les servos ne font pas de tours complet (sauf exception), c'est mesuré en seconde / 60°, soit le temps nécessaire pour une rotation de 60°.
 </details>
 <details><summary>angle max</summary>
-l'angle max possible pour le servo toujours par ce qu'il ne peut pas faire de tours complet.
+L'angle max possible pour le servo, encore une fois, parce qu'il ne peut pas faire de tours complets.
 </details>
 
 ## Batterie
-Pour des raisons évidente nous n'utiliseront pas de pilles AA standard, il nous faut donc une batterie rechargeable pour cela, le standard dans le domaine de la robotique c'est les batteries LiPo pour "Lithium polymer" le problème de ces batteries est leurs prix, l’alternative est une batterie lithium moins chère mais aussi moins de capacité pour un volume donné.
+Pour des raisons évidentes nous n'utiliserons pas de piles AA standards, il nous faut donc une batterie rechargeable. Pour cela, le standard dans le domaine de la robotique sont les batteries LiPo pour "Lithium polymer". Le problème de ces batteries est leurs prix. L’alternative est une batterie lithium moins chère mais aussi avec moins de capacité pour un volume donné.
 
 ### Modèle
-Le marché des batteries Lipo est celui de la concurrence vers une résistance interne minimale ce qui pousse les prix vers le haut. étant donné nos besoin nous pouvons nous contenter de batterie pas cher tant qu'elle réponde a nos besoins de voltage et de puissance.
+Le marché des batteries Lipo est celui de la concurrence vers une résistance interne minimale, ce qui pousse les prix vers le haut. Étant donné nos besoins, nous pouvons nous contenter de batteries pas chers tant qu'elles répondent à nos besoins de voltage et de puissance.
 
 ![](https://cdn.discordapp.com/attachments/1081507557023170620/1164184359344017428/image.png?ex=65424a2c&is=652fd52c&hm=ab29c26625eb3df2cf0dd385901be14f09483652250c15cbff542c0c74cbe72b&)
 
-Le consensus sur les batteries semble être que pour des application basique ou une utilisation non "pro" la plupart des marques se valent en termes de qualité. nous nous pencheront donc sur la marque Zeee car facile a trouver sur amazon et des prix très abordable par rapport a la concurrence. Affin d’éclaircir nos doutes quand a la fiabilité de la marque, un rapide tour sur [Reddit](https://www.reddit.com/r/rccars/comments/163uw1b/is_the_zeee_battery_any_good_what_are_the/) nous informe que pour nos besoin leurs produits sont un choix parfait. nous utiliseront donc celle-[ci](https://www.amazon.com.be/-/en/gp/product/B0C2CFR5K7) a **43.99€/2**.
+Le consensus sur les batteries semble être que, pour des applications basiques ou une utilisation non "pro", la plupart des marques se valent en termes de qualité. Nous nous pencherons donc sur la marque Zeee car facile a trouver sur Amazon et à des prix très abordable par rapport a la concurrence. Afin d’éclaircir nos doutes quand a la fiabilité de la marque, un rapide tour sur [Reddit](https://www.reddit.com/r/rccars/comments/163uw1b/is_the_zeee_battery_any_good_what_are_the/) nous informe que pour nos besoins, leurs produits sont un choix parfait. Nous utiliserons donc celle-[ci](https://www.amazon.com.be/-/en/gp/product/B0C2CFR5K7) a **43.99€/2**.
 
 ### Charge
-la charge d'une batterie est un élément délicat, il ne suffit pas de mettre 12V au bornes de la batterie pour la charger, elle vient avec un set de 4 cable prévu a set effet. Les batteries Lipo de 12V sont en fait de **11.1V** obtenu en mettant en série trois cellule de 3.7V les 4 cables vienne se connecter entre chaque cellule et au extrémité du pack. la raison est que lorsque l'on charge un batterie composée de plusieurs cellules, il faut les charger au même rythme. nous utilisons donc un circuit prévu a cet effetle [18650](https://www.amazon.com.be/dp/B096421BM1?psc=1&ref=ppx_yo2ov_dt_b_product_details) ferra très bien l'affaire. pour **6.99€**
+La charge d'une batterie est un élément délicat, il ne suffit pas de mettre 12V aux bornes de la batterie pour la charger. Elle vient avec un set de 4 câbles prévu a cet effet. Les batteries Lipo de 12V sont en fait de **11.1V**, obtenus en mettant en série trois cellule de 3.7V. Les 4 câbles viennent se connecter entre chaque cellules et aux extrémités du pack. La raison est, lorsque l'on charge un batterie composée de plusieurs cellules, il faut les charger au même rythme. Nous utilisons donc un circuit prévu a cet effet, le [18650](https://www.amazon.com.be/dp/B096421BM1?psc=1&ref=ppx_yo2ov_dt_b_product_details) ferra très bien l'affaire. pour **6.99€**
 
 ## Composants supplémentaire
 - [pont H](https://www.amazon.com.be/-/en/gp/product/B0BV79NX3B) permet le contrôle de deux moteur en PWM **9.99€/3**
