@@ -6,13 +6,13 @@ Nous avons choisi un Framework full stack nommé [SvelteKit](https://kit.svelte.
 Voici les 2 exemples qu'on utilise le plus dans notre application :
 
 - ### Du backend vers le frontend
-   Il est possible de déclarer, dans le JavaScript côté client, une variable nommé `data` qui sera initialisé au chargement de la page, grâce à une fonction backend qui retournera sa valeur. Il est alors possible, de par exemple, aller chercher les informations de l'utilisateurs dans la base de données et de les contenir dans cette variable `data`.
+   Il est possible de déclarer, dans le JavaScript côté client, une variable nommé `data` qui sera initialisée au chargement de la page, grâce à une fonction backend qui retournera sa valeur. Il est alors possible d'aller chercher les informations de l'utilisateur dans la base de données et de les contenir dans cette variable `data`.
 
 - ### Du frontend vers le backend
-   Une manière simple d'envoyer des données aux serveurs est via les "*Forms actions*". SvelteKit donne des outils très simples d'utilisations pour implémenter l'envoi des données d'un formulaire. En faisant une liste de clés valeurs pour le formulaire, la clé représentant l'action et la valeur l'action a effectué. L'action a effectué est une fonction, ce qui nous permet de renvoyer une valeur de retour qui pourra sera récupérée par le frontend et afficher pour le client.
+   Une manière simple d'envoyer des données aux serveurs est via les "*Forms actions*". SvelteKit donne des outils très simples d'utilisation pour implémenter l'envoi des données d'un formulaire. En faisant une liste de clés valeurs pour le formulaire, la clé représentant l'action et la valeur l'action a effectuée. L'action a effectuée est une fonction, ce qui nous permet de renvoyer une valeur de retour qui sera récupérée par le frontend et affichée pour le client.
 
 ## Un routage simple et lisible
-Le routage avec SvelteKit et très simple, car il est défini par l'architecture de dossiers se trouvant dans le répertoire `src/routes`. Chaque répertoire représentera une route.
+Le routage avec SvelteKit est très simple car il est défini par l'architecture de dossiers se trouvant dans le répertoire `src/routes`. Chaque répertoire représentera une route.
 Si on prend par exemple l'architecture suivante :
 ```
 routes/
@@ -45,7 +45,7 @@ Pour la base de données, nous avons décider de travailler avec le SGBD **Postg
 [Benchmark PostgreSQL vs MySQL](https://sgbd.developpez.com/actu/87327/Benchmark-PostgreSQL-vs-MySQL-par-Gugelhupf/)
 
 # ORM ou pas ?
-Nous avons décidé de ne pas travaillé avec un ORM afin de pouvoir faire facilement des transactions complexes.
+Nous avons décidé de ne pas travailler avec un ORM afin de pouvoir faire facilement des transactions complexes.
 Pour les faire, nous utilisons la libraire [PG](https://www.npmjs.com/package/pg). Cette librairie permet de faire des transactions paramétrées facilement tout en évitant les injections SQL.
 Exemple :
 ```js
