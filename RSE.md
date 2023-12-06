@@ -7,14 +7,16 @@ Toute institution ayant la charge d'étudiants (école, maison des jeunes et kot
 
 Grâce à la rencontre des étudiants de marketing, nous avons trouvé une nouvelle cible qui pourrait tout autant profité de notre produit, si ce n'est plus.
 
-Dans de nombreux hôpitaux se trouvent des enfants, malades, en rééducations ou abandonnés, ces derniers ne souhaitent que vivre des petits moments de bonheurs au quotidien.
+Dans de nombreux hôpitaux se trouvent des enfants, malades, en rééducations ou abandonnés, ces derniers ne souhaitent que vivre des petits moments de bonheurs au quotidien. *
+
+Note : tout ajout supplémentaire par rapport à l'ajout de la nouvelle cible sera marqué par une *
 
 ## Besoin de la cible
 
 - Lutter contre le mal être étudiant
 - Offrir par des moyens ludiques, des moments d'amusement et de partage
 
--* Proposer aux enfants à l'esprit tourmenté dû aux soins médicaux, un moyen de s'amuser et chasser leur mauvaises pensées.
+- Proposer aux enfants à l'esprit tourmenté dû aux soins médicaux, un moyen de s'amuser et chasser leur mauvaises pensées. *
 
 ## La carte d'empathie
 ### carte d'empathie des étudiants 
@@ -44,7 +46,7 @@ La crainte de l'impuissance face à une menace croissante, de voir leurs étudia
 
 L'espoir d'un monde meilleur persiste chez elles. Elles luttent à leur niveau, espérant combler les lacunes laissées par le temps et les épreuves. L'aspiration à tisser des liens demeure, pour que, collectivement, ces jeunes trouvent la force de persévérer.
 
-### carte d'empathie enfants dans les hôpitaux
+### carte d'empathie enfants dans les hôpitaux *
 
 Ces enfants se sentent abandonnées. Toute la journée seule à suivre un traitement avec parfois de la visite quand leurs familles ont le temps.
 Également, ils s'ennuient de n'avoir rien à faire et d'attendre leur guérison.
@@ -55,32 +57,36 @@ Ils entendent des adultes tenter de les rassurer mais le temps paraît si long.
 
 Ils ne voient que des murs blancs sans vie et des malades tout autour d'eux.
 
+Ils espèrent un ami, un jouet ou tout autre activité leur permettant d'enjouer leur quotidien. 
+
 
 ## Décrire les besoins, motivations et freins de la cible
 
-besoins : 
-- faire en sorte que les étudiants se sentent mieux
-- se faire rencontrer des jeunes pour tisser des liens
+Besoins : 
+- Faire en sorte que les étudiants se sentent mieux
+- Se faire rencontrer des jeunes pour tisser des liens
 
--* Trouver un moyen de s'amuser dans un environnement propice au déclin mental
+- Trouver un moyen de s'amuser dans un environnement propice au déclin mental *
 
-motivations : 
+Motivations : 
 - L'état mental des étudiants va mal
 - Beaucoup d'entre eux abandonnent
 - Le taux de présence diminue de semaine en semaine
 - Faire découvrir l'électronique sous forme de jeu
 
--* Peu de moyens ludiques pour s'occuper, rêve de s'amuser avec des jouets comme les autres enfants
+- Peu de moyens ludiques pour s'occuper, rêve de s'amuser avec des jouets comme les autres enfants *
+- Les hôpitaux recherchent des solutions pour lutter contre la solitude des enfants abandonnés ou en cours de traitement *
 
-freins : 
-- une solution parmi d'autre, pourquoi serait elle meilleure qu'une autre
-- le coût
-- devoir faire confiance avec des produits onéreux (Laisser des robots à plus de 300€ pièces à la vue de tous)
-- limité à deux joueurs 
-- n'intéresse que les hommes
-- n'intéresse que les mordus d'informatique, électronique
+Freins : 
+- Une solution parmi d'autre, pourquoi serait elle meilleure qu'une autre
+- Le coût
+- Devoir faire confiance avec des produits onéreux (Laisser des robots à plus de 300€ pièces à la vue de tous)
+- Limité à deux joueurs 
+- N'intéresse que les hommes
+- N'intéresse que les mordus d'informatique, électronique
 
--* devoir jouer sous la surveillance d'un adulte
+- Devoir jouer sous la surveillance d'un adulte *
+- Ne possède pas les connaissances ou moyens de réparer et/ou comprendre la logique derrière le robot (difficulté à réparer par soi-même et se procurer les pièces de rechange) *
 
 ## Décrire la préoccupation environnementale ou sociétale des cibles
 
@@ -105,6 +111,16 @@ Comme vous pouvez le constater avec ces quelques extraits d'articles, le mal êt
 
 De plus, malgré les nombreuses sonnettes d'alarme tirées pour endiguer cela, peu de personnes témoignent de l'importance ou minimisent les effets sur les étudiants. Résultat, peu de budget alloué et de nombreuses personne en vienne à critiquer les jeunes pour le peu de force et de motivation qu'ils témoignent. 
 
+***
+
+"Le saviez vous ? En France, chaque année, environ 1 million d’enfants sont hospitalisés pendant au moins 4 jours. Parfois bien plus longtemps… Et ils sont seuls pendant 75% de leur séjour !" *
+
+https://www.carnet-adresses-parents.fr/lutter-contre-solitude-enfants-hospitalises-prima/ *
+
+Dans le cadre d’un traitement contre le cancer par exemple, l’isolement du jeune patient peut durer plusieurs mois, le temps de l’hospitalisation. Une période où il est en partie coupé de son monde : famille, amis, école. *
+
+https://www.leprogres.fr/magazine-sante/2019/11/27/enfants-hospitalises-un-robot-contre-la-solitude *
+
 ## Décrire, si vous pensez que c'est utile, le processus d'achat + les intervenants dans le processus (Consummer Journey)
 
 Pas sur que ce point sois utile pour nous. On n'utilise pas de moyens de promotion ou d'intervenant extérieur qui viendrait inciter notre cible sur son voyage quotidien à consommer notre produit. Surtout qu'on ne cherche pas à engendrer un profit mais à répondre à un besoin. C'est nous qui allons chercher notre cible et pas l'inverse
@@ -123,6 +139,7 @@ Une liste des composants électroniques sera fourni ainsi qu'un schéma explicat
 
 Cette volonté d'agir ainsi s'inscrit dans l'idée de laisser les cibles agir par elles même et être dépendante sans devoir passer par un nous pour se procurer une pièce ou réparer leur robot.
 
+
 ## Expliquez en quoi votre projet répond à au moins un des ODD
 
 Nous visons de répondre à l'objectif de bien durable lié à la santé et le bien être.
@@ -132,6 +149,14 @@ Notre projet s'inscrit pleinement dans l'Objectif de Développement Durable (ODD
 En fournissant des expériences ludiques et réconfortantes, nous cherchons à renforcer le bien-être mental de ces étudiants, contribuant ainsi directement à l'amélioration de leur santé émotionnelle. En nous alignant sur cet ODD, nous aspirons à créer un impact positif et durable dans la vie des jeunes générations.
 
 Notre objectif est de répondre à leurs besoins de s'entourer et de partager des moments réconfortants et ludiques sans exiger quoi que ce soit en retour.
+
+***
+
+L'ajout de notre nouvelle cible ne nous fait pas rentrer dans une nouvelle ODD mais renforce celle que nous traitions déjà. *
+
+Veiller à la santé et au bien-être des enfants dans un milieu que l'on sait ne pas être le plus reposant pour eux, est une nouvelle mission que l'on se fixe. *
+
+Nous essayons toujours d'y répondre par un moyen ludique qui vise à permettre aux enfants de s'amuser pendant leurs heures sombres. *
 
 ## Expliquez comment votre projet s'inscrit dans l'économie circulaire et est cohérent par rapport à au moins trois des boucles de l’économie circulaire 
 
