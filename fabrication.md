@@ -149,10 +149,20 @@ Puissance de transmission RF jusqu'à + 4 dBm
 Fonctionnement faible consommation 1,8 V, E/S 3,3 à 5 V
 </details>
 
-# fabrication
-## calage
+# Fabrication
 
-## acrylique
+## Circuit électronique
 
-# programme
+![rn_image_picker_lib_temp_85d7341c-e748-450d-b1c1-b10c09b8d98c](https://github.com/mux99/pocket-bot/assets/71373002/d0f6bf9e-3213-4843-9e20-05d0e85e06bc)
+
+
+## Calage
+
+![sche](https://github.com/mux99/pocket-bot/assets/71373002/6c01f89e-e513-4f7f-a774-a4946ba23616)
+
+## Acrylique
+
+![rn_image_picker_lib_temp_01289397-202e-434c-8dfc-02db57729069](https://github.com/mux99/pocket-bot/assets/71373002/170cb516-ce38-4aaf-b055-8fe335357225)
+
+# Programme
 https://github.com/mux99/pocket-bot/tree/robot-code
