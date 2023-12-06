@@ -13,7 +13,7 @@ Afin de faciliter la vérification des scores chaque robot doit savoir s'il a pe
 ![](https://cdn.discordapp.com/attachments/613049042230050816/1158801542812553226/20231003_181812.jpg?ex=651d9189&is=651c4009&hm=60e3f278706f31d3b00565dcdfc65535c3c9344c4ce0c0b4c8eb19636b366190&)
 </details>
 
-# besoins
+# Besoins
 voici la liste des pièces pour lesquels une réflexion individuelle est nécessaire:
 - [x] moteur pour les déplacements
 - [x] servo pour les bras
@@ -112,7 +112,7 @@ La vitesse est exprimée en rpm ou rotation par minute comme dit plus haut, une 
 Le système de contrôle indique s'il faut un contrôleur de moteur ou juste un courant DC.
 </details>
 
-## servos
+## Servos
 
 Le choix des servo est uniquement centré sur la puissance (tempéré par le prix)
 
