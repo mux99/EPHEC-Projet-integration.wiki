@@ -51,23 +51,25 @@ Le design du système bras-support à commencé par les bras, et la première é
 
 L'estimation de départ du poids du robot tournait autour des 2kg. Par conséquent la décision a été prise que chaque bras devrait être capable de soulever au minimum 1kg. La force des servos étant de 19 Kg.cm, pour soulever une masse de 1kg, la taille de bras maximum est de 19cm.
 
-![Image longeur bras]()
+![image](https://github.com/mux99/pocket-bot/assets/143200635/404a22d8-c52a-426f-83e6-eba5126dfeb5)
 
 Ensuit un processus de design itératif à permis d'arriver à une forme de bras permettant de répondre à tous les besoins de forme (taille, forme, angle, insert du bras moteur, hauteur au sol)
 
-![Image processus itératif]()
+![rect1171](https://github.com/mux99/pocket-bot/assets/143200635/ccc38e32-ebd2-4ea1-a820-30a4ba4f44a9)
 
 La "dernière" étape du design de la forme des bras est lié à l'assemblage et à l'impression 3D, des jeux doivent être introduits pour que tout s'emboite correctement, ainsi que des inserts pour les têtes des tiges M3 et des boulons. Si des pièces doivent être imprimés dans des orientations différentes, il faut aussi designer la manière dont ces pièces vont être assemblées après l'impression.
 
-![Image bien]()
+![image](https://github.com/mux99/pocket-bot/assets/143200635/eb913833-ef14-4041-be9d-ff411a535e24)
 
 Une fois qu'un design respecte les différents critères de forme le processus d'optimisation peut commencer, celui-ci utilise les fonctionnalitées de simulation de fusion 360 et se passent en 4 étapes : 
 - Simulation de stresse static (permettant de confirmer que la pièce peut supporter la charge attendue)
+![lolnew](https://github.com/mux99/pocket-bot/assets/143200635/8f1655d3-4f62-4d6c-9b15-06e81961f545)
 - Optimisation de forme (permettant de savoir quels partie de la pièce ne participent pas à la rendre plus solide)
+![image](https://github.com/mux99/pocket-bot/assets/143200635/53266b42-d81f-409a-9a6b-2cdfe2f5702e)
 - Correction de la forme (retirer les partie inutiles de la pièce)
+![image](https://github.com/mux99/pocket-bot/assets/143200635/66681ecd-c459-4d3e-9a1e-c4d4e956cfed)
 - Deuxième simulation de stresse static (permet de vérifier que la pièce modifiée résiste toujours à la charge attendue)
-
-![Image optimisation bras]()
+![rect1275](https://github.com/mux99/pocket-bot/assets/143200635/560590c5-4738-4602-95b5-9f06b71602ca)
 
 La phase d'optimisation a été réalisée à plusieurs reprises aussi bien sur les bras que pour les supports.
 
