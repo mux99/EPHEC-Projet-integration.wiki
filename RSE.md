@@ -168,12 +168,16 @@ Plutôt que d'être destinée à la poubelle, une partie défaillante du robot p
 
 Il est prévu d'améliorer et d'alléger le CSS de la page avec des outils disponibles en lignes tels que Toptal. Ces modifications permettront d'avoir une page moins lourde et moins demandeuse en ressources.
 
+Le serveur d'hébergement est Google Chrome, ce dernier est considéré vert de par la qualité et les mesures prises pour leurs serveurs. De plus, Google possède de nombreux serveurs ici en Belgique, permettant de limiter le transit des données.
+
+
+
 utilisation de certaines technologies meilleurs que d'autres ?
 
 
 ## Intégrer la logique de l'accessibilité numérique dans votre projet : 7 critères minimum
 
-couleur de la page (contraste optimal)
+Code couleur choisi pour ne pas défavoriser les daltoniens
 
 Le code et le schéma électronique sont partagés sur une page Github permettant à quiconque de les parcourir et comprendre la logique derrière.
 
@@ -182,3 +186,7 @@ Tout appareil pouvant disposer de google chrome peut jouer au robot
 Design de télécommande facile à prendre en main (suffit d'un pouce) et compréhensible pour tous
 
 Un guide sera disponible pour les utilisateurs, les aidant à comprendre comment se connecter et jouer
+
+Possibilité de naviguer par tabulation dans l'application
+
+Capacité de mouvoir le robot par clavier et non pas par le joystick pour s'adapter à certains handicaps
