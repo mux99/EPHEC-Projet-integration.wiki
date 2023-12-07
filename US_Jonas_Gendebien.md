@@ -78,3 +78,5 @@ Le système de support a demandé beaucoup plus de réflexion que celui des bras
 Le processus de design itératif a été encore une fois extrêmement pratique pour arriver à une solution solide, ingénieuse et simple en même temps. Les pièces étant plus petite que les bras, il était important qu'elle ne nécésite pas d'assemblage, par conséquent leur modélisation a été beaucoup plus complexe que celle des bras.
 
 La phase d'optimisation n'a pas été aussi utile que pour les bras, mais a malgré tout permise de confirmer la solidité des pièces.
+
+## Lien vidéo
