@@ -25,7 +25,7 @@ Quelque soit le système de fabrication des pièces, un modèle 3D est primordia
 - doivent avoir une forme leur permettant d'avoir suffisament d'ampleur sans pour autant dépasser des fentes prévues au déplacement des bras
 - les mains doivent être parallèles et au niveau du sol lorsque les servos sont à leur valeur minimum
 
-####Optimisation
+#### Optimisation
 - doivent être imprimable en 3D
 - doivent pouvoir être assemblé de manière simple et sûre
 - doivent être suffisament résistant pour supporter le travail attendu
