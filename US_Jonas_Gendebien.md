@@ -76,8 +76,10 @@ La phase d'optimisation a été réalisée à plusieurs reprises aussi bien sur 
 Une fois le design des bras définit, optimisé et analysé, le design des support à pu commencer. (Il est important de noter que le design des bras a continué d'évoluer en même temps que le design des supports du au processus itératif)
 
 Le système de support a demandé beaucoup plus de réflexion que celui des bras car il est soumis à beaucoup plus de restrictions physiques. Il ne doit pas être un obstacle au parcours des bras, il doit aussi servir de pièce de jointure entre les différentes plaques d'acrylique, permettre de maintenir les bras à la bonne hauteur et permettre au servos d'être solidement fixés.
+![rect1301](https://github.com/mux99/pocket-bot/assets/143200635/8e04c614-6a08-40df-9e84-d381474dfef2)
 
 Le processus de design itératif a été encore une fois extrêmement pratique pour arriver à une solution solide, ingénieuse et simple en même temps. Les pièces étant plus petite que les bras, il était important qu'elle ne nécésite pas d'assemblage, par conséquent leur modélisation a été beaucoup plus complexe que celle des bras.
+![rect1327](https://github.com/mux99/pocket-bot/assets/143200635/e9339511-34bf-42fa-b952-61fa99fa7622)
 
 La phase d'optimisation n'a pas été aussi utile que pour les bras, mais a malgré tout permise de confirmer la solidité des pièces.
 
