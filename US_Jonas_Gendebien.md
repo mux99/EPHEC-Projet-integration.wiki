@@ -1,6 +1,10 @@
 Lien Backlog : 
 [bras](https://www.youtube.com/watch?v=qIh3NEUt3yc)
 [supports](https://github.com/users/mux99/projects/1?pane=issue&itemId=44118006)
+
+Lien vidéo : 
+[Présentation US](https://youtu.be/vuHbR7MtqsM)
+
 # Tâche technique
 
 La tâche technique consiste en la modélisation et l'analyse physique du système de bras et de fixation des servos dans le logiciel fusion 360.
@@ -85,3 +89,4 @@ La phase d'optimisation n'a pas été aussi utile que pour les bras, mais a malg
 
 ![rect1444](https://github.com/mux99/pocket-bot/assets/143200635/fde4f396-101f-41b2-b87e-913507adc88c)
 ![rect1470](https://github.com/mux99/pocket-bot/assets/143200635/c87d5f74-c1e4-4182-a213-766a7c519875)
+
