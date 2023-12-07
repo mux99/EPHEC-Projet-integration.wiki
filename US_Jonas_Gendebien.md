@@ -18,10 +18,10 @@ Quelque soit le système de fabrication des pièces, un modèle 3D est primordia
 
 ### Les bras
 #### Design
-[] : doivent avoir une taille leur permettant de soulever un poinds d'1kg chacun  
-[] : doivent être capable de passer en dessous d'un robot adverse  
-[] : doivent être capable de monter suffisament haut pour déloger les vie du robot adverse  
-[] : doivent pouvoir se fixer au bras moteur des servos  
+- doivent avoir une taille leur permettant de soulever un poinds d'1kg chacun  
+- doivent être capable de passer en dessous d'un robot adverse  
+- doivent être capable de monter suffisament haut pour déloger les vie du robot adverse  
+- doivent pouvoir se fixer au bras moteur des servos  
 
 
 ## Analyse
