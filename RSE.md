@@ -166,11 +166,11 @@ Plutôt que d'être destinée à la poubelle, une partie défaillante du robot p
 
 ## Intégrer la logique du Green-IT dans votre projet : Audit de votre site internet/application & décrire 3 actions minimum pour réduire l’impact au niveau du Green-IT.
 
-Il est prévu d'améliorer et d'alléger le CSS de la page avec des outils disponibles en lignes tels que Toptal. Ces modifications permettront d'avoir une page moins lourde et moins demandeuse en ressources.
+Utilisation de Gravatar pour stocker les photos des utilisateurs, permettant d'utiliser des liens pour notre application net la rendre moins lourde et énergivore à charger.
 
 Le serveur d'hébergement est Google Chrome, ce dernier est considéré vert de par la qualité et les mesures prises pour leurs serveurs. De plus, Google possède de nombreux serveurs ici en Belgique, permettant de limiter le transit des données.
 
-
+Site minimaliste sans photo pour alléger le site et ne pas demander trop de ressources au chargement des pages.
 
 utilisation de certaines technologies meilleurs que d'autres ?
 
