@@ -29,4 +29,5 @@
       - [Maxime Dourove](https://github.com/mux99/pocket-bot/wiki/US_Maxime_Dourov)
       - [Julien Meire](https://github.com/mux99/pocket-bot/wiki/US_Julien_Meire)
       - [Simon Maes](https://github.com/mux99/pocket-bot/wiki/US-Simon-Maes)
+      - [Jonas Gendebien](https://github.com/mux99/pocket-bot/wiki/US_Jonas_Gendebien)
 17. [Vidéos et screenshots du projet](https://github.com/mux99/pocket-bot/wiki/Vid%C3%A9o-et-screenshots-du-projet)
