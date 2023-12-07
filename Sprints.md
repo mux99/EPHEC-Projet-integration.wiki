@@ -185,6 +185,8 @@ L'électronique a subi quelques changement à cause d'une détérioration du mic
 
 La modélisation 3D des dernières pièces a été finalisée et attend son tour pour l'impression.
 
+Les bras ont été modélisés et imprimés, les supports des servos doivent encore être quelque peu modifiés mais sont finis à 90%
+
 Le problème de communication a été réglé mais est encore anormalement lent. Cela doit encore être améliorer.
 
 Les pages récapitulatives comme le fichier Excel ou le wiki ont été améliorés (correction orthographe et cohérence de l'information).
