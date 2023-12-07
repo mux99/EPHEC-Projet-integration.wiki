@@ -83,4 +83,5 @@ Le processus de design itératif a été encore une fois extrêmement pratique p
 
 La phase d'optimisation n'a pas été aussi utile que pour les bras, mais a malgré tout permise de confirmer la solidité des pièces.
 
-## Lien vidéo
+![rect1444](https://github.com/mux99/pocket-bot/assets/143200635/fde4f396-101f-41b2-b87e-913507adc88c)
+![rect1470](https://github.com/mux99/pocket-bot/assets/143200635/c87d5f74-c1e4-4182-a213-766a7c519875)
