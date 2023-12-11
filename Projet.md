@@ -48,9 +48,6 @@ Les deux joueurs combattent en mettant en avant une stratégie ou un plan de com
 
 Lorsque un joueur gagne la partie, le robot le détecte et met à jour les statistiques du gagnant.
 
-# Valeur ajoutée
-
-# Contraintes (techniques, finances, utilisateurs,...)
 ## Contraintes Techniques :
 ### Compatibilité Matérielle
 - Les robots PocketBot et les téléphones utilisés pour la connexion Bluetooth sont compatibles.
