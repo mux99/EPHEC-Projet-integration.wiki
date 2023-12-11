@@ -2,25 +2,19 @@
 
 Pour le projet PocketBot, des services d'hébergement potentiels tels que Google Cloud, AWS ou Azure pourraient être appropriés. Ces plateformes offrent la flexibilité pour une installation manuelle sur des machines virtuelles et présentent des structures tarifaires raisonnables basées sur le trafic de données.
 
-Cependant, en tenant compte du statut enthousiaste du client, notre approche initiale penche vers une voie plus simplifiée. Plutôt que d'opter pour les services cloud conventionnels, la stratégie de déploiement repose sur l'utilisation d'un Raspberry Pi. Bien que ce choix puisse limiter la scalabilité, il se révèle rentable et adaptable pour peaufiner l'application dans des scénarios du monde réel.
+Cependant, en tenant compte du statut du client, notre approche initiale penche vers une voie plus simplifiée. Plutôt que d'opter pour les services cloud conventionnels, la stratégie de déploiement repose sur l'utilisation de Docker car le client ne souhaite pas héberger cela en ligne très longtemps. Bien que ce choix puisse limiter la scalabilité, il se révèle rentable et adaptable pour peaufiner l'application dans des scénarios du monde réel.
 
 En regardant vers l'avenir, les trois principaux fournisseurs de services cloud - Google Cloud, AWS et Azure - restent des candidats solides pour un déploiement ultérieur. Ces services fournissent des fonctionnalités de sécurité essentielles et des fonctionnalités de sauvegarde, même si obtenir des informations précises sur les tarifs peut représenter un défi.
 
 ### prérequis
-- Système d'Exploitation :
-Utilisez un système d'exploitation compatible avec Raspberry Pi, de préférence Raspberry Pi OS (anciennement Raspbian). Assurez-vous que votre Raspberry Pi exécute la dernière version du système d'exploitation pour bénéficier des mises à jour de sécurité et des améliorations de compatibilité.
+Compte Digital Ocean :
+Assurez-vous d'avoir un compte Digital Ocean. Si ce n'est pas le cas, vous devrez en créer un.
 
-- Serveur Web (Apache2) :
-Installez Apache2, un serveur web largement utilisé, pour héberger l'application PocketBot. Vérifiez la dernière version d'Apache2 compatible avec votre Raspberry Pi OS. Assurez-vous de la compatibilité entre la version d'Apache2 installée et l'application PocketBot.
+Installation de Docker :
+Avant de commencer, assurez-vous d'avoir Docker installé sur votre machine locale. Vous pouvez le faire en suivant les instructions sur le site officiel de Docker.
 
-- Gestion des Certificats SSL (Certbot) :
-Utilisez Certbot, un outil de gestion des certificats SSL, pour sécuriser la communication entre les utilisateurs et l'application PocketBot. Installez Certbot et assurez-vous de sa compatibilité avec la version d'Apache2 installée. Vérifiez que Certbot peut obtenir et renouveler les certificats SSL pour le domaine de PocketBot de manière transparente.
-
-- Système de Gestion de Base de Données (MariaDB) :
-Choisissez MariaDB comme système de gestion de base de données pour PocketBot. Installez la version de MariaDB compatible avec votre Raspberry Pi OS. Vérifiez la compatibilité entre la version de MariaDB installée et l'application PocketBot.
-
-- Application PocketBot :
-Téléchargez ou clonez l'application PocketBot depuis le dépôt officiel. Assurez-vous que votre Raspberry Pi répond aux exigences en termes de langage ou de framework spécifiées par l'application. Confirmez que les spécifications matérielles et logicielles de votre Raspberry Pi correspondent aux prérequis de l'application PocketBot.
+Fichiers Docker Compose :
+Préparez les fichiers Docker Compose nécessaires pour décrire vos services, notamment le conteneur de votre application web et le conteneur de la base de données.
 
 ### Installation
 
