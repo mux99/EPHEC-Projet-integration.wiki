@@ -12,7 +12,7 @@ Le test ajouté a pour objectif de vérifier la conformité des propriétés CSS
 Ils permettent une détection des erreurs de style, ce qui assure une interface correcte. Ces tests ciblés facilitent également à identifier rapidement les impacts potentiels sur le style lors de modifications ultérieures. Les tests permettent de s'assurer que les élements css sont présent sur la page même si ils peuvent être vérifié depuis la page web (suretée).
 
 **code coverage**:
-Tout les éléments css global ont été testé et sont passés
+Tout les éléments css global ont été testé et sont passés (100%)
 
 ## Tests d'intégration
 
