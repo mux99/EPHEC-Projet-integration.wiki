@@ -192,3 +192,7 @@ Le problème de communication a été réglé mais est encore anormalement lent.
 Les pages récapitulatives comme le fichier Excel ou le wiki ont été améliorés (correction orthographe et cohérence de l'information).
 
 Les différentes branches web ont été mergées mais d'autres sont apparues traitant d'autres bugs et US.
+
+Il reste deux semaines pour finaliser le projet. Les efforts seront concentrés sur la finition du montage du robot, compléter tous les points manquants du wiki, préparer les évaluations relatives aux cours de Déontologie et Gestion de projet, terminer les dernières fonctionnalités web à implémenter et merger les dernières branches.
+
+Une fois toutes les étapes listées ci-dessus validées, nous pourrons préparer la vidéo récapitulative du projet et la présentation finale.
