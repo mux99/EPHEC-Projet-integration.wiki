@@ -26,7 +26,7 @@ Assurez-vous que les ports exposés et les variables d'environnement sont config
 
 Voici le fichier ```docker-compose.yml``` que nous avons configuré:
 
-```
+```yml
 version: "3"
 services:
   postgres:
@@ -35,8 +35,6 @@ services:
       dockerfile: Dockerfile
     restart: always
     container_name: postgres
-    ports:
-      - "5432:5432"
 
   svelte-kit:
     build:
@@ -59,12 +57,14 @@ volumes:
 Ici on spécifie comment construire l'image du conteneur PostgreSQL et définissons les variables d'environnement pour le mot de passe, l'utilisateur, et la base de données.
 Copie le fichier scripts/schema.sql pour initialiser la base de données.
 
-```
+```Dockerfile
 FROM postgres:latest
 
 ENV POSTGRES_PASSWORD=2jP0iPXZcAsRRP2IP8zfTYW1U
 ENV POSTGRES_USER=pocketuser
 ENV POSTGRES_DB=pocketbot
+
+EXPOSE 5432
 
 COPY scripts/schema.sql /docker-entrypoint-initdb.d/
 
@@ -72,7 +72,7 @@ COPY scripts/schema.sql /docker-entrypoint-initdb.d/
 
 **/services/database/scripts/schema.sql** :
 Ce fichier contient les scripts SQL pour créer la structure de la base de données:
-```
+```sql
 /*
 you can execute this script with this commmand: 
 psql -U <username> -d <database> -f <file>
@@ -152,7 +152,7 @@ CREATE TABLE IF NOT EXISTS part_proposal (
 
 **/services/database/scripts/seed.sql**:
 insert de valeurs définies dans la base de donnée:
-```
+```sql
 /*
 you can execute this script with this commmand: 
 psql -U <username> -d <database> -f <file>
@@ -210,7 +210,7 @@ VALUES
 **/services/database/scripts/initialization.sh**:
 Permet simplement l'initialisation de la base de donnée depuis un script bien réalisé qui va chercher le fichier ```schemas.sql``` contenant le schéma de la DB:
 
-```
+```bash
 #!/bin/bash
 set e
 
@@ -226,7 +226,7 @@ psql -U "$POSTGRES_USER" -d "$POSTGRES_DB" -f scripts/schemas.sql
 **/services/web/Dockerfile** :
 Spécifie comment construire l'image du conteneur pour votre application Svelte Kit et on définit aussi les variables d'environnement pour la connexion à la base de données et l'URL de l'API.
 
-```
+```Dockerfile
 FROM node:18-alpine
 
 ENV POSTGRES_HOST=postgres
