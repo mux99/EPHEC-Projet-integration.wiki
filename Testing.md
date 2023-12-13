@@ -47,5 +47,26 @@ Tout les éléments css global ont été testé et sont passés (100%)
 
 
 ## Tests physiques
+Pour les tests physiques nous avons décidés de faire des tests de résistances physiques.
+
+Lien vers l'expliquation des tests: [epliquation des tests](https://github.com/mux99/pocket-bot/wiki/US_Jonas_Gendebien)
+
+Objectif: vérifier que les pièces du robot peuvent supporter le stress du poids qui leur est infligé, en particulier pour les bras et les servomoteurs, avec une charge maximale de 1 kg.
+
+<details>
+<summary>Bras</summary>
+
+Pour évaluer la solidité des bras qui ont été fait pour supporter 1 kg, des simulations dans Fusion 360 ont été réalisées. L'application d'une force de 4 kg a été testée, un nombre de chance de rupture sur une échelle de 0 (cassé) à 8 (très robuste) a été mis en avant par fusion. Les résultats ont confirmé une vraiment bonne résistance, évaluée à un niveau très élevé (8), ce qui du coup assure une fiabilité pour l'impression.
+
+Dans fusion 360, les matériaux utilisés ont été définis, et les zones réactives aux forces ont été identifiées. Ces détails ont permis d'assurer une résistance optimale dans les zones clés. Les supports des servomoteurs, prévus pour une charge de 4 kg ont subi des analyses de résistance réussies.
+
+</details>
+
+<details>
+<summary>support de cervo</summary>
+
+Les mêmes tests ont été réussi aussi pour les servo.
+
+</details>
 
 
