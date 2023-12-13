@@ -1,5 +1,6 @@
 ### Collecte de Données
 Nous collectons des informations limitées quand on créer un utilisateur, notamment le nom d'utilisateur et le mot de passe. Cela contribue à respecter le principe de minimisation des données du GDPR en ne collectant que les informations nécessaires au fonctionnement de l'application.
+De plus l'utilisateur peut logiquement changer de mot de passe depuis l'interface web.
 
 ### Droits des Utilisateurs
 Le projet intègre un mécanisme de suppression de compte utilisateur, cependant, cette suppression est implémentée sous la forme d'un "soft delete". Ce choix est justifié par la nécessité de conserver l'historique des parties pour les autres utilisateurs, tout en respectant le droit à l'oubli pour le propriétaire du compte (les utilisateurs peuvent tout de même demander la suppression de leurs données personnelles).
