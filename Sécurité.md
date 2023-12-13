@@ -29,4 +29,13 @@ Lorsqu'un utilisateur n'a plus envie de se trouver répertorié dans le site, il
 ## API non-traditionnelle :
 Il a été répété plusieurs fois que SvelteKit (*notre framework full stack*) nous permet de faire des échanges Backend/Frontend sans devoir implémenté une API (*voir [Backend⭢Frontend](https://github.com/mux99/pocket-bot/wiki/Analyse-application-Web#du-backend-vers-le-frontend) et [Frontend⭢Backend](https://github.com/mux99/pocket-bot/wiki/Analyse-application-Web#du-frontend-vers-le-backend)*). 
 
-En réalité, il y a bien une API qui est implémentée, mais par le framework et à la manière d'une boîte noire (*on a pas de contrôle sur sa route, par exemple*). Cette méthode non-traditionnelle permet de se protéger des personnes voulant s'attaquer à l'API, mais ne s'y connaissant pas assez sur Sveltekit.
+En réalité, il y a bien une API qui est implémentée (*sinon la communication Frontend/Backend ne serait pas possible*), mais par le framework et à la manière d'une boîte noire (*on a pas de contrôle sur sa route, par exemple*). Cette méthode non-traditionnelle permet de se protéger des personnes voulant s'attaquer à l'API, mais ne s'y connaissant pas assez sur Sveltekit.
+
+## Injection SQL
+Pour faire nos transactions à la base de données, nous n'utilisons pas d'ORM, mais la libraire [pg](https://www.npmjs.com/package/pg) qui permet de faire directement des requêtes SQL. Le fait de faire des transactions en SQL directement (*au lieu de passer par un ORM*) pourrait représenter une faille de sécurité (*injection SQL*). Cependant, pg a une protection contre les injections SQL qui s'appelle les [requêtes paramètrées](https://node-postgres.com/features/queries#parameterized-query). 
+
+En passant les entrées de l'utilisateurs par ces requêtes paramétrées (*au lieu de faire une requête en concaténant*), pg va vérifier si une injection SQL n'est pas tentée.
+
+# Schéma de flux : 
+
+![flux](https://github.com/mux99/pocket-bot/assets/67206102/011cfc6e-8935-4323-a35a-547f862f4940)
