@@ -1,5 +1,14 @@
 ## Tests unitaires
-Jasmin
+Pour les tests unitaires, nous utilisons la librairie [Vitest](https://vitest.dev/), car très simple d'utilisons et permet de faire des test unitaires très rapidement.
+
+Liste des tests :
+<details>
+<summary>Fichier account.js</summary>
+
+**Commit** : [test(account): add account's unit tests](https://github.com/mux99/pocket-bot/commit/464399f7c510de89519bcdf35d28976584ace4ad)
+
+**Objectif** : Tester toutes les fonctions avec tous les cas possibles du fichier [`account.js`](https://github.com/mux99/pocket-bot/blob/main/services/web/svelte-kit/src/lib/server/account.js)
+</details>
 
 ## Tests d'intégration
 Nous avons décidé de ne pas implémenter de tests d'intégrations, car le framework que nous utilisons (*SvelteKit*) implémente une API de manière automatique via 2 méthodes de communications : 
