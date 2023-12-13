@@ -1,7 +1,7 @@
 ## Tests unitaires
 
 ## Tests d'intégration
-Nous avons décidé de moins nous concentrer sur les tests d'intégrations, car le framework que nous utilisons (*SvelteKit*) implémente une API de manière automatique via 2 méthodes de communications : 
+Nous avons décidé de ne pas implémenter de tests d'intégrations, car le framework que nous utilisons (*SvelteKit*) implémente une API de manière automatique via 2 méthodes de communications : 
 - [Du Backend vers le Frontend](https://github.com/mux99/pocket-bot/wiki/Analyse-application-Web#du-backend-vers-le-frontend) : à l'aide des [fonctions load](https://kit.svelte.dev/docs/load). 
 
    Cette technique permet de passer des données du Backend vers le Frontend à l'aide de la valeur de retour d'une fonction exécutée en Backend lors du chargement de la page. La fonction étant exécutée en Backend, il est possible de faire des appels à la base de données et de passer le résultat à la valeur de retour de la fonction.
