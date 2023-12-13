@@ -48,6 +48,4 @@ Tout les éléments css global ont été testé et sont passés (100%)
 
 ## Tests physiques
 
-## Bilan
-(Qu'avez-vous réalisé comme tests ? Quand ? Comment ? De Quel type ? Que lest votre point de vue ? )
 
