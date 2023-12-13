@@ -1,13 +1,17 @@
 ## Tests unitaires
 Pour les tests unitaires, nous utilisons la librairie [Vitest](https://vitest.dev/), car très simple d'utilisons et permet de faire des test unitaires très rapidement.
 
-Liste des tests :
+### Liste des tests :
 <details>
 <summary>Fichier account.js</summary>
 
 **Commit** : [test(account): add account's unit tests](https://github.com/mux99/pocket-bot/commit/464399f7c510de89519bcdf35d28976584ace4ad)
 
 **Objectif** : Tester toutes les fonctions avec tous les cas possibles du fichier [`account.js`](https://github.com/mux99/pocket-bot/blob/main/services/web/svelte-kit/src/lib/server/account.js)
+
+**Coverage** : 81%
+<br>
+Le coverage de 81% s'explique, car il est difficile d'utiliser certaine fonction hors contexte. Par exemple, la fonction `setSession` n'a pas pu être testée en raison du fait qu'elle demande un objet `cookie` qui ne peut être instanciée dans un environnement de test (*différent du `document.cookie` qui est un string*).
 </details>
 
 ## Tests d'intégration
@@ -26,7 +30,8 @@ Ces 2 techniques implémentent, à la manière d'une boîte noire, par elles-mê
 ## Tests End 2 End
 
 Pour les tests End 2 End, nous avons décidé d'utiliser la librairie PlayWright.
-Liste des tests :
+
+### Liste des tests :
 <details>
 <summary>Footer</summary>
 
