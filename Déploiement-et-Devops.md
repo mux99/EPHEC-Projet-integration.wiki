@@ -10,8 +10,8 @@ Le serveur possède un repository local du repo distant, ce qui lui permet de si
 
 ## Services :
 Le serveur est composé, actuellement, de 2 containers Docker. Le premier représente le [service web](https://github.com/mux99/pocket-bot/blob/main/services/web/Dockerfile) et le second la [base de données Postgres](https://github.com/mux99/pocket-bot/blob/main/services/database/Dockerfile).
-Ces 2 containers sont orchestrés par un [Docker Compose](https://github.com/mux99/pocket-bot/blob/main/docker-compose.yml), ce qui les permet d'être dans un réseau privé Docker et donc de pouvoir communiquer à 2 sans passer par Internet. Cette communication privée nous permet rendre la base de données invisible à l'extérieure.
+Ces 2 containers sont orchestrés par un [Docker Compose](https://github.com/mux99/pocket-bot/blob/main/docker-compose.yml), ce qui leurs permet d'être dans un réseau privé Docker et donc de pouvoir communiquer à 2 sans passer par Internet. Cette communication privée nous permet rendre la base de données invisible à l'extérieure.
 
 ## Automatisation :
-L'avantage du Docker Compose et que tout est lançable avec une seule commande est qu'il nous est facile de rendre le démarrage des services automatique de manière très simple. 
+L'avantage du Docker Compose et que tout est lançable avec une seule commande et qu'il nous est facile de rendre le démarrage des services automatique de manière très simple. 
 Il suffit juste de lier une tâche que lorsque le serveur démarre, la commande `docker-compose up -d` est lancée.
