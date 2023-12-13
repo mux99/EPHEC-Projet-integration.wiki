@@ -17,7 +17,7 @@
 7. [Méthodologie](https://github.com/mux99/pocket-bot/wiki/M%C3%A9thodologie)
 8. [Architecture / Schémas](https://github.com/mux99/PocketBot/wiki/fabrication)
 9. [Testing](https://github.com/mux99/pocket-bot/wiki/Testing)
-10. [Sécurité](https://github.com/mux99/pocket-bot/wiki/S%C3%A9curit%C3%A9) :
+10. [Sécurité](https://github.com/mux99/pocket-bot/wiki/S%C3%A9curit%C3%A9)
       - [Sécurité du Robot](https://github.com/mux99/pocket-bot/wiki/S%C3%A9curit%C3%A9#s%C3%A9curit%C3%A9-du-robot)
       - [Sécurité de l'Application Web](https://github.com/mux99/pocket-bot/wiki/S%C3%A9curit%C3%A9#s%C3%A9curit%C3%A9-de-lapplication-web)
 11. [Hébergement](https://github.com/mux99/pocket-bot/wiki/H%C3%A9bergement)
