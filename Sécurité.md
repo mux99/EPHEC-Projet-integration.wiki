@@ -15,12 +15,18 @@ Pour palier à ces problèmes, deux circuits ont été ajoutés:
 - Un relais [HK 19F 12v] qui empêche le robot de recevoir du courant si la charge est en cours.
 
 # Sécurité de l'application web
-Un document expliquant la mise en place de la sécurité doit être fourni et joint au wiki, reprenant :
---
-* Analyse de sécurité, quels sont les risques, les contre-mesures, quels éléments à sécuriser, code, serveur, logicielle, DB, autres…
-* Résultats et interprétation des analyses de sécurité avec des outils adéquats.
-Un diagramme de flux de données est attendu
-Discuter de votre projet avec Mr Schalkwijk pour définir ce qui est attendu.
+## Sécurité Base de Données :
+Comme dit à aux explications de l'[hébergement](https://github.com/mux99/pocket-bot/wiki/H%C3%A9bergement#installation), les services de l'application web sont divisés en containers Docker. Ce qui nous permet de rendre la base de données invisible à l'extérieure tout en gardant une communication (*privée, grâce à un réseau Docker*) avec le services du site.
 
-Un système qui permet d'anonymiser les données lorsqu'un utilisateur veut "supprimer" son compte a été implémenté. (https://github.com/mux99/pocket-bot/pull/32). Dans ce cas, les données ne sont pas réellement supprimer.
-Cela a été fait dans le cas où une purge de la base de données doit être faite ou que l'on veut, supprimer pour de bon un utilisateur de la base de données.
+## Stockage des mots de passe :
+Les mots de passe sont stockés en base de données, mais pas en claire. Avant l'envoi dans la base de données, ils sont cryptés à l'aide de la librairie [argon2](https://www.npmjs.com/package//argon2).
+
+De plus, les mots de passe ne sont pas simplement cryptés, un salage est utilisé lors de cette étape de hashage pour éviter l'utilisation de rainbow tables.
+
+## Anonymisation des données :
+Lorsqu'un utilisateur n'a plus envie de se trouver répertorié dans le site, il est totalement possible pour lui de se faire oublier tout en gardant (*pour les autres utilisateurs*) un historique de ses actions, mais de manière anonyme. Par exemple, les autres utilisateurs sauront qu'ils ont fait une partie avec un utilisateur à une telle date, mais ils ne sauront pas avec (*il sera marqué `utilisateur supprimé`*).
+
+## API non-traditionnelle :
+Il a été répété plusieurs fois que SvelteKit (*notre framework full stack*) nous permet de faire des échanges Backend/Frontend sans devoir implémenté une API (*voir [Backend⭢Frontend](https://github.com/mux99/pocket-bot/wiki/Analyse-application-Web#du-backend-vers-le-frontend) et [Frontend⭢Backend](https://github.com/mux99/pocket-bot/wiki/Analyse-application-Web#du-frontend-vers-le-backend)*). 
+
+En réalité, il y a bien une API qui est implémentée, mais par le framework et à la manière d'une boîte noire (*on a pas de contrôle sur sa route, par exemple*). Cette méthode non-traditionnelle permet de se protéger des personnes voulant s'attaquer à l'API, mais ne s'y connaissant pas assez sur Sveltekit.
