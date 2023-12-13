@@ -1,10 +1,17 @@
 ## Tests unitaires
 
-
-**code coverage**:
-Tout les éléments css global ont été testé et sont passés (100%)
-
 ## Tests d'intégration
+Nous avons décidé de moins nous concentrer sur les tests d'intégrations, car le framework que nous utilisons (*SvelteKit*) implémente une API de manière automatique via 2 méthodes de communications : 
+- [Du Backend vers le Frontend](https://github.com/mux99/pocket-bot/wiki/Analyse-application-Web#du-backend-vers-le-frontend) : à l'aide des [fonctions load](https://kit.svelte.dev/docs/load). 
+
+   Cette technique permet de passer des données du Backend vers le Frontend à l'aide de la valeur de retour d'une fonction exécutée en Backend lors du chargement de la page. La fonction étant exécutée en Backend, il est possible de faire des appels à la base de données et de passer le résultat à la valeur de retour de la fonction.
+
+   Note : Il est aussi possible de faire un appel à l'API dans cette fonction load, mais ce serait une perte de temps et faire des étapes en plus. La fonction load appelant une route d'API, elle-même faisant une requête à la base de données. Et comme on l'a vu avant, il est possible de faire directement un appel à la base de données, sans passer par l'API.
+- [Du Frontend vers Backend](https://github.com/mux99/pocket-bot/wiki/Analyse-application-Web#du-frontend-vers-le-backend) : à l'aide des [form actions](https://kit.svelte.dev/docs/form-actions).
+
+   Cette technique permet de faire passer des données du Frontend vers le Backend à l'aide de formulaires. Lors de l'envoi d'un formulaire, le Backend permet de recevoir les données du formulaires et de les traiter à l'aide d'une fonction associée à une action, elle-même associée à un bouton d'envoi du formulaire. Il est même possible de renvoyer des valeurs de retours à cette fonction, ces données de retour seront reçues par le Frontend, ce qui permet de donner un retour à l'utilisateur.
+
+Ces 2 techniques implémentent, à la manière d'une boîte noire, par elles-mêmes une API. Il est donc très compliqué de faire des tests d'intégrations sur la partie Frontend ou Backend.
 
 ## Tests End 2 End
 
@@ -32,6 +39,9 @@ cible les éléments clés de la page: titres, les boutons, les formulaires, etc
 
 **Utilité du Test** : 
 Ils permettent une détection des erreurs de style, ce qui assure une interface correcte. Permettent de s'assurer que les élements css sont présent sur la page même si ils peuvent être vérifié depuis la page web (suretée).
+
+**code coverage**:
+Tout les éléments css global ont été testé et sont passés (100%)
 </details>
 
 
