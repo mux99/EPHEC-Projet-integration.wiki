@@ -19,3 +19,4 @@
 17. FreeCodeCamp, [How to Do Test-Driven Development with Svelte and Vitest – A Project-Based Tutorial](https://www.freecodecamp.org/news/how-to-do-test-driven-development-with-svelte-and-vitest/)
 18. Davipon, [Test componant with playwright](https://davipon.hashnode.dev/test-svelte-component-using-vitest-playwright)
 19. Svelte, [Svelte general docs](https://svelte.dev/)
+20. Chatgpt -> Debugging
