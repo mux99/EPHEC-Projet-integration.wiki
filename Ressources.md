@@ -21,3 +21,19 @@
 19. Svelte, [Svelte general docs](https://svelte.dev/)
 20. StackOverflow, [StackOverflow general docs](https://stackoverflow.com/)
 20. Chatgpt -> Debugging
+
+# Meire Julien
+1. Forum arduino, https://arduino.stackexchange.com/questions/
+2. Forum arduino, https://forum.arduino.cc/t/solved-control-a-motor-with-acceleration-and-variable-speed-no-delays/168801
+3. Arduino reference, https://www.arduino.cc/reference/en/language/functions/digital-io/pinmode/
+4. Arduino AND Bluetooth HC-05 Connecting Easily, https://www.instructables.com/Arduino-AND-Bluetooth-HC-05-Connecting-easily/
+5. Arduino documentation, https://docs.arduino.cc/tutorials/generic/secrets-of-arduino-pwm
+6. L298N Motor Driver – Arduino Interface, How It Works, Codes, Schematics, https://howtomechatronics.com/tutorials/arduino/arduino-dc-motor-control-tutorial-l298n-pwm-h-bridge/
+7. Datasheet , https://www.alldatasheet.fr/view.jsp?Searchword=P2N2
+8. Forum Futura, https://forums.futura-sciences.com/electronique/388259-realiser-un-indicateur-de-charge-a-3-led.html
+9. Arduino documentation, https://docs.arduino.cc/learn/electronics/servo-motors
+10. Pont diviseur de tension, https://robotastuces.wordpress.com/electronique/montages-de-base/pont-diviseur-de-tension/
+11. Github, https://github.com/sparkfun/SparkFun-Eagle-Libraries/blob/main/SparkFun-Batteries.lbr
+12. battery cells balancer, https://www.analog.com/en/product-category/battery-cell-balancers.html
+13. Youtube, Fastest Way to Add Text to your EAGLE PCB Designs!, https://www.youtube.com/watch?v=IF9ri-ptTig
+14. Snapeda, https://www.snapeda.com/proteus/
